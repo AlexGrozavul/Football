@@ -3009,7 +3009,7 @@
   {
    "id": 558515,
    "utcDate": "2026-11-27T19:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 13,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3027,14 +3027,14 @@
     "tla": "BOL",
     "crest": "https://crests.football-data.org/103.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "winner": "DRAW"
   },
   {
    "id": 558513,
    "utcDate": "2026-11-28T14:00:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 13,
    "stage": "REGULAR_SEASON",
    "group": null,

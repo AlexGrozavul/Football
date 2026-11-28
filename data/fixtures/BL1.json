@@ -2259,7 +2259,7 @@
   {
    "id": 565869,
    "utcDate": "2026-11-27T19:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 11,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2277,9 +2277,9 @@
     "tla": "BMG",
     "crest": "https://crests.football-data.org/18.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "winner": "DRAW"
   },
   {
    "id": 565866,
