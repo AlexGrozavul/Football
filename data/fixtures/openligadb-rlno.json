@@ -5647,7 +5647,7 @@
   {
    "id": 86366,
    "utcDate": "2026-11-28T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "18. Spieltag",
    "roundOrder": 18,
    "home": {
@@ -5662,9 +5662,20 @@
     "shortName": "Chemie Leipzig",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/0/0b/BSG_Chemie_Leipzig_1997.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -5715,14 +5726,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "results": [],
-   "stadium": null,
-   "city": null,
-   "viewers": null
+   "stadium": "Leuna Chemie Stadion",
+   "city": "Halle",
+   "viewers": 15057
   },
   {
    "id": 86369,
    "utcDate": "2026-11-28T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "18. Spieltag",
    "roundOrder": 18,
    "home": {
@@ -5737,9 +5748,20 @@
     "shortName": "Erfurt",
     "crest": "https://derivates.kicker.de/image/fetch/f_webp/w_120%2Ch_120%2Cc_fit%2Cq_auto:best/https://mediadb.kicker.de/2018/fussball/vereine/xxl/61_20170721536.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 0,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
