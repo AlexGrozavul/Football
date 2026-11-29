@@ -2284,7 +2284,7 @@
   {
    "id": 565866,
    "utcDate": "2026-11-28T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 11,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2302,14 +2302,14 @@
     "tla": "ELV",
     "crest": "https://crests.football-data.org/719.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 565867,
    "utcDate": "2026-11-28T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 11,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2327,14 +2327,14 @@
     "tla": "UNB",
     "crest": "https://crests.football-data.org/28.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 565868,
    "utcDate": "2026-11-28T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 11,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2352,14 +2352,14 @@
     "tla": "S04",
     "crest": "https://crests.football-data.org/6.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 8,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 565874,
    "utcDate": "2026-11-28T14:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 11,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2377,14 +2377,14 @@
     "tla": "FCB",
     "crest": "https://crests.football-data.org/5.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "winner": "DRAW"
   },
   {
    "id": 565870,
    "utcDate": "2026-11-28T17:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 11,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2402,9 +2402,9 @@
     "tla": "SGE",
     "crest": "https://crests.football-data.org/19.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "winner": "DRAW"
   },
   {
    "id": 565873,

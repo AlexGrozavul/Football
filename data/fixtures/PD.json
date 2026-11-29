@@ -3259,7 +3259,7 @@
   {
    "id": 564760,
    "utcDate": "2026-11-28T13:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3277,14 +3277,14 @@
     "tla": "RAY",
     "crest": "https://crests.football-data.org/87.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564767,
    "utcDate": "2026-11-28T15:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3302,14 +3302,14 @@
     "tla": "ATH",
     "crest": "https://crests.football-data.org/77.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 4,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564759,
    "utcDate": "2026-11-28T17:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3327,14 +3327,14 @@
     "tla": "ATL",
     "crest": "https://crests.football-data.org/78.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 3,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564762,
    "utcDate": "2026-11-28T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3352,9 +3352,9 @@
     "tla": "ALA",
     "crest": "https://crests.football-data.org/263.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564761,
