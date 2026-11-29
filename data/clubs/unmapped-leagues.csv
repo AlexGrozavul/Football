@@ -10,7 +10,7 @@ Q2949998,,Serie A,IT,68
 Q18571,,Isthmian League,GB,67
 Q13668768,,Campeonato de Portugal,PT,66
 Q175976,,Serie A Élite,IT,64
-Q751826,,Segunda División B,ES,64
+Q751826,,Segunda División B,ES,63
 Q607965,,Serie C,IT,62
 Q2648473,,Terceira Divisão,PT,58
 Q101885125,,European League of Football,AT;CH;DE;ES;FR,50
@@ -68,13 +68,13 @@ Q301660,,Österreichische Eishockey-Liga,AT;IT,24
 Q48837,,EFL League Two,GB,24
 Q58916,,National League,GB,24
 Q1278145,,Eastern Counties Football League,GB,23
+Q3957606,,Serie B,IT,23
 Q59041,,National League North,GB,23
 Q1063016,,Prima Categoria,IT,22
 Q1386684,,Women's FA Cup,GB,22
 Q2261407,,Scottish Women's Premier League,GB,22
 Q3063027,,Women's League Cup,GB,22
 Q3405524,,Welsh Alliance League,GB,22
-Q3957606,,Serie B,IT,22
 Q52936055,,BAFA Division One,GB,22
 Q9086321,,Primera Catalana,ES,22
 Q2990902,,Highland Football League,GB,21
@@ -103,7 +103,6 @@ Q1506274,,Serbian League Vojvodina,RS,18
 Q15062840,,championnat de France masculin de basket-ball,FR,18
 Q2261276,,Scottish Football League,GB,18
 Q2777436,,Tweede Divisie,NL,18
-Q29274,,Greek Men's Basketball League,GR,18
 Q317868,,Fußball-Oberliga Niedersachsen,DE,18
 Q58915,,National League South,GB,18
 Q950844,,Women's Super League,GB,18
@@ -111,6 +110,7 @@ Q14919807,,DEL2,DE,17
 Q1522963,,Gibraltar National League,GB,17
 Q2557436,,Cymru Alliance,GB,17
 Q277945,,NIFL Premiership,GB,17
+Q29274,,Greek Men's Basketball League,GR,17
 Q2949197,,Liga Nacional de Fútbol Americano masculina,ES,17
 Q420970,,Belgian Third Division,BE,17
 Q5399663,,Segunda División B de Futsal,ES,17
@@ -185,6 +185,7 @@ Q533588,,División de Honor de Rugby,ES,11
 Q694394,,2. Liga interregional,CH,11
 Q875706,,Fußball-Verbandsliga Mecklenburg-Vorpommern,DE,11
 Q1249149,,championnat de France féminin de basket-ball,FR,10
+Q12874858,,Greek C Men's Basketball League,GR,10
 Q1473324,,Scottish Football League Second Division,GB,10
 Q2331632,,championnat de Polynésie française de football,FR,10
 Q25762,,Promotion League,CH,10
@@ -194,7 +195,6 @@ Q324698,,Mittelrheinliga,DE,10
 Q475887,,Bremen-Liga,DE,10
 Q812802,,BeNe League,BE;NL,10
 Q979217,,Champ Rugby,GB,10
-Q12874858,,Greek C Men's Basketball League,GR,9
 Q1467826,,Rugby-Union-Europameisterschaft,DE,9
 Q20028073,,Bayernliga Nord,DE,9
 Q2950239,,Scottish Premiership Division Two,GB,9
@@ -227,6 +227,7 @@ Q5511145,,Landesliga Mitte (1963-2012),DE,8
 Q6123735,,Tercera Asturfútbol,ES,8
 Q687207,,ÖFB Frauen Bundesliga,AT,8
 Q993765,,Fußball-Verbandsliga Baden,DE,8
+Q114672261,,Serie A,IT,7
 Q11704330,,Tercera Catalana,ES,7
 Q1813957,,Anglian Combination,GB,7
 Q19601853,,EUHL,AT,7
@@ -241,7 +242,6 @@ Q754839,,Football League First Division,GB,7
 Q880029,,Deutsche Frauen Eishockey Liga,DE,7
 Q9291649,,Regional Preferente de Cantabria,ES,7
 Q974543,,FA National Futsal League,GB,7
-Q114672261,,Serie A,IT,6
 Q1153511,,DHB-Pokal,DE,6
 Q11903339,,Österreichische Floorball-Bundesliga,AT,6
 Q127699,,Fußball-Verbandsliga Sachsen-Anhalt,DE,6
@@ -262,7 +262,6 @@ Q280002,,Greek A2 Men's Basketball League,GR,6
 Q2949046,,National League 1,GB,6
 Q2949826,,Women's Premier League,GB,6
 Q2952038,,Liga I Feminin,RO,6
-Q300020,,Deutsche Volleyball-Bundesliga,DE,6
 Q3173989,,División de Honor de Béisbol,ES,6
 Q3718064,,Eccellenza Lazio,IT,6
 Q3832203,,Segunda FEB,ES,6
@@ -294,6 +293,7 @@ Q257400,,ABA League,RS,5
 Q2613374,,Somerset County League,GB,5
 Q2659331,,Dorset Premier Football League,GB,5
 Q2952095,,Prva ženska liga,RS,5
+Q300020,,Deutsche Volleyball-Bundesliga,DE,5
 Q30560738,,League of Legends European Championship,DE,5
 Q322125,,Handball-Bundesliga,DE,5
 Q3717991,,Eccellenza Campania,IT,5
@@ -392,6 +392,7 @@ Q1049208,,Liga MOL,RO,2
 Q106431978,,Vrouwen Beloftencompetitie,NL,2
 Q112625442,,championnat de France de rugby à XV de Nationale 2,FR,2
 Q114839745,,Onder 21 competitie,NL,2
+Q117536457,,2. Bundesliga Pro,DE,2
 Q12200809,,Primera Regional de Extremadura,ES,2
 Q123114739,,Perthshire League,GB,2
 Q1231272,,ligue régionale de football,FR,2
@@ -413,6 +414,7 @@ Q127804527,,Floorball-Bundesliga Österreich 2024/25,AT,2
 Q1279964,,Campeonato Português de Rugby,PT,2
 Q12872493,,Southern Attica Association of Basketball Clubs,GR,2
 Q1340918,,Hoofdklasse,NL,2
+Q139854741,,2026–27 Segunda Federación,ES,2
 Q1422528,,Hellenic Futsal Super League,GR,2
 Q1436448,,Football League Third Division,GB,2
 Q1476961,,Fußball-Regionalliga,DE,2
@@ -513,7 +515,6 @@ Q1158340,,Damen-Basketball-Bundesligen,DE,1
 Q116815374,,Campionat de Catalunya de voleibol masculí,ES,1
 Q11689129,,División de Honor de Hockey Hierba Femenino,ES,1
 Q11700494,,Primera División Nacional de balonmano,ES,1
-Q117536457,,2. Bundesliga Pro,DE,1
 Q118223254,,Primera Federación 2023-24,ES,1
 Q11932339,,,ES,1
 Q119953200,,Lliga Elit,ES,1
@@ -552,7 +553,6 @@ Q135103148,,Liga U,ES,1
 Q135826604,,National League (Eishockey) 2025/26,CH,1
 Q136000815,,Serie A Women's Cup,IT,1
 Q138495521,,,CH,1
-Q139854741,,2026–27 Segunda Federación,ES,1
 Q1402515,,Feldhandball-Bundesliga,DE,1
 Q140754335,,Mallorca División de Honor 2026-27,ES,1
 Q1435997,,German Football League Women,DE,1
