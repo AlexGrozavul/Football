@@ -5090,7 +5090,7 @@
   {
    "id": 84885,
    "utcDate": "2026-11-28T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -5106,7 +5106,7 @@
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Fortuna_D%C3%BCsseldorf.svg/960px-Fortuna_D%C3%BCsseldorf.svg.png"
    },
    "homeGoals": 3,
-   "awayGoals": 1,
+   "awayGoals": 2,
    "results": [
     {
      "name": "Halbzeit",
@@ -5116,7 +5116,7 @@
     {
      "name": "Endergebnis",
      "home": 3,
-     "away": 1
+     "away": 2
     }
    ],
    "stadium": "Flyeralarm Arena",
@@ -5126,7 +5126,7 @@
   {
    "id": 84886,
    "utcDate": "2026-11-28T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -5162,7 +5162,7 @@
   {
    "id": 84887,
    "utcDate": "2026-11-28T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -5177,7 +5177,7 @@
     "shortName": "TSG 1899 Hoffenheim II",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Logo_TSG_Hoffenheim.svg/960px-Logo_TSG_Hoffenheim.svg.png"
    },
-   "homeGoals": 1,
+   "homeGoals": 2,
    "awayGoals": 0,
    "results": [
     {
@@ -5187,7 +5187,7 @@
     },
     {
      "name": "Endergebnis",
-     "home": 1,
+     "home": 2,
      "away": 0
     }
    ],
@@ -5198,7 +5198,7 @@
   {
    "id": 84890,
    "utcDate": "2026-11-28T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -5214,7 +5214,7 @@
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/VfB_Stuttgart_1893_Logo.svg/960px-VfB_Stuttgart_1893_Logo.svg.png"
    },
    "homeGoals": 1,
-   "awayGoals": 0,
+   "awayGoals": 1,
    "results": [
     {
      "name": "Halbzeit",
@@ -5224,7 +5224,7 @@
     {
      "name": "Endergebnis",
      "home": 1,
-     "away": 0
+     "away": 1
     }
    ],
    "stadium": null,
@@ -5234,7 +5234,7 @@
   {
    "id": 84893,
    "utcDate": "2026-11-28T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -5270,7 +5270,7 @@
   {
    "id": 84894,
    "utcDate": "2026-11-28T15:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -5285,9 +5285,20 @@
     "shortName": "Duisburg",
     "crest": "https://upload.wikimedia.org/wikipedia/en/c/c8/Msv_duisburg%28new%29.svg"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 2
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -5310,9 +5321,20 @@
     "shortName": "Fortuna Köln",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/SC_Fortuna_Koeln_Logo_2013–2019%2C_2026–.svg/250px-SC_Fortuna_Koeln_Logo_2013–2019%2C_2026–.svg.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 4,
+   "awayGoals": 1,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 1,
+     "away": 1
+    },
+    {
+     "name": "Endergebnis",
+     "home": 4,
+     "away": 1
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null

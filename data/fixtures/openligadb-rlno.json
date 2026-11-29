@@ -5572,7 +5572,7 @@
   {
    "id": 86363,
    "utcDate": "2026-11-28T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "18. Spieltag",
    "roundOrder": 18,
    "home": {
@@ -5587,9 +5587,20 @@
     "shortName": "Luckenwalde",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/FSV_63_Luckenwalde_Logo.svg/250px-FSV_63_Luckenwalde_Logo.svg.png?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 3,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 3,
+     "away": 0
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -5708,7 +5719,7 @@
   {
    "id": 86368,
    "utcDate": "2026-11-28T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "18. Spieltag",
    "roundOrder": 18,
    "home": {
@@ -5723,9 +5734,20 @@
     "shortName": "Greifswald",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Greifswalder_FC_Logo.svg"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 0,
+     "away": 1
+    }
+   ],
    "stadium": "Leuna Chemie Stadion",
    "city": "Halle",
    "viewers": 15057
