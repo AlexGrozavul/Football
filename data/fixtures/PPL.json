@@ -2584,7 +2584,7 @@
   {
    "id": 567363,
    "utcDate": "2026-11-29T18:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2602,14 +2602,14 @@
     "tla": "EST",
     "crest": "https://crests.football-data.org/582.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 4,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 567358,
    "utcDate": "2026-11-29T20:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2627,9 +2627,9 @@
     "tla": "SPO",
     "crest": "https://crests.football-data.org/498.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 567359,

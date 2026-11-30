@@ -3359,7 +3359,7 @@
   {
    "id": 564761,
    "utcDate": "2026-11-29T13:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3377,14 +3377,14 @@
     "tla": "OSA",
     "crest": "https://crests.football-data.org/79.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "DRAW"
   },
   {
    "id": 564766,
    "utcDate": "2026-11-29T15:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3402,14 +3402,14 @@
     "tla": "FCB",
     "crest": "https://crests.football-data.org/81.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 5,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564758,
    "utcDate": "2026-11-29T17:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3427,14 +3427,14 @@
     "tla": "VIL",
     "crest": "https://crests.football-data.org/94.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564764,
    "utcDate": "2026-11-29T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3452,9 +3452,9 @@
     "tla": "SEV",
     "crest": "https://crests.football-data.org/559.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 4,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564763,

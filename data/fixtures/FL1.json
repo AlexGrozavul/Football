@@ -2634,7 +2634,7 @@
   {
    "id": 559619,
    "utcDate": "2026-11-29T14:00:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2652,14 +2652,14 @@
     "tla": "MAR",
     "crest": "https://crests.football-data.org/516.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 559618,
    "utcDate": "2026-11-29T16:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2677,14 +2677,14 @@
     "tla": "REN",
     "crest": "https://crests.football-data.org/529.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 2,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 559615,
    "utcDate": "2026-11-29T19:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2702,9 +2702,9 @@
     "tla": "ASM",
     "crest": "https://crests.football-data.org/548.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 3,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 559609,
