@@ -2634,7 +2634,7 @@
   {
    "id": 567359,
    "utcDate": "2026-11-30T20:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2652,14 +2652,14 @@
     "tla": "SCB",
     "crest": "https://crests.football-data.org/5613.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "DRAW"
   },
   {
    "id": 567360,
    "utcDate": "2026-11-30T20:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2677,9 +2677,9 @@
     "tla": "FAM",
     "crest": "https://crests.football-data.org/5531.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 4,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 567365,

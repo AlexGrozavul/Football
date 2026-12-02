@@ -7,27 +7,6 @@ X-WR-CALNAME:Local (day trip) - tickets
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 BEGIN:VEVENT
-UID:vfb-presale-active@football.local
-DTSTAMP:20260908T132236Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-TRANSP:TRANSPARENT
-SUMMARY:[?] VfB presale right activates (3 months after joining)
-DESCRIPTION:Confirm the exact activation date on joining and correct this e
- ntry.\nClub: VfB Stuttgart\nDepends on: date of joining\n\nDate source: in
- ferred.\nThis date was reasoned from a pattern\, not published. Verify bef
- ore acting.\nGenerated from football-rules.json. Edit the JSON\, not the c
- alendar.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER;RELATED=START:-P7D
-DESCRIPTION:Check whether this window has been announced. The date below is
-  an estimate\, not a published one. [?] VfB presale right activates (3 mon
- ths after joining)
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ksc-fck-sale@football.local
 DTSTAMP:20260908T132236Z
 SEQUENCE:1

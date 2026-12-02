@@ -1,6 +1,6 @@
 # Entries that produced no calendar event
 
-Generated 2026-11-30 by tools/build_calendars.py.
+Generated 2026-12-01 by tools/build_calendars.py.
 Nothing below is an error in the code. Each line is either a
 deliberate exclusion or a field you still need to fill in.
 
@@ -404,6 +404,8 @@ deliberate exclusion or a field you still need to fill in.
   - no date of any kind
 - **vfb-lubeck-v-holstein-kiel** - VfB Lübeck v Holstein Kiel
   - no date of any kind
+- **vfb-presale-active** - VfB presale right activates (3 months after joining)
+  - occurrence 2026-11-30 is in the past - history stays in the JSON only
 - **vfb-stuttgart-ii-v-stuttgarter-kickers** - VfB Stuttgart II v Stuttgarter Kickers
   - no date of any kind
 - **vfb-stuttgart-v-1-fc-heidenheim** - VfB Stuttgart v 1. FC Heidenheim
