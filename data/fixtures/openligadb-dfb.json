@@ -1941,7 +1941,7 @@
   {
    "id": 88751,
    "utcDate": "2026-12-02T17:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "Achtelfinale",
    "roundOrder": 3,
    "home": {
@@ -1956,9 +1956,25 @@
     "shortName": "Leipzig",
     "crest": "https://i.imgur.com/Rpwsjz1.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 1,
+     "away": 2
+    },
+    {
+     "name": "Endergebnis",
+     "home": 3,
+     "away": 3
+    },
+    {
+     "name": "Verlängerung",
+     "home": 4,
+     "away": 5
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -1966,7 +1982,7 @@
   {
    "id": 88754,
    "utcDate": "2026-12-02T17:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "Achtelfinale",
    "roundOrder": 3,
    "home": {
@@ -1981,9 +1997,20 @@
     "shortName": "Freiburg",
     "crest": "https://i.imgur.com/r3mvi0h.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 1
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -1991,7 +2018,7 @@
   {
    "id": 88749,
    "utcDate": "2026-12-02T19:45:00Z",
-   "finished": false,
+   "finished": true,
    "round": "Achtelfinale",
    "roundOrder": 3,
    "home": {
@@ -2006,9 +2033,20 @@
     "shortName": "Dortmund",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Borussia_Dortmund_logo.svg/960px-Borussia_Dortmund_logo.svg.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 5,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 1,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 5,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -2016,7 +2054,7 @@
   {
    "id": 88756,
    "utcDate": "2026-12-02T19:45:00Z",
-   "finished": false,
+   "finished": true,
    "round": "Achtelfinale",
    "roundOrder": 3,
    "home": {
@@ -2031,9 +2069,20 @@
     "shortName": "Augsburg",
     "crest": "https://i.imgur.com/sdE62e2.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 1,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
