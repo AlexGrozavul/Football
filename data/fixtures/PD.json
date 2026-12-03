@@ -3484,7 +3484,7 @@
   {
    "id": 564855,
    "utcDate": "2026-12-02T18:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3502,14 +3502,14 @@
     "tla": "RMA",
     "crest": "https://crests.football-data.org/86.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 4,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564857,
    "utcDate": "2026-12-02T20:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3527,9 +3527,9 @@
     "tla": "ATL",
     "crest": "https://crests.football-data.org/78.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564770,
