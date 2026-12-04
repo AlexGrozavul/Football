@@ -13,17 +13,15 @@ Q681483,FC Rapperswil-Jona,CH,,,,,,,,,,,"Badminton-, Squash- und Tennishalle",,1
 Q159930,BFC Dynamo,DE,,,,,,,,,,,Stadion im Sportforum,,63,neither source has a capacity
 Q17321080,DJK Vilzing,DE,,,,,,,,,,,Manfred Zollner Stadion,,0,neither source has a capacity
 Q2207914,SSV Jeddeloh,DE,,,,,,,,,,,Haskamp Arena,,0,neither source has a capacity
-Q479366,VfB Auerbach,DE,,,,,,,,,,,Arena zur Vogtlandweide,,0,neither source has a capacity
-Q16645947,VfL Wolfsburg II,DE,,,,,,,,,,,AOK Stadion,,40,neither source has a capacity
-Q2208389,SV Eichede,DE,,,,,,,,,,,,,9975,no stadium in OSM within 500m
+Q112633360,FSV Schöningen,DE,,,,,,,,,,,,,10939,no stadium in OSM within 500m
+Q1576328,Hannoverscher SC,DE,,,,,,,,,,,,,2365,no stadium in OSM within 500m
 Q479321,FV Illertissen,DE,,,,,,,,,,5000,Vöhlinstadion,capacity,0,only OpenStreetMap has a figure
 Q15843660,SV Rödinghausen,DE,,,,,,,,,,3140,Häcker-Wiehenstadion,capacity,0,only OpenStreetMap has a figure
-Q479340,TSV 1896 Rain,DE,,,,,,,,,,3000,Georg-Weber-Stadion,capacity,0,only OpenStreetMap has a figure
+Q479276,Bremer SV,DE,,,,,,,,,5000,8000,Stadion am Panzenberg,capacity,2,sources differ by 38%
 Q5424829,FC Augsburg II,DE,,,,,,,,,26443,28000,Rosenaustadion,capacity,16,sources differ by 6%
 Q153539,SpVgg Greuther Fürth,DE,,,,,,,,,16626,18000,Sportpark Ronhof | Thomas Sommer,capacity,19,sources differ by 8%
-Q170157,Wuppertaler SV,DE,,,,,,,,,23067,21000,Stadion am Zoo,capacity,14,sources differ by 9%
+Q529579,TSV Schwaben Augsburg,DE,,,,,,,,,5000,28000,Rosenaustadion,capacity,10,sources differ by 82%
 Q1067750,Real Sociedad B,ES,,,,,,,,,,,,,4721,no stadium in OSM within 500m
-Q12236,Racing de Santander,ES,,,,,,,,,22,22514,Estadio El Sardinero,capacity,10,sources differ by 100%
 Q460448,Cádiz Club de Fútbol,ES,,,,,,,,,20724,25033,Estadio Nuevo Mirandilla,capacity:persons,26,sources differ by 17%
 Q7156,FC Barcelona,ES,,,,,,,,,62652,99354,Spotify Camp Nou,capacity,6,sources differ by 37%
 Q126334,RC Strasbourg Alsace,FR,,,,,,,,,26109,29000,Stade de la Meinau,capacity,176,sources differ by 10%
@@ -41,21 +39,16 @@ Q5423714,FC Porto B,PT,,,,,,,,,,,Estádio Luís Filipe Menezes,,16,neither sourc
 Q3494112,Sporting CP B,PT,,,,,,,,,,,Estádio Aurélio Pereira,,0,neither source has a capacity
 Q6705180,Lusitânia F.C.,PT,,,,,,,,,,,,,1072,no stadium in OSM within 500m
 Q113331350,ACS Mediaș 2022,RO,,,,,,,,,,,Stadionul Gaz Metan,,0,neither source has a capacity
-Q5424763,Avântul Reghin,RO,,,,,,,,,,,Stadionul Municipal Avântul Reghin,,34,neither source has a capacity
-Q18537232,Bucovina Rădăuți,RO,,,,,,,,,,,Stadion,,10,neither source has a capacity
 Q12723169,CS Afumați,RO,,,,,,,,,,,Stadion Afumați,,1,neither source has a capacity
-Q2932010,CS Medgidia,RO,,,,,,,,,,,,,21,neither source has a capacity
-Q15920568,CS Național Sebiș,RO,,,,,,,,,,,Stadion,,7,neither source has a capacity
 Q66424141,CSC 1599 Șelimbăr,RO,,,,,,,,,,,,,8,neither source has a capacity
 Q1024393,CSM Pașcani,RO,,,,,,,,,,,Stadionul municipal Pașcani,,12,neither source has a capacity
 Q1024397,CSM Reșița,RO,,,,,,,,,,,Stadionul Mircea Chivu,,33,neither source has a capacity
-Q130302376,CSM Târgu Jiu (fotbal),RO,,,,,,,,,,,Stadionul Constantina Diță-Tomescu,,9,neither source has a capacity
+Q130302376,CSM Târgu Jiu,RO,,,,,,,,,,,Stadionul Constantina Diță-Tomescu,,9,neither source has a capacity
 Q118904605,CSM Vaslui,RO,,,,,,,,,,,Stadionul Municipal Vaslui,,0,neither source has a capacity
 Q120784310,CSO Băicoi,RO,,,,,,,,,,,Stadionul Petrolul,,0,neither source has a capacity
 Q5424871,Chindia Târgoviște,RO,,,,,,,,,,,Stadionul Municipal Eugen Popescu,,1,neither source has a capacity
 Q1135735,Corvinul Hunedoara,RO,,,,,,,,,,,Stadionul Michael Klein,,27,neither source has a capacity
 Q4680389,Dunărea Călărași,RO,,,,,,,,,,,FC Dunărea Călărași,,4,neither source has a capacity
-Q4683227,FC Rapid II București,RO,,,,,,,,,,,Stadionul Electromagnetica,,5,neither source has a capacity
 Q18129096,FC Voluntari,RO,,,,,,,,,,,Stadionul Voluntari Anghel Iordănescu,,18,neither source has a capacity
 Q55583717,KSE Târgu Secuiesc,RO,,,,,,,,,,,Stadionul Sinkovits,,0,neither source has a capacity
 Q28230355,Metaloglobus București,RO,,,,,,,,,,,Stadionul Metaloglobus,,84,neither source has a capacity
