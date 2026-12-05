@@ -5816,7 +5816,7 @@
   {
    "id": 86371,
    "utcDate": "2026-11-28T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "18. Spieltag",
    "roundOrder": 18,
    "home": {
@@ -5831,9 +5831,20 @@
     "shortName": "1. FC Magdeburg II",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/8/84/1._FC_Magdeburg.svg"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -5856,9 +5867,20 @@
     "shortName": "Halle",
     "crest": "https://derivates.kicker.de/image/fetch/f_webp/w_120%2Ch_120%2Cc_fit%2Cq_auto:best/https://mediadb.kicker.de/2018/fussball/vereine/xxl/4440_20170721710.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -5866,7 +5888,7 @@
   {
    "id": 86373,
    "utcDate": "2026-12-05T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "19. Spieltag",
    "roundOrder": 19,
    "home": {
@@ -5881,9 +5903,20 @@
     "shortName": "Zwickau",
     "crest": "https://upload.wikimedia.org/wikipedia/de/thumb/0/01/FSV_Zwickau_Logo.svg/120px-FSV_Zwickau_Logo.svg.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 3,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 3,
+     "away": 0
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -5956,9 +5989,20 @@
     "shortName": "Tasmania",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Tasmania_Berlin_Logo.svg/250px-Tasmania_Berlin_Logo.svg.png?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 3,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 3,
+     "away": 0
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -6016,7 +6060,7 @@
   {
    "id": 86379,
    "utcDate": "2026-12-05T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "19. Spieltag",
    "roundOrder": 19,
    "home": {
@@ -6031,9 +6075,20 @@
     "shortName": "Lok Leipzig",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Logo_1._FC_Lokomotive_Leipzig.svg/250px-Logo_1._FC_Lokomotive_Leipzig.svg.png?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 0
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -6041,7 +6096,7 @@
   {
    "id": 86380,
    "utcDate": "2026-12-05T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "19. Spieltag",
    "roundOrder": 19,
    "home": {
@@ -6056,9 +6111,20 @@
     "shortName": "Eintracht",
     "crest": "https://upload.wikimedia.org/wikipedia/de/thumb/c/cf/RSV_Eintracht_1949.png/250px-RSV_Eintracht_1949.png?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 0
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
