@@ -53,7 +53,10 @@
      "teamId": "76",
      "teamName": "1. FC Kaiserslautern",
      "basis": "name",
-     "venue": null,
+     "venue": {
+      "theirs": "Fritz-Walter-Stadion",
+      "agrees": true
+     },
      "competitions": [
       {
        "code": "bl2",
@@ -134,7 +137,10 @@
      "teamId": "79",
      "teamName": "1. FC Nürnberg",
      "basis": "name",
-     "venue": null,
+     "venue": {
+      "theirs": "Max-Morlock-Stadion",
+      "agrees": true
+     },
      "competitions": [
       {
        "code": "bl2",
@@ -1269,7 +1275,10 @@
      "teamId": "105",
      "teamName": "Karlsruher SC",
      "basis": "name",
-     "venue": null,
+     "venue": {
+      "theirs": "Wildparkstadion",
+      "agrees": true
+     },
      "competitions": [
       {
        "code": "bl2",
