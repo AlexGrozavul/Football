@@ -3259,7 +3259,7 @@
   {
    "id": 560676,
    "utcDate": "2026-12-05T12:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,

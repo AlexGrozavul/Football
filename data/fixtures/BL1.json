@@ -2484,7 +2484,7 @@
   {
    "id": 565882,
    "utcDate": "2026-12-04T19:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 12,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2502,9 +2502,9 @@
     "tla": "SCP",
     "crest": "https://crests.football-data.org/29.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 565875,
