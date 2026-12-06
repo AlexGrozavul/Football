@@ -5450,7 +5450,7 @@
   {
    "id": 84897,
    "utcDate": "2026-12-05T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -5465,17 +5465,17 @@
     "shortName": "Ingolstadt",
     "crest": "https://upload.wikimedia.org/wikipedia/de/thumb/5/55/FC-Ingolstadt_logo.svg/960px-FC-Ingolstadt_logo.svg.png"
    },
-   "homeGoals": 1,
+   "homeGoals": 2,
    "awayGoals": 1,
    "results": [
     {
      "name": "Halbzeit",
-     "home": 0,
-     "away": 0
+     "home": 1,
+     "away": 1
     },
     {
      "name": "Endergebnis",
-     "home": 1,
+     "home": 2,
      "away": 1
     }
    ],
@@ -5486,7 +5486,7 @@
   {
    "id": 84899,
    "utcDate": "2026-12-05T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -5502,17 +5502,17 @@
     "crest": "https://upload.wikimedia.org/wikipedia/commons/8/86/SG_Sonnenhof_Gro%C3%9Faspach_logo.png"
    },
    "homeGoals": 0,
-   "awayGoals": 2,
+   "awayGoals": 4,
    "results": [
     {
      "name": "Halbzeit",
      "home": 0,
-     "away": 0
+     "away": 1
     },
     {
      "name": "Endergebnis",
      "home": 0,
-     "away": 2
+     "away": 4
     }
    ],
    "stadium": null,
@@ -5522,7 +5522,7 @@
   {
    "id": 84901,
    "utcDate": "2026-12-05T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -5543,7 +5543,7 @@
     {
      "name": "Halbzeit",
      "home": 0,
-     "away": 0
+     "away": 2
     },
     {
      "name": "Endergebnis",
@@ -5558,7 +5558,7 @@
   {
    "id": 84902,
    "utcDate": "2026-12-05T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -5579,7 +5579,7 @@
     {
      "name": "Halbzeit",
      "home": 0,
-     "away": 0
+     "away": 1
     },
     {
      "name": "Endergebnis",
@@ -5594,7 +5594,7 @@
   {
    "id": 84903,
    "utcDate": "2026-12-05T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -5614,8 +5614,8 @@
    "results": [
     {
      "name": "Halbzeit",
-     "home": 0,
-     "away": 0
+     "home": 1,
+     "away": 4
     },
     {
      "name": "Endergebnis",
@@ -5630,7 +5630,7 @@
   {
    "id": 84904,
    "utcDate": "2026-12-05T15:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -5645,11 +5645,22 @@
     "shortName": "Wiesbaden",
     "crest": "https://upload.wikimedia.org/wikipedia/de/thumb/3/3d/Logo_SV_Wehen_Wiesbaden.svg/250px-Logo_SV_Wehen_Wiesbaden.svg.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
-   "stadium": null,
-   "city": null,
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 0,
+     "away": 0
+    }
+   ],
+   "stadium": "Merkur Spielarena",
+   "city": "Düsseldorf",
    "viewers": null
   },
   {
@@ -5670,9 +5681,20 @@
     "shortName": "Münster",
     "crest": "https://upload.wikimedia.org/wikipedia/de/7/7e/SC_Preussen_Muenster_Logo_2018.svg"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 1
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
