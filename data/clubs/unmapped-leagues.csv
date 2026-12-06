@@ -29,6 +29,7 @@ Q2750075,,Northern Football League,GB,40
 Q18502,,Northern Premier League,GB,39
 Q1930578,,Northern Counties East Football League,GB,34
 Q2675688,,Eerste Klasse,NL,34
+Q301660,,Österreichische Eishockey-Liga,AT;IT,34
 Q3168890,,Wessex Football League,GB,34
 Q1411650,,Combined Counties Football League,GB,33
 Q62222,,North West Counties Football League,GB,33
@@ -64,7 +65,6 @@ Q26223,,Fußball-Oberliga Rheinland-Pfalz/Saar,DE,25
 Q683390,,Fußball-Regionalliga,AT,25
 Q929124,,Serie A,IT,25
 Q992184,,Supercopa de España de Baloncesto,ES,25
-Q301660,,Österreichische Eishockey-Liga,AT;IT,24
 Q48837,,EFL League Two,GB,24
 Q58916,,National League,GB,24
 Q1278145,,Eastern Counties Football League,GB,23
@@ -193,9 +193,11 @@ Q322171,,ProA,DE,10
 Q324154,,Fußball-Oberliga Schleswig-Holstein,DE,10
 Q324698,,Mittelrheinliga,DE,10
 Q475887,,Bremen-Liga,DE,10
+Q642975,,Elite Ice Hockey League,GB,10
 Q812802,,BeNe League,BE;NL,10
 Q979217,,Champ Rugby,GB,10
 Q1467826,,Rugby-Union-Europameisterschaft,DE,9
+Q16998646,,Netball Superleague,GB,9
 Q20028073,,Bayernliga Nord,DE,9
 Q2950239,,Scottish Premiership Division Two,GB,9
 Q3950976,,Northern Premier League Division One South,GB,9
@@ -230,6 +232,7 @@ Q993765,,Fußball-Verbandsliga Baden,DE,8
 Q114672261,,Serie A,IT,7
 Q11704330,,Tercera Catalana,ES,7
 Q1813957,,Anglian Combination,GB,7
+Q1824570,,Primera FEB,ES,7
 Q19601853,,EUHL,AT,7
 Q2135626,,Wearside Football League,GB,7
 Q2261131,,Scottish Premiership,GB,7
@@ -254,7 +257,6 @@ Q16331968,,Greek C Women's Football League,GR,6
 Q16642,,Six Nations Championship,FR;GB;IT,6
 Q1801613,,South of Scotland Football League,GB,6
 Q1824566,,Liga a IV-a,RO,6
-Q1824570,,Primera FEB,ES,6
 Q18547858,,Liga a IV-a Sibiu,RO,6
 Q20798387,,Central European Hockey League,BE;DE;NL,6
 Q2504807,,Liga Femenina de Baloncesto,ES,6
@@ -264,7 +266,6 @@ Q2949826,,Women's Premier League,GB,6
 Q2952038,,Liga I Feminin,RO,6
 Q3173989,,División de Honor de Béisbol,ES,6
 Q3718064,,Eccellenza Lazio,IT,6
-Q3832203,,Segunda FEB,ES,6
 Q5511147,,Landesliga Nordost,DE,6
 Q5646074,,Hampshire Premier League,GB,6
 Q66088007,,Primera Nacional de Fútbol (women),ES,6
@@ -298,6 +299,7 @@ Q30560738,,League of Legends European Championship,DE,5
 Q322125,,Handball-Bundesliga,DE,5
 Q3717991,,Eccellenza Campania,IT,5
 Q3750874,,LEB Plata,ES,5
+Q3832203,,Segunda FEB,ES,5
 Q4858272,,Northern Premier League Division One North,GB,5
 Q5284611,,"Tercera división, Grupo XIII",ES,5
 Q672075,,Superliga de Voleibol Masculina,ES,5
@@ -421,7 +423,6 @@ Q1476961,,Fußball-Regionalliga,DE,2
 Q1574545,,Handball-Oberliga Baden-Württemberg der Frauen,DE,2
 Q1574547,,Handball-Oberliga Baden-Württemberg der Männer,DE,2
 Q169519,,Deutsche Eishockey Liga,DE,2
-Q16998646,,Netball Superleague,GB,2
 Q17333756,,Preferred Regional Menorca,ES,2
 Q1756562,,Divizia A1 de volei feminin,RO,2
 Q1779116,,Greek A1 Women's Water Polo League,GR,2
@@ -563,6 +564,7 @@ Q14626725,,Scottish League Two,GB,1
 Q1476469,,Fußball-Landesliga Bayern,DE,1
 Q1477038,,Fußball-Rheinlandliga,DE,1
 Q14906080,,Promotiedivisie,NL,1
+Q15098367,,Fußball-Europameisterschaft 2024,DE,1
 Q15141004,,Nationalliga A,CH,1
 Q1546408,,Greek A1 League Men's Volleyball,GR,1
 Q15819154,,Handball-Oberliga Hessen,DE,1
@@ -715,7 +717,6 @@ Q599310,,Seconda Categoria,IT,1
 Q61974506,,Liga a V-a Suceava,RO,1
 Q63373129,,SPAR Premium League 2,CH,1
 Q63967570,,Eishockey-Hessenliga,DE,1
-Q642975,,Elite Ice Hockey League,GB,1
 Q6436644,,Kreisliga Schwaben-Mitte,DE,1
 Q64809001,,,ES,1
 Q6484470,,Landesliga Weser-Ems,DE,1
