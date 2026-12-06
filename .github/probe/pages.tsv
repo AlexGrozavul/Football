@@ -1,9 +1,8 @@
-# run 1: robots.txt, landing and terms pages only
-ROBOTS docs.football-data.org
-ROBOTS www.football-data.org
-ROBOTS api.openligadb.de
-ROBOTS www.openligadb.de
-https://www.football-data.org/
-https://docs.football-data.org/general/v4/index.html
-https://www.openligadb.de/
-https://api.openligadb.de/
+# run 2: terms first (OpenLigaDB notices, football-data.org API policies), then the documentation pages
+https://www.openligadb.de/nutzungsbedingungen
+https://www.openligadb.de/impressum
+https://docs.football-data.org/general/v4/policies.html
+https://docs.football-data.org/general/v4/lookup_tables.html
+https://docs.football-data.org/general/v4/match.html
+https://api.openligadb.de/swagger-initializer.js
+https://api.openligadb.de/swagger/v1/swagger.json
