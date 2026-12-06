@@ -356,7 +356,7 @@ Moved byte for byte from CLAUDE.md (old lines 148-1007, 2026-10-22). Long new en
 
 - `index.html` — the whole app. Single file, no framework, Leaflet from
   a copy in `vendor/` (from the unpkg CDN until 2026-10-02), four tabs: map, bucket list, ticket info and,
-  since 2026-10-04, **Me** (memberships and tickets held, kept on the device only - Conventions, "The Me tab"; since 2026-10-09 its first three sub-tabs show the attended matches and events from `data/attended.json` and the held tickets are the fourth - Conventions, "The Me tab's attended matches and events").
+  since 2026-10-04, **Me** (since 2026-12-06 with a fifth sub-tab, **Planned**: planned matches on the device only under `football-planner-planned` - Conventions, "Me > Planned"; memberships and tickets held, kept on the device only - Conventions, "The Me tab"; since 2026-10-09 its first three sub-tabs show the attended matches and events from `data/attended.json` and the held tickets are the fourth - Conventions, "The Me tab's attended matches and events").
   **Since 2026-10-04 the Ticket info tab holds rules only and the dated
   reminders are the Bucket list tab's** (Conventions, "Ticket info and
   the Bucket list"). **Since the same day the Bucket list tab has two
@@ -562,6 +562,7 @@ Moved byte for byte from CLAUDE.md (old lines 148-1007, 2026-10-22). Long new en
   and each holiday block's last day dropped, in a scratch copy, it failed
   49 of 195 checks.
 - `tools/test_me.js` — (since 2026-10-09 it also covers the Dark/Light theme: the toggle and its persistence, the pre-paint script, no colour literal outside the variable sets, 4.5:1 text contrast on every main tab, Me sub-tab and sheet in both themes, the light-tile fall-back to dark, the palette's distinctness, nothing overflowing at 390 px; and the translated interface: see "The interface is translated", 32 more checks) added 2026-10-04: the Me tab at 390x844, the clock
+- `tools/test_planned.js` — added 2026-12-06 with Me > Planned (match planner part 1). Its own fixture files (BL1, openligadb-bl2, fixture-links) served by route interception, the clock at 2026-12-02 10:00 Berlin, 360 px: "Plan this match" and "Planned" on the club sheet and the derby rows, adding by hand with its errors, the empty title, editing the title, the three kick-off statuses, the change note and OK, a fixture gone from the data, the school-day and same-day marks, past ordering, delete, the Me backup and the Matches export with an import that never overwrites a plan id, a bad plan refused, Romanian, and storage that throws. Run by `test-pages.yml`.
   at 2026-10-04 12:00 Berlin time. Fails if the four tabs do not fit the
   bottom bar (one wider than its slot, wrapped or off screen); if adding,
   editing or deleting a membership or a ticket goes wrong; if "Renewal due
