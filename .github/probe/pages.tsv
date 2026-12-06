@@ -1,0 +1,9 @@
+# run 1: robots.txt, landing and terms pages only
+ROBOTS docs.football-data.org
+ROBOTS www.football-data.org
+ROBOTS api.openligadb.de
+ROBOTS www.openligadb.de
+https://www.football-data.org/
+https://docs.football-data.org/general/v4/index.html
+https://www.openligadb.de/
+https://api.openligadb.de/
