@@ -2327,7 +2327,7 @@ const I18N = {
     'pl.ko.notFixed': 'Ora de start încă nestabilită',
     'pl.ko.unknown': 'Nu se știe dacă ora de start e stabilită',
     'pl.changed': 'Schimbat: era {when}',
-    'pl.ok': 'OK',
+    'pl.ok': 'Am înțeles',
     'pl.gone': 'Nu mai este în datele cu meciuri. Sunt arătate ultimele detalii cunoscute.',
     'pl.loadFail': 'Datele cu meciuri nu s-au putut încărca ({err}). Sunt arătate ultimele detalii cunoscute.',
     'pl.school': 'Zi de școală',
@@ -8550,7 +8550,7 @@ function meImportConfirm(){
     attNote = v3 ? ' ' + t('me.c.replacedAtt3', {att: attDeviceText(Object.keys(P.data.personal).length, P.data.imported.length, P.data.importedEvents.length)})
       : ' ' + t('me.c.replacedAtt', {att: attDeviceText(Object.keys(P.data.personal).length, P.data.imported.length)}) + ' ' + t('me.c.evKept');
   }
-  if(P.data.planned){                          // added beside this device's plans; an id already here is kept, never overwritten
+  if(P.data.planned?.length){                  // added beside this device's plans; an id already here is kept, never overwritten
     const pp = planImportPlan(P.data.planned);
     if(pp.error) attNote += ' ' + pp.error;
     else if(pp.add.length && !planSave(PLANS.concat(pp.add))) MEUI.blocked = true;
@@ -8633,7 +8633,7 @@ function renderMe(){
       `<button type="button" class="b" data-act="import" id="meImport">${esc(t('rt.sv.import'))}</button>` +
       `<input type="file" id="meFile" accept="application/json,.json" hidden></div>` +
     (P ? `<div class="mewarn" id="meConfirm" role="alert">${esc(t('me.holds', {name: P.name, counts: counts(P.data.memberships.length, P.data.tickets.length, P.data.favorites.length)}))}` +
-      (P.data.planned ? esc(', ' + (pp => pp.error || t('pl.i.counts', {a: pp.add.length, b: pp.kept}))(planImportPlan(P.data.planned))) : '') +
+      (P.data.planned?.length ? esc(', ' + (pp => pp.error || t('pl.i.counts', {a: pp.add.length, b: pp.kept}))(planImportPlan(P.data.planned))) : '') +
       (P.data.personal ? esc(', ' + t('me.plus', {att: attDeviceText(Object.keys(P.data.personal).length, P.data.imported.length, P.data.importedEvents ? P.data.importedEvents.length : null)})) : '') + `. ` +
       `${esc(t('me.replaces', {counts: counts(M.memberships.length, M.tickets.length, favs().size)}))}` +
       `<div class="acts"><button type="button" class="b go" data-act="import-yes">${esc(t('me.replace'))}</button>` +
@@ -9370,7 +9370,7 @@ function ioPlan(tab, data){
   }
   if(problems.length) return {error: t('imp.rejected', {reasons: problems.slice(0, 5).join(' | ') + (problems.length > 5 ? ` | +${problems.length - 5}` : '')})};
   const counts = t('io.counts', {n: c.added.length, m: c.skipped.length, k: Object.keys(notes).length}) + (orphans ? ' · ' + t('io.orphans', {j: orphans}) : '') +
-    (planned ? ' · ' + t('pl.i.counts', {a: planned.add.length, b: planned.kept}) : '');
+    (planned && data.planned.length ? ' · ' + t('pl.i.counts', {a: planned.add.length, b: planned.kept}) : '');
   return {added: c.added, skipped: c.skipped, notes, counts, planned};
 }
 async function ioImportFile(tab, file){

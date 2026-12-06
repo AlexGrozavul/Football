@@ -44,7 +44,7 @@ How to use: read the English and Romanian columns side by side and tell the assi
 | `pl.ko.notFixed` | Kick-off not yet fixed | Ora de start încă nestabilită |
 | `pl.ko.unknown` | Kick-off status not known | Nu se știe dacă ora de start e stabilită |
 | `pl.changed` | Changed: was {when} | Schimbat: era {when} |
-| `pl.ok` | OK | OK |
+| `pl.ok` | OK | Am înțeles |
 | `pl.gone` | Not in the fixture data any more. The last known details are shown. | Nu mai este în datele cu meciuri. Sunt arătate ultimele detalii cunoscute. |
 | `pl.loadFail` | The fixture data could not be loaded ({err}). The last known details are shown. | Datele cu meciuri nu s-au putut încărca ({err}). Sunt arătate ultimele detalii cunoscute. |
 | `pl.school` | School day | Zi de școală |
