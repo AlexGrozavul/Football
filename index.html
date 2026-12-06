@@ -716,8 +716,11 @@ if(m)m.setAttribute("content",t==="light"?"#f6f8fa":"#0d1117")})()</script>
   .lsw button{flex:1;min-width:0;min-height:44px;background:var(--surf);border:1px solid var(--line);border-radius:9px;color:var(--ink);
     font:inherit;font-size:14px;padding:6px 8px;cursor:pointer}
   .lsw button[aria-pressed="true"]{background:var(--t3);border-color:var(--t3);color:var(--on-accent);font-weight:600}
-  /* The Me sub-tabs: four labels in one row at 390 px; a long label wraps to two lines instead of overflowing. */
-  #meSubs button{flex:1 1 auto;font-size:13px;padding:6px 3px 7px;line-height:1.15;overflow-wrap:anywhere}
+  /* The Me sub-tabs: five labels in one row at 360 px (Planned joined on 2026-12-06). The first four keep their
+     natural width and never break inside a word; only the long last label shrinks and wraps, at its "/" first. */
+  #meSubs{gap:2px}
+  #meSubs button{flex:1 0 auto;font-size:12.5px;padding:6px 4px 7px;line-height:1.15;white-space:nowrap;min-width:44px}
+  #meSubs #meTabTix{flex:1 1 auto;min-width:0;white-space:normal;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -2293,7 +2296,7 @@ const I18N = {
   ro: {
     'me.tabs.aria': 'Secțiunile din Eu',
     'me.tab.stats': 'Statistici', 'me.tab.matches': 'Meciuri', 'me.tab.events': 'Evenimente', 'me.tab.tix': 'Bilete/Abonamente',
-    'me.tab.planned': 'Planificate',
+    'me.tab.planned': 'În plan',
     'pl.h': 'Meciuri planificate ({n})',
     'pl.note': 'Păstrate doar pe acest dispozitiv, ca meciurile importate. Sunt în copia de siguranță din Eu (Bilete/Abonamente) și în exportul de la Meciuri. Nu sunt puse niciodată într-un calendar.',
     'pl.none': 'Niciun meci planificat încă. Apasă „Planifică meciul” la un meci din program (Programul unui club, lista unui traseu, un derby) sau adaugă unul de mână.',

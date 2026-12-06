@@ -105,8 +105,12 @@ const server = http.createServer((req, res) => {
     return {sw: el.scrollWidth, cw: el.clientWidth, doc: document.documentElement.scrollWidth, over: over.slice(0, 4).map(x => x.tagName + '.' + x.className)};
   });
   const noSideways = (name, s) => check(name, s.sw <= s.cw && s.doc <= W && !s.over.length, JSON.stringify(s));
-  const subsFit = page => page.evaluate(() => [...document.querySelectorAll('#meSubs button')].filter(b => { const r = b.getBoundingClientRect();
-    return b.scrollWidth > b.clientWidth + 1 || r.right > innerWidth + 1 || r.left < -1; }).map(b => b.textContent));
+  // A label that overflows, sits off screen, or takes more lines than allowed (the first four: one line; the last: two).
+  const subsFit = page => page.evaluate(() => [...document.querySelectorAll('#meSubs button')].map((b, i, all) => {
+    const r = b.getBoundingClientRect(), g = document.createRange(); g.selectNodeContents(b);
+    const lines = new Set([...g.getClientRects()].map(x => Math.round(x.top))).size;
+    return {t: b.textContent, w: Math.round(r.width), lines, bad: b.scrollWidth > b.clientWidth + 1 || r.right > innerWidth + 1 || r.left < -1 || lines > (i === all.length - 1 ? 2 : 1)};
+  })).then(a => a.some(x => x.bad) ? a.map(x => `${x.t}:${x.w}px:${x.lines}${x.bad ? '!' : ''}`) : []);
 
   // ---------------------------------------------------------------- planning from the fixture data
   const ctx = await newCtx();
@@ -305,7 +309,7 @@ const server = http.createServer((req, res) => {
   await page.click('#meTabPlanned'); await page.waitForSelector('#plTitle'); await page.waitForTimeout(150);
   const ro = await page.evaluate(() => ({h: document.getElementById('plTitle').textContent, tabs: [...document.querySelectorAll('#meSubs button')].map(b => b.textContent.trim()),
     first: document.querySelector('#plList .pcard')?.innerText.replace(/\s+/g, ' ')}));
-  check('Romanian: the tab, the heading and the card texts change', ro.tabs.join() === 'Statistici,Meciuri,Planificate,Evenimente,Bilete/Abonamente' && /^Meciuri planificate/.test(ro.h) && /Etapa 14/.test(ro.first) && /Ora de start stabilită/.test(ro.first), JSON.stringify(ro));
+  check('Romanian: the tab, the heading and the card texts change', ro.tabs.join() === 'Statistici,Meciuri,În plan,Evenimente,Bilete/Abonamente' && /^Meciuri planificate/.test(ro.h) && /Etapa 14/.test(ro.first) && /Ora de start stabilită/.test(ro.first), JSON.stringify(ro));
   noSideways('360 px, Romanian, with a long title: no sideways scroll', await sideways(page));
   check('360 px, Romanian: the five Me sub-tabs fit', !(await subsFit(page)).length, (await subsFit(page)).join());
   await page.evaluate(() => setLang('en'));

@@ -13,7 +13,7 @@ How to use: read the English and Romanian columns side by side and tell the assi
 | `me.tab.matches` | Matches | Meciuri |
 | `me.tab.events` | Events | Evenimente |
 | `me.tab.tix` | Tickets/Memberships | Bilete/Abonamente |
-| `me.tab.planned` | Planned | Planificate |
+| `me.tab.planned` | Planned | În plan |
 | `pl.h` | Planned matches ({n}) | Meciuri planificate ({n}) |
 | `pl.note` | Kept on this device only, like imported matches. They are in the Me backup (Tickets/Memberships) and in the Matches export. Never put in a calendar. | Păstrate doar pe acest dispozitiv, ca meciurile importate. Sunt în copia de siguranță din Eu (Bilete/Abonamente) și în exportul de la Meciuri. Nu sunt puse niciodată într-un calendar. |
 | `pl.none` | No planned matches yet. Tap “Plan this match” on a fixture (a club’s Fixtures, a route’s list, a derby), or add one by hand. | Niciun meci planificat încă. Apasă „Planifică meciul” la un meci din program (Programul unui club, lista unui traseu, un derby) sau adaugă unul de mână. |
