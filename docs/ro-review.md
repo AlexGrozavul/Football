@@ -4,7 +4,7 @@
 
 How to use: read the English and Romanian columns side by side and tell the assistant which rows to change (give the key). Translations of texts that come from the data files are further down, in their own section (they live in `data/ro/*.json`). `{n}`, `{name}` and the like are filled in by the page; keep them as they are.
 
-1410 rows, in the order of the dictionary in `index.html` (`I18N`). Generated from it, so a change to the dictionary should be followed by regenerating this file.
+1464 rows, in the order of the dictionary in `index.html` (`I18N`). Generated from it, so a change to the dictionary should be followed by regenerating this file.
 
 | key | English | Română |
 |---|---|---|
@@ -13,6 +13,60 @@ How to use: read the English and Romanian columns side by side and tell the assi
 | `me.tab.matches` | Matches | Meciuri |
 | `me.tab.events` | Events | Evenimente |
 | `me.tab.tix` | Tickets/Memberships | Bilete/Abonamente |
+| `me.tab.planned` | Planned | În plan |
+| `pl.h` | Planned matches ({n}) | Meciuri planificate ({n}) |
+| `pl.note` | Kept on this device only, like imported matches. They are in the Me backup (Tickets/Memberships) and in the Matches export. Never put in a calendar. | Păstrate doar pe acest dispozitiv, ca meciurile importate. Sunt în copia de siguranță din Eu (Bilete/Abonamente) și în exportul de la Meciuri. Nu sunt puse niciodată într-un calendar. |
+| `pl.none` | No planned matches yet. Tap “Plan this match” on a fixture (a club’s Fixtures, a route’s list, a derby), or add one by hand. | Niciun meci planificat încă. Apasă „Planifică meciul” la un meci din program (Programul unui club, lista unui traseu, un derby) sau adaugă unul de mână. |
+| `pl.add` | Add a match by hand | Adaugă un meci de mână |
+| `pl.f.title` | Title (optional, up to 80 characters; empty shows “Home v Away”) | Titlu (opțional, până la 80 de caractere; gol arată „Gazde vs Oaspeți”) |
+| `pl.f.home` | Home team | Echipa gazdă |
+| `pl.f.away` | Away team | Echipa oaspete |
+| `pl.f.clubs` | Type a name, or choose one of the map’s clubs. | Scrie un nume sau alege unul dintre cluburile de pe hartă. |
+| `pl.f.comp` | Competition | Competiție |
+| `pl.f.round` | Round or matchday (optional) | Etapă sau rundă (opțional) |
+| `pl.f.date` | Date | Data |
+| `pl.f.time` | Kick-off, German time (optional) | Ora de start, ora Germaniei (opțional) |
+| `pl.f.ground` | Ground (optional) | Stadion (opțional) |
+| `pl.save` | Save | Salvează |
+| `pl.e.home` | Enter the home team. | Scrie echipa gazdă. |
+| `pl.e.away` | Enter the away team. | Scrie echipa oaspete. |
+| `pl.e.comp` | Enter the competition. | Scrie competiția. |
+| `pl.e.date` | Enter a real date. | Scrie o dată reală. |
+| `pl.e.time` | Enter the time as HH:MM, for example 15:30. | Scrie ora ca HH:MM, de exemplu 15:30. |
+| `pl.e.long` | Too long: at most {max} characters. | Prea lung: cel mult {max} de caractere. |
+| `pl.planBtn` | Plan this match | Planifică meciul |
+| `pl.planned` | Planned | Planificat |
+| `pl.planAria` | Plan this match: {match} | Planifică meciul: {match} |
+| `pl.matchday` | Matchday {n} | Etapa {n} |
+| `pl.ground` | Ground: {name} | Stadion: {name} |
+| `pl.groundNone` | Ground not known | Stadion necunoscut |
+| `pl.ko.fixed` | Kick-off fixed | Ora de start stabilită |
+| `pl.ko.notFixed` | Kick-off not yet fixed | Ora de start încă nestabilită |
+| `pl.ko.unknown` | Kick-off status not known | Nu se știe dacă ora de start e stabilită |
+| `pl.changed` | Changed: was {when} | Schimbat: era {when} |
+| `pl.ok` | OK | Am înțeles |
+| `pl.gone` | Not in the fixture data any more. The last known details are shown. | Nu mai este în datele cu meciuri. Sunt arătate ultimele detalii cunoscute. |
+| `pl.loadFail` | The fixture data could not be loaded ({err}). The last known details are shown. | Datele cu meciuri nu s-au putut încărca ({err}). Sunt arătate ultimele detalii cunoscute. |
+| `pl.school` | School day | Zi de școală |
+| `pl.sameDay` | {n} planned matches this day | {n} meciuri planificate în această zi |
+| `pl.schoolNote` | “School day”: Monday to Friday, outside the school holidays entered in the app. Public holidays and movable school days are not in the app’s data, so such a day may still be free. Dates the holidays file does not cover get no mark. | „Zi de școală”: de luni până vineri, în afara vacanțelor școlare introduse în aplicație. Sărbătorile legale și zilele școlare mobile nu sunt în datele aplicației, deci o astfel de zi poate fi totuși liberă. Datele pe care fișierul de vacanțe nu le acoperă nu primesc niciun semn. |
+| `pl.past` | past | trecut |
+| `pl.byHand` | added by hand | adăugat de mână |
+| `pl.editTitle` | Edit title | Schimbă titlul |
+| `pl.delete` | Delete | Șterge |
+| `pl.delQ` | Delete “{title}”? This cannot be undone. | Ștergi „{title}”? Nu se poate anula. |
+| `pl.full` | At most {max} planned matches. Delete one first. | Cel mult {max} de meciuri planificate. Șterge mai întâi unul. |
+| `pl.blocked` | This browser does not let the page save on this device, so plans cannot be kept. | Acest browser nu lasă pagina să salveze pe acest dispozitiv, deci planurile nu pot fi păstrate. |
+| `pl.saveFail` | The plan could not be saved on this device. | Planul nu s-a putut salva pe acest dispozitiv. |
+| `pl.skipped.one` | 1 stored plan could not be read and is not shown. | 1 plan salvat nu a putut fi citit și nu este arătat. |
+| `pl.skipped.other` | {n} stored plans could not be read and are not shown. | {n} planuri salvate nu au putut fi citite și nu sunt arătate. |
+| `pl.i.bad` | planned match {n}: “{f}” is missing or not valid | meciul planificat {n}: „{f}” lipsește sau nu e valid |
+| `pl.i.sameId` | planned match {n}: the same id appears twice in the file | meciul planificat {n}: același id apare de două ori în fișier |
+| `pl.i.noList` | “planned” is not a list | „planned” nu este o listă |
+| `pl.i.counts` | {a} planned matches to add, {b} already on this device (kept as they are) | {a} meciuri planificate de adăugat, {b} deja pe acest dispozitiv (păstrate cum sunt) |
+| `pl.i.over` | more than {max} planned matches in all; nothing was stored | peste {max} de meciuri planificate în total; nu s-a salvat nimic |
+| `pl.i.added` | {a} planned matches added, {b} already on this device kept as they are. | {a} meciuri planificate adăugate, {b} deja pe acest dispozitiv păstrate cum sunt. |
+| `pl.inFile` | Planned matches in the file: {n}. | Meciuri planificate în fișier: {n}. |
 | `att.close` | Close | Închide |
 | `att.loading` | Loading… | Se încarcă… |
 | `att.loadFailed` | Could not load data/attended.json — {err} | Nu s-a putut încărca data/attended.json — {err} |

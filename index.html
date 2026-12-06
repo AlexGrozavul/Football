@@ -631,6 +631,23 @@ if(m)m.setAttribute("content",t==="light"?"#f6f8fa":"#0d1117")})()</script>
     margin:10px 0;font-size:13px}
   .me .mesec{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
   .me .mesec h2{flex:1;margin-bottom:9px}
+  /* Me > Planned (2026-12-06) */
+  .plan .pcard{border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:0 0 9px;background:var(--surf);overflow-wrap:anywhere}
+  .plan .pcard.past{opacity:.8}
+  .plan .pcard h3{font-size:15px;margin:0 0 3px;font-weight:600}
+  .plan .pl{font-size:13px;color:var(--dim);margin:1px 0}
+  .plan .pl.who{color:var(--ink);font-size:14px}
+  .plan .pnote{font-size:12.5px;margin:5px 0;padding:5px 8px;border-radius:7px;background:var(--field);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .plan .pnote span{flex:1;min-width:0}
+  .plan .pmarks{margin-top:5px;display:flex;gap:5px;flex-wrap:wrap}
+  .plan .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:7px}
+  .plan form{display:grid;gap:7px;margin:0 0 12px}
+  .plan form label{display:grid;gap:3px;font-size:13px;color:var(--dim)}
+  .plan form input{font:inherit;font-size:15px;padding:7px 8px;border:1px solid var(--line);border-radius:7px;background:var(--field);color:var(--ink);min-width:0;width:100%;box-sizing:border-box}
+  .plan form .err{color:var(--bad);font-size:12px}
+  .fx .pbtn,.pbtn{font:inherit;font-size:12px;padding:3px 9px;margin-top:4px;border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:999px;cursor:pointer}
+  .ptag{display:inline-block;font-size:12px;margin-top:4px;padding:2px 8px;border-radius:999px;background:var(--sel);color:var(--ink)}
+  .rplans{display:flex;flex-direction:column;gap:2px;margin:-2px 0 6px 22px;font-size:12px;color:var(--faint)}
   .me button.b{min-height:44px;background:var(--surf);border:1px solid var(--line);border-radius:9px;color:var(--ink);
     font:inherit;font-size:13.5px;padding:0 13px;cursor:pointer}
   .me button.b.go{background:var(--t3);border-color:var(--t3);color:var(--on-accent);font-weight:600}
@@ -699,8 +716,11 @@ if(m)m.setAttribute("content",t==="light"?"#f6f8fa":"#0d1117")})()</script>
   .lsw button{flex:1;min-width:0;min-height:44px;background:var(--surf);border:1px solid var(--line);border-radius:9px;color:var(--ink);
     font:inherit;font-size:14px;padding:6px 8px;cursor:pointer}
   .lsw button[aria-pressed="true"]{background:var(--t3);border-color:var(--t3);color:var(--on-accent);font-weight:600}
-  /* The Me sub-tabs: four labels in one row at 390 px; a long label wraps to two lines instead of overflowing. */
-  #meSubs button{flex:1 1 auto;font-size:13px;padding:6px 3px 7px;line-height:1.15;overflow-wrap:anywhere}
+  /* The Me sub-tabs: five labels in one row at 360 px (Planned joined on 2026-12-06). The first four keep their
+     natural width and never break inside a word; only the long last label shrinks and wraps, at its "/" first. */
+  #meSubs{gap:2px}
+  #meSubs button{flex:1 0 auto;font-size:12.5px;padding:6px 4px 7px;line-height:1.15;white-space:nowrap;min-width:44px}
+  #meSubs #meTabTix{flex:1 1 auto;min-width:0;white-space:normal;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -812,11 +832,13 @@ if(m)m.setAttribute("content",t==="light"?"#f6f8fa":"#0d1117")})()</script>
       <div class="btabs" role="tablist" id="meSubs" data-i18n-aria="me.tabs.aria">
         <button type="button" role="tab" id="meTabStats" data-sub="stats" aria-selected="true" aria-controls="meStats" data-i18n="me.tab.stats">Stats</button>
         <button type="button" role="tab" id="meTabMatches" data-sub="matches" aria-selected="false" aria-controls="meMatches" data-i18n="me.tab.matches">Matches</button>
+        <button type="button" role="tab" id="meTabPlanned" data-sub="planned" aria-selected="false" aria-controls="mePlanned" data-i18n="me.tab.planned">Planned</button>
         <button type="button" role="tab" id="meTabEvents" data-sub="events" aria-selected="false" aria-controls="meEvents" data-i18n="me.tab.events">Events</button>
         <button type="button" role="tab" id="meTabTix" data-sub="tix" aria-selected="false" aria-controls="meBody" data-i18n="me.tab.tix">Tickets/Memberships</button>
       </div>
       <div class="att" id="meStats" role="tabpanel" aria-labelledby="meTabStats"></div>
       <div class="att" id="meMatches" role="tabpanel" aria-labelledby="meTabMatches" hidden></div>
+      <div class="att plan" id="mePlanned" role="tabpanel" aria-labelledby="meTabPlanned" hidden></div>
       <div class="att" id="meEvents" role="tabpanel" aria-labelledby="meTabEvents" hidden></div>
       <div class="me" id="meBody" role="tabpanel" aria-labelledby="meTabTix" hidden></div>
     </div></div>
@@ -909,6 +931,60 @@ const I18N = {
   en: {
     'me.tabs.aria': 'Me sections',
     'me.tab.stats': 'Stats', 'me.tab.matches': 'Matches', 'me.tab.events': 'Events', 'me.tab.tix': 'Tickets/Memberships',
+    'me.tab.planned': 'Planned',
+    'pl.h': 'Planned matches ({n})',
+    'pl.note': 'Kept on this device only, like imported matches. They are in the Me backup (Tickets/Memberships) and in the Matches export. Never put in a calendar.',
+    'pl.none': 'No planned matches yet. Tap “Plan this match” on a fixture (a club’s Fixtures, a route’s list, a derby), or add one by hand.',
+    'pl.add': 'Add a match by hand',
+    'pl.f.title': 'Title (optional, up to 80 characters; empty shows “Home v Away”)',
+    'pl.f.home': 'Home team',
+    'pl.f.away': 'Away team',
+    'pl.f.clubs': 'Type a name, or choose one of the map’s clubs.',
+    'pl.f.comp': 'Competition',
+    'pl.f.round': 'Round or matchday (optional)',
+    'pl.f.date': 'Date',
+    'pl.f.time': 'Kick-off, German time (optional)',
+    'pl.f.ground': 'Ground (optional)',
+    'pl.save': 'Save',
+    'pl.e.home': 'Enter the home team.',
+    'pl.e.away': 'Enter the away team.',
+    'pl.e.comp': 'Enter the competition.',
+    'pl.e.date': 'Enter a real date.',
+    'pl.e.time': 'Enter the time as HH:MM, for example 15:30.',
+    'pl.e.long': 'Too long: at most {max} characters.',
+    'pl.planBtn': 'Plan this match',
+    'pl.planned': 'Planned',
+    'pl.planAria': 'Plan this match: {match}',
+    'pl.matchday': 'Matchday {n}',
+    'pl.ground': 'Ground: {name}',
+    'pl.groundNone': 'Ground not known',
+    'pl.ko.fixed': 'Kick-off fixed',
+    'pl.ko.notFixed': 'Kick-off not yet fixed',
+    'pl.ko.unknown': 'Kick-off status not known',
+    'pl.changed': 'Changed: was {when}',
+    'pl.ok': 'OK',
+    'pl.gone': 'Not in the fixture data any more. The last known details are shown.',
+    'pl.loadFail': 'The fixture data could not be loaded ({err}). The last known details are shown.',
+    'pl.school': 'School day',
+    'pl.sameDay': '{n} planned matches this day',
+    'pl.schoolNote': '“School day”: Monday to Friday, outside the school holidays entered in the app. Public holidays and movable school days are not in the app’s data, so such a day may still be free. Dates the holidays file does not cover get no mark.',
+    'pl.past': 'past',
+    'pl.byHand': 'added by hand',
+    'pl.editTitle': 'Edit title',
+    'pl.delete': 'Delete',
+    'pl.delQ': 'Delete “{title}”? This cannot be undone.',
+    'pl.full': 'At most {max} planned matches. Delete one first.',
+    'pl.blocked': 'This browser does not let the page save on this device, so plans cannot be kept.',
+    'pl.saveFail': 'The plan could not be saved on this device.',
+    'pl.skipped.one': '1 stored plan could not be read and is not shown.',
+    'pl.skipped.other': '{n} stored plans could not be read and are not shown.',
+    'pl.i.bad': 'planned match {n}: “{f}” is missing or not valid',
+    'pl.i.sameId': 'planned match {n}: the same id appears twice in the file',
+    'pl.i.noList': '“planned” is not a list',
+    'pl.i.counts': '{a} planned matches to add, {b} already on this device (kept as they are)',
+    'pl.i.over': 'more than {max} planned matches in all; nothing was stored',
+    'pl.i.added': '{a} planned matches added, {b} already on this device kept as they are.',
+    'pl.inFile': 'Planned matches in the file: {n}.',
     'att.close': 'Close', 'att.loading': 'Loading…',
     'att.loadFailed': 'Could not load data/attended.json — {err}',
     'att.noMatches': 'No matches added yet. To add one, open “Add a match” above.', 'att.noEvents': 'No events added yet. To add one, open “Add an event” above.',
@@ -2220,6 +2296,60 @@ const I18N = {
   ro: {
     'me.tabs.aria': 'Secțiunile din Eu',
     'me.tab.stats': 'Statistici', 'me.tab.matches': 'Meciuri', 'me.tab.events': 'Evenimente', 'me.tab.tix': 'Bilete/Abonamente',
+    'me.tab.planned': 'În plan',
+    'pl.h': 'Meciuri planificate ({n})',
+    'pl.note': 'Păstrate doar pe acest dispozitiv, ca meciurile importate. Sunt în copia de siguranță din Eu (Bilete/Abonamente) și în exportul de la Meciuri. Nu sunt puse niciodată într-un calendar.',
+    'pl.none': 'Niciun meci planificat încă. Apasă „Planifică meciul” la un meci din program (Programul unui club, lista unui traseu, un derby) sau adaugă unul de mână.',
+    'pl.add': 'Adaugă un meci de mână',
+    'pl.f.title': 'Titlu (opțional, până la 80 de caractere; gol arată „Gazde vs Oaspeți”)',
+    'pl.f.home': 'Echipa gazdă',
+    'pl.f.away': 'Echipa oaspete',
+    'pl.f.clubs': 'Scrie un nume sau alege unul dintre cluburile de pe hartă.',
+    'pl.f.comp': 'Competiție',
+    'pl.f.round': 'Etapă sau rundă (opțional)',
+    'pl.f.date': 'Data',
+    'pl.f.time': 'Ora de start, ora Germaniei (opțional)',
+    'pl.f.ground': 'Stadion (opțional)',
+    'pl.save': 'Salvează',
+    'pl.e.home': 'Scrie echipa gazdă.',
+    'pl.e.away': 'Scrie echipa oaspete.',
+    'pl.e.comp': 'Scrie competiția.',
+    'pl.e.date': 'Scrie o dată reală.',
+    'pl.e.time': 'Scrie ora ca HH:MM, de exemplu 15:30.',
+    'pl.e.long': 'Prea lung: cel mult {max} de caractere.',
+    'pl.planBtn': 'Planifică meciul',
+    'pl.planned': 'Planificat',
+    'pl.planAria': 'Planifică meciul: {match}',
+    'pl.matchday': 'Etapa {n}',
+    'pl.ground': 'Stadion: {name}',
+    'pl.groundNone': 'Stadion necunoscut',
+    'pl.ko.fixed': 'Ora de start stabilită',
+    'pl.ko.notFixed': 'Ora de start încă nestabilită',
+    'pl.ko.unknown': 'Nu se știe dacă ora de start e stabilită',
+    'pl.changed': 'Schimbat: era {when}',
+    'pl.ok': 'Am înțeles',
+    'pl.gone': 'Nu mai este în datele cu meciuri. Sunt arătate ultimele detalii cunoscute.',
+    'pl.loadFail': 'Datele cu meciuri nu s-au putut încărca ({err}). Sunt arătate ultimele detalii cunoscute.',
+    'pl.school': 'Zi de școală',
+    'pl.sameDay': '{n} meciuri planificate în această zi',
+    'pl.schoolNote': '„Zi de școală”: de luni până vineri, în afara vacanțelor școlare introduse în aplicație. Sărbătorile legale și zilele școlare mobile nu sunt în datele aplicației, deci o astfel de zi poate fi totuși liberă. Datele pe care fișierul de vacanțe nu le acoperă nu primesc niciun semn.',
+    'pl.past': 'trecut',
+    'pl.byHand': 'adăugat de mână',
+    'pl.editTitle': 'Schimbă titlul',
+    'pl.delete': 'Șterge',
+    'pl.delQ': 'Ștergi „{title}”? Nu se poate anula.',
+    'pl.full': 'Cel mult {max} de meciuri planificate. Șterge mai întâi unul.',
+    'pl.blocked': 'Acest browser nu lasă pagina să salveze pe acest dispozitiv, deci planurile nu pot fi păstrate.',
+    'pl.saveFail': 'Planul nu s-a putut salva pe acest dispozitiv.',
+    'pl.skipped.one': '1 plan salvat nu a putut fi citit și nu este arătat.',
+    'pl.skipped.other': '{n} planuri salvate nu au putut fi citite și nu sunt arătate.',
+    'pl.i.bad': 'meciul planificat {n}: „{f}” lipsește sau nu e valid',
+    'pl.i.sameId': 'meciul planificat {n}: același id apare de două ori în fișier',
+    'pl.i.noList': '„planned” nu este o listă',
+    'pl.i.counts': '{a} meciuri planificate de adăugat, {b} deja pe acest dispozitiv (păstrate cum sunt)',
+    'pl.i.over': 'peste {max} de meciuri planificate în total; nu s-a salvat nimic',
+    'pl.i.added': '{a} meciuri planificate adăugate, {b} deja pe acest dispozitiv păstrate cum sunt.',
+    'pl.inFile': 'Meciuri planificate în fișier: {n}.',
     'att.close': 'Închide', 'att.loading': 'Se încarcă…',
     'att.loadFailed': 'Nu s-a putut încărca data/attended.json — {err}',
     'att.noMatches': 'Niciun meci adăugat încă. Ca să adaugi unul, deschide „Adaugă un meci” mai sus.', 'att.noEvents': 'Niciun eveniment adăugat încă. Ca să adaugi unul, deschide „Adaugă un eveniment” mai sus.',
@@ -3622,7 +3752,7 @@ function applyLang(){
   if(COMPS){ renderCompList(); const cs = document.getElementById('csheetBody').dataset.open; if(shown('csheet') && cs) openCSheet(cs); }
   /* Me: the attended sub-tabs and their detail sheet, then Tickets/Memberships (unless a form is open: typed text is not thrown away). */
   const open = document.getElementById('asheetBody').dataset.open, wasOpen = shown('asheet');
-  if(ATT.sub !== 'tix' && ATT.data) renderAtt();
+  if(ATT.sub !== 'tix' && (ATT.data || ATT.sub === 'planned')) renderAtt();
   if(!MEUI.form) renderMe();
   if(wasOpen && open && ATT.data){ const [k, ...rest] = open.split(':'); openASheet(k, rest.join(':')); }
 }
@@ -3725,7 +3855,7 @@ function setShowFile(on){
   try{ localStorage.setItem(SHOWFILE_KEY, SHOWFILE ? '1' : '0'); }catch(e){ /* blocked: this visit only */ }
   syncSettingsButtons();
   SUG.cache = {};
-  if(ATT.sub !== 'tix' && ATT.data) renderAtt();
+  if(ATT.sub !== 'tix' && (ATT.data || ATT.sub === 'planned')) renderAtt();
 }
 function setTxOriginal(on){
   TX_ORIG = !!on;
@@ -4700,7 +4830,7 @@ function fxRow(m, teamId){
     ? ` <span class="tag">${esc(t('fx.noResult'))}</span>` : '';
   return `<div class="fx"><span class="when">${fxWhen(m)}</span>` +
     `<span class="who"><em>${esc(t(home ? 'fx.h' : 'fx.a'))}</em>${esc(t(home ? 'fx.v' : 'fx.at'))} ${esc(opp?.name || t('fx.oppNotSet'))}${odd}${noResult}` +
-    `<span class="comp" data-content>${esc(m._comp)}</span></span>${score}</div>`;
+    `<span class="comp" data-content>${esc(m._comp)}</span>${planBtn(m)}</span>${score}</div>`;
 }
 
 /* What the fixture sources cover, in plain words: football-data.org's free
@@ -4754,7 +4884,7 @@ async function fixturesHtml(club){
         if(seen.has(key)) continue;
         if(String(m.home?.id) === link.teamId || String(m.away?.id) === link.teamId){
           seen.add(key);
-          matches.push(Object.assign({_comp: comp.label, _team: link.teamId}, m));
+          matches.push(Object.assign({_comp: comp.label, _team: link.teamId, _src: link.source, _file: comp.file}, m));
         }
       }
     }
@@ -5477,7 +5607,7 @@ async function homeOnDay(club, day, links){
       for(const m of f.v.matches || []){
         if(String(m.home?.id) !== link.teamId) continue;
         if(!m._day){ undated++; continue; }
-        const hit = Object.assign({_comp: comp.label}, m);
+        const hit = Object.assign({_comp: comp.label, _src: link.source, _file: comp.file}, m);
         if(!m._provisional && m._day === day) fixed.push(hit);
         else if(m._provisional && dayGap(m._day, day) <= PROVISIONAL_SLACK_DAYS) maybe.push(hit);
       }
@@ -6260,7 +6390,9 @@ async function renderRouteList(){
     return `<button class="rclub" data-i="${i}"><i style="background:${tv(c.tier)}"></i>` +
       `<span class="rn">${esc(c.name || c.id)}` +
       `<span class="rd">${esc(t('rl.fromRoad', {off: r.off < 10 ? nf(r.off, 1) : nf(r.off, 0), along: nf(r.along, 0)}))}</span>${extra}` +
-      `<span class="meta">${tags}</span></span></button>`;
+      `<span class="meta">${tags}</span></span></button>` +
+      ((r.fx?.state === 'home' || r.fx?.state === 'maybe') && r.fx.matches.length ? `<div class="rplans">` + r.fx.matches.map(m =>
+        `<span>${r.fx.matches.length > 1 ? esc(`${t('fx.v')} ${m.away?.name || t('fx.oppNotSet')}`) + ' ' : ''}${planBtn(m)}</span>`).join('') + `</div>` : '');
   }).join('') : `<p class="unavail">${esc(t('rl.none'))}</p>`) +
   (!links.ok ? `<div class="sub">${esc(t('rl.linksFail2', {err: links.err}))}</div>` : '') +
   `<div class="sub">${esc(t('rl.note'))}</div>`;
@@ -6438,7 +6570,7 @@ async function derbyMeetings(d){
         const key = la.source + ':' + m.id;
         if(seen.has(key)) continue;
         seen.add(key);
-        found.push(Object.assign({_comp: comp.label}, m));
+        found.push(Object.assign({_comp: comp.label, _src: la.source, _file: comp.file}, m));
       }
     }
   }
@@ -6456,7 +6588,7 @@ function meetingRow(m){
   const prov = m._provisional && !timeNotSet(m) ? ` <span class="notime">${esc(t('rl.prov'))}</span>` : '';
   return `<div class="fx"><span class="when">${fxWhen(m)}</span>` +
     `<span class="who">${esc(m.home?.name || t('mt.homeNotSet'))} ${esc(t('fx.v'))} ${esc(m.away?.name || t('mt.awayNotSet'))}${odd}${prov}` +
-    `<span class="comp">${esc(m._comp)}</span></span>${score}</div>`;
+    `<span class="comp">${esc(m._comp)}</span>${planBtn(m)}</span>${score}</div>`;
 }
 
 let DERBY_LAST = null;     // the derby whose detail is open, to redraw it when the language changes
@@ -8260,7 +8392,7 @@ function icsFor(kind, rec){
    this device, after saying what it holds and what it would replace. */
 function meExport(){
   const M = meLoad();
-  persLoad(); impLoad();
+  persLoad(); impLoad(); planLoad();
   const personal = {};
   for(const k of Object.keys(PERS)){
     const v = PERS[k], rec = {};
@@ -8271,13 +8403,13 @@ function meExport(){
   const data = {format: ME_FORMAT, version: ME_FILE_VERSION, exportedAt: new Date().toISOString(),
     memberships: M.memberships, tickets: M.tickets, favorites: [...favs()],
     settings: {renewWindowDays: M.settings.renewWindowDays},
-    personal, importedMatches: IMP, importedEvents: IMP_EV,
+    personal, importedMatches: IMP, importedEvents: IMP_EV, planned: PLANS,
     notIncluded: 'Photos and videos stay in this browser only; they are not in this file.'};   // file content: the same in every language
   const name = `football-planner-me-${todayISO()}.json`;
   meDownload(name, JSON.stringify(data, null, 1), 'application/json');
   meBackedUp();
   MEUI.msg = t('me.exported', {counts: counts(M.memberships.length, M.tickets.length, data.favorites.length), name,
-    att: attDeviceText(Object.keys(personal).length, IMP.length, IMP_EV.length)});
+    att: attDeviceText(Object.keys(personal).length, IMP.length, IMP_EV.length)}) + ' ' + t('pl.inFile', {n: PLANS.length});
   MEUI.msgKind = 'ok';
   renderMe();
 }
@@ -8366,6 +8498,10 @@ function meCheckFile(data, fileIds, fileEvIds){
       out.personal[k] = rec;
     }
   }
+  if(data.planned != null){
+    const pp = planImportPlan(data.planned);
+    if(pp.error) errs.push(pp.error); else out.planned = data.planned;
+  }
   const w = data.settings?.renewWindowDays;
   out.renewWindowDays = ME_DEFAULTS.renewWindowDays;
   if(w != null){
@@ -8413,6 +8549,12 @@ function meImportConfirm(){
     persLoad(); impLoad();
     attNote = v3 ? ' ' + t('me.c.replacedAtt3', {att: attDeviceText(Object.keys(P.data.personal).length, P.data.imported.length, P.data.importedEvents.length)})
       : ' ' + t('me.c.replacedAtt', {att: attDeviceText(Object.keys(P.data.personal).length, P.data.imported.length)}) + ' ' + t('me.c.evKept');
+  }
+  if(P.data.planned?.length){                  // added beside this device's plans; an id already here is kept, never overwritten
+    const pp = planImportPlan(P.data.planned);
+    if(pp.error) attNote += ' ' + pp.error;
+    else if(pp.add.length && !planSave(PLANS.concat(pp.add))) MEUI.blocked = true;
+    else attNote += ' ' + t('pl.i.added', {a: pp.add.length, b: pp.kept});
   }
   meBackedUp();
   MEUI.pending = null;
@@ -8491,6 +8633,7 @@ function renderMe(){
       `<button type="button" class="b" data-act="import" id="meImport">${esc(t('rt.sv.import'))}</button>` +
       `<input type="file" id="meFile" accept="application/json,.json" hidden></div>` +
     (P ? `<div class="mewarn" id="meConfirm" role="alert">${esc(t('me.holds', {name: P.name, counts: counts(P.data.memberships.length, P.data.tickets.length, P.data.favorites.length)}))}` +
+      (P.data.planned?.length ? esc(', ' + (pp => pp.error || t('pl.i.counts', {a: pp.add.length, b: pp.kept}))(planImportPlan(P.data.planned))) : '') +
       (P.data.personal ? esc(', ' + t('me.plus', {att: attDeviceText(Object.keys(P.data.personal).length, P.data.imported.length, P.data.importedEvents ? P.data.importedEvents.length : null)})) : '') + `. ` +
       `${esc(t('me.replaces', {counts: counts(M.memberships.length, M.tickets.length, favs().size)}))}` +
       `<div class="acts"><button type="button" class="b go" data-act="import-yes">${esc(t('me.replace'))}</button>` +
@@ -8814,6 +8957,7 @@ function renderAttEvents(d){
    of the three is opened; until then the page has not asked for it. */
 async function renderAtt(){
   const sub = ATT.sub;
+  if(sub === 'planned') return renderPlanned();
   const box = document.getElementById({stats: 'meStats', matches: 'meMatches', events: 'meEvents'}[sub]);
   if(!box) return;
   if(!ATT.data){
@@ -8836,11 +8980,12 @@ function showMeSub(sub){
   ATT.ioMsg = null; ATT.ioPending = null;
   if(sub !== 'matches'){ ATT.impMsg = null; ATT.impOpen = false; ATT.edit = null; }
   if(sub !== 'events'){ ATT.evMsg = null; ATT.evOpen = false; ATT.editEv = null; }
-  const panel = {stats: 'meStats', matches: 'meMatches', events: 'meEvents', tix: 'meBody'};
+  if(sub !== 'planned'){ PLANUI.form = false; PLANUI.draft = null; PLANUI.errs = null; PLANUI.edit = null; PLANUI.del = null; PLANUI.msg = null; }
+  const panel = {stats: 'meStats', matches: 'meMatches', planned: 'mePlanned', events: 'meEvents', tix: 'meBody'};
   document.querySelectorAll('#meSubs button').forEach(b => b.setAttribute('aria-selected', b.dataset.sub === sub));
   for(const k in panel) document.getElementById(panel[k]).hidden = k !== sub;
   closeASheet();
-  if(sub === 'tix') renderMe(); else renderAtt();
+  if(sub === 'tix') renderMe(); else if(sub === 'planned') renderPlanned(); else renderAtt();
   document.getElementById('pane-me').scrollTop = 0;
 }
 
@@ -9154,7 +9299,8 @@ const IO_TABS = {
 };
 const ioFileKey = f => f === 'supported' ? 'supporter' : f;            // the file says "supporter", the stored record "supported"
 function renderAttIo(tab){
-  const n = IO_TABS[tab].cur().length, M = ATT.ioMsg && ATT.ioMsg.tab === tab ? ATT.ioMsg : null, P = ATT.ioPending && ATT.ioPending.tab === tab ? ATT.ioPending : null;
+  if(tab === 'matches') planLoad();
+  const n = IO_TABS[tab].cur().length + (tab === 'matches' ? PLANS.length : 0), M = ATT.ioMsg && ATT.ioMsg.tab === tab ? ATT.ioMsg : null, P = ATT.ioPending && ATT.ioPending.tab === tab ? ATT.ioPending : null;
   return `<div class="aio" id="aIo-${tab}"><div class="aiob">` +
     `<button type="button" class="ab" data-io="export"${n ? '' : ' disabled'}>${esc(t(n ? 'io.export' : 'io.exportNone'))}</button>` +
     `<button type="button" class="ab" data-io="import">${esc(t('io.import'))}</button>` +
@@ -9178,28 +9324,33 @@ function ioNotesOf(S, list){
   return notes;
 }
 function ioExport(tab){
-  const S = IO_TABS[tab]; persLoad(); impLoad();
+  const S = IO_TABS[tab]; persLoad(); impLoad(); planLoad();
   const list = S.cur();
-  if(!list.length) return;
+  if(!list.length && !(tab === 'matches' && PLANS.length)) return;
   const notes = ioNotesOf(S, list);
   const data = {kind: S.kind, version: 1, exportedAt: new Date().toISOString(), [S.list]: list, notes};
+  if(tab === 'matches') data.planned = PLANS;                 // optional key: a file without it imports as before
   const name = `${S.kind}-${todayISO()}.json`;
   meDownload(name, JSON.stringify(data, null, 1), 'application/json');
-  ioShow(tab, 'ok', t(S.exported, {n: list.length, k: Object.keys(notes).length, name}));
+  ioShow(tab, 'ok', t(S.exported, {n: list.length, k: Object.keys(notes).length, name}) + (tab === 'matches' ? ' ' + t('pl.inFile', {n: PLANS.length}) : ''));
 }
 /* The parsed file or paste, checked whole: {added, skipped, notes: {id: {note, supported}}, counts, orphans} or {error}. */
 function ioPlan(tab, data){
   const S = IO_TABS[tab];
-  let arr, rawNotes = null;
+  let arr, rawNotes = null, planned = null;
   if(isObj(data) && data.format === ME_FORMAT) return {error: t('io.meFile')};
   if(isObj(data) && 'kind' in data){
     if(data.kind !== S.kind) return {error: t('io.wrongKind', {kind: String(data.kind).slice(0, 60), want: S.kind})};
     if(data.version !== 1) return {error: t('io.badVersion', {v: String(data.version).slice(0, 20)})};
     if(!Array.isArray(data[S.list])) return {error: t('io.noList', {key: S.list})};
     arr = data[S.list]; rawNotes = data.notes;
+    if(tab === 'matches' && data.planned != null){
+      planned = planImportPlan(data.planned);
+      if(planned.error) return {error: planned.error};
+    }
   }else arr = Array.isArray(data) ? data : [data];
-  if(!arr.length) return {error: t('imp.none')};
-  const c = S.check(arr, true);
+  if(!arr.length && !(planned && (planned.add.length || planned.kept))) return {error: t('imp.none')};
+  const c = arr.length ? S.check(arr, true) : {added: [], skipped: []};
   if(c.error) return c;
   const notes = {}, problems = [], ids = new Set(arr.map(r => isObj(r) ? r.id : null));
   let orphans = 0;
@@ -9218,8 +9369,9 @@ function ioPlan(tab, data){
     }
   }
   if(problems.length) return {error: t('imp.rejected', {reasons: problems.slice(0, 5).join(' | ') + (problems.length > 5 ? ` | +${problems.length - 5}` : '')})};
-  const counts = t('io.counts', {n: c.added.length, m: c.skipped.length, k: Object.keys(notes).length}) + (orphans ? ' · ' + t('io.orphans', {j: orphans}) : '');
-  return {added: c.added, skipped: c.skipped, notes, counts};
+  const counts = t('io.counts', {n: c.added.length, m: c.skipped.length, k: Object.keys(notes).length}) + (orphans ? ' · ' + t('io.orphans', {j: orphans}) : '') +
+    (planned && data.planned.length ? ' · ' + t('pl.i.counts', {a: planned.add.length, b: planned.kept}) : '');
+  return {added: c.added, skipped: c.skipped, notes, counts, planned};
 }
 async function ioImportFile(tab, file){
   ATT.ioPending = null;
@@ -9230,7 +9382,7 @@ async function ioImportFile(tab, file){
   impLoad(); persLoad();
   const plan = ioPlan(tab, data);
   if(plan.error) return ioShow(tab, 'bad', plan.error);
-  if(!plan.added.length) return ioShow(tab, 'ok', t('io.nothingNew', {counts: plan.counts}));
+  if(!plan.added.length && !plan.planned?.add.length) return ioShow(tab, 'ok', t('io.nothingNew', {counts: plan.counts}));
   ATT.ioPending = {tab, data, text: t('io.confirm', {counts: plan.counts})};
   ioShow(tab, 'ok', '');
 }
@@ -9241,13 +9393,402 @@ function ioStore(tab){
   impLoad(); persLoad();                                    // the plan is made again from what is stored now
   const plan = ioPlan(tab, P.data);
   if(plan.error) return ioShow(tab, 'bad', plan.error);
-  if(!plan.added.length) return ioShow(tab, 'ok', t('io.nothingNew', {counts: plan.counts}));
-  if(!(tab === 'matches' ? impSave(IMP.concat(plan.added)) : impSave(IMP, IMP_EV.concat(plan.added)))) return ioShow(tab, 'bad', t('imp.saveFailed'));
+  if(!plan.added.length && !plan.planned?.add.length) return ioShow(tab, 'ok', t('io.nothingNew', {counts: plan.counts}));
+  if(plan.added.length && !(tab === 'matches' ? impSave(IMP.concat(plan.added)) : impSave(IMP, IMP_EV.concat(plan.added)))) return ioShow(tab, 'bad', t('imp.saveFailed'));
+  if(plan.planned?.add.length && !planSave(PLANS.concat(plan.planned.add))) return ioShow(tab, 'bad', t('pl.saveFail'));
   for(const id of Object.keys(plan.notes)) for(const f of Object.keys(plan.notes[id])) persSet(S.pkey(id), f, plan.notes[id][f]);
   attTouched();
   ATT.ioMsg = {tab, kind: 'ok', text: t('io.done', {counts: plan.counts})};
   renderAtt();
 }
+
+/* ---- Me > Planned (match planner part 1, 2026-12-06). Matches Alexandru
+   means to go to, kept on THIS DEVICE only under football-planner-planned,
+   like the imported matches; never committed, never in a calendar (CLAUDE.md
+   rules 4 and 8: no .ics, no sale dates). A plan is either a fixture from
+   data/fixtures/ (source + fixture id + the file it came from, and a snapshot
+   of what the fixture said when planned) or a match typed by hand. The
+   snapshot is what a "Changed: was ..." note compares today's data with; it
+   stays until he taps OK. `last` is the newest version of the fixture the
+   page has seen, so a fixture that leaves the data keeps its last known
+   details. Every storage read and write is wrapped: blocked storage leaves
+   the page working and says so. In the Me backup and the Matches export;
+   an import adds plans whose id is new and never overwrites one. */
+const PLAN_KEY = 'football-planner-planned', PLAN_MAX = 300, PLAN_TITLE_MAX = 80, PLAN_TEXT_MAX = 120;
+const PLAN_SOURCES = ['football-data', 'openligadb'];
+let PLANS = [], PLAN_BLOCKED = false, PLAN_SKIPPED = 0;
+const PLANUI = {form: false, draft: null, errs: null, edit: null, del: null, msg: null, msgKind: ''};
+const PLAN_FX = new Map();            // "source:id" -> the fixture a "Plan this match" button stands for
+
+/* Kick-off status from the documentation (docs/claude/conventions.md, "Kick-off
+   fixed"). football-data.org, docs.football-data.org/general/v4/match.html,
+   "Status workflow explained": SCHEDULED = a rough date only; TIMED = date and
+   time finalised; IN_PLAY, PAUSED and FINISHED come after TIMED. Any other
+   status is not described in the text: not known. OpenLigaDB's Match has no
+   status field (api.openligadb.de/swagger/v1/swagger.json): not known. */
+const KO_FIXED = ['TIMED', 'IN_PLAY', 'PAUSED', 'FINISHED'];
+function planKickoff(source, status){
+  if(source !== 'football-data') return 'unknown';
+  if(status === 'SCHEDULED') return 'notFixed';
+  return KO_FIXED.includes(status) ? 'fixed' : 'unknown';
+}
+
+const planOptText = (v, max) => v == null || v === '' || isStr(v, max);
+function planCheckSnap(s){
+  if(!isObj(s)) return null;
+  if(!(s.utcDate == null || (typeof s.utcDate === 'string' && s.utcDate.length <= 40 && !isNaN(Date.parse(s.utcDate))))) return null;
+  for(const k of ['status', 'comp', 'home', 'away', 'round', 'stage', 'ground']) if(!planOptText(s[k], PLAN_TEXT_MAX)) return null;
+  if(!(s.matchday == null || isInt(s.matchday, 0, 999))) return null;
+  return {utcDate: s.utcDate || null, status: s.status || null, comp: s.comp || '', home: s.home || '', away: s.away || '',
+    matchday: s.matchday ?? null, round: s.round || null, stage: s.stage || null, ground: s.ground || null};
+}
+/* One stored or imported plan: {rec} or {f: the first field that is wrong}. */
+function planCheck(r){
+  if(!isObj(r)) return {f: 'id'};
+  if(typeof r.id !== 'string' || !/^[A-Za-z0-9._:-]{1,60}$/.test(r.id)) return {f: 'id'};
+  if(!planOptText(r.title, PLAN_TITLE_MAX)) return {f: 'title'};
+  if(!realDay(r.created)) return {f: 'created'};
+  const rec = {id: r.id, kind: r.kind, title: r.title || '', created: r.created};
+  if(r.kind === 'fixture'){
+    if(!PLAN_SOURCES.includes(r.source)) return {f: 'source'};
+    if(!((typeof r.fixtureId === 'number' && Number.isFinite(r.fixtureId)) || (typeof r.fixtureId === 'string' && /^[A-Za-z0-9._-]{1,40}$/.test(r.fixtureId)))) return {f: 'fixtureId'};
+    if(typeof r.file !== 'string' || !/^data\/fixtures\/[A-Za-z0-9-]{1,40}\.json$/.test(r.file)) return {f: 'file'};
+    const snap = planCheckSnap(r.snap);
+    if(!snap) return {f: 'snap'};
+    Object.assign(rec, {source: r.source, fixtureId: r.fixtureId, file: r.file, snap});
+    if(r.last != null){ const l = planCheckSnap(r.last); if(!l) return {f: 'last'}; rec.last = l; }
+    return {rec};
+  }
+  if(r.kind === 'manual'){
+    for(const k of ['home', 'away', 'competition']) if(!isStr(r[k], PLAN_TEXT_MAX) || !r[k].trim()) return {f: k};
+    if(!realDay(r.date)) return {f: 'date'};
+    if(!planOptText(r.round, PLAN_TEXT_MAX)) return {f: 'round'};
+    if(!planOptText(r.ground, PLAN_TEXT_MAX)) return {f: 'ground'};
+    if(!(r.time == null || r.time === '' || (typeof r.time === 'string' && KICKOFF_RE.test(r.time)))) return {f: 'time'};
+    Object.assign(rec, {home: r.home, away: r.away, competition: r.competition, round: r.round || '', date: r.date, time: r.time || '', ground: r.ground || ''});
+    return {rec};
+  }
+  return {f: 'kind'};
+}
+function planLoad(){
+  PLANS = []; PLAN_SKIPPED = 0; PLAN_BLOCKED = false;
+  let raw = null;
+  try{ raw = localStorage.getItem(PLAN_KEY); }catch(e){ PLAN_BLOCKED = true; return PLANS; }
+  if(raw == null) return PLANS;
+  let v = null;
+  try{ v = JSON.parse(raw); }catch(e){ PLAN_SKIPPED = 1; return PLANS; }
+  const list = isObj(v) && Array.isArray(v.planned) ? v.planned : null;
+  if(!list){ PLAN_SKIPPED = 1; return PLANS; }
+  const seen = new Set();
+  for(const r of list){
+    const c = planCheck(r);
+    if(c.rec && !seen.has(c.rec.id) && PLANS.length < PLAN_MAX){ seen.add(c.rec.id); PLANS.push(c.rec); } else PLAN_SKIPPED++;
+  }
+  return PLANS;
+}
+function planSave(list = PLANS){
+  try{ localStorage.setItem(PLAN_KEY, JSON.stringify({version: 1, planned: list})); PLANS = list; return true; }
+  catch(e){ PLAN_BLOCKED = true; return false; }
+}
+const planFxKey = (src, id) => src + ':' + id;
+function plannedKeys(){
+  return new Set(PLANS.filter(p => p.kind === 'fixture').map(p => planFxKey(p.source, p.fixtureId)));
+}
+let PLAN_LOADED = false;
+function planEnsure(){ if(!PLAN_LOADED){ planLoad(); PLAN_LOADED = true; } }
+
+/* The button on a fixture row: "Plan this match", or "Planned" once it is. */
+function planBtn(m){
+  if(!m || !m._src || !m._file || m.id == null) return '';
+  planEnsure();
+  const key = planFxKey(m._src, m.id);
+  PLAN_FX.set(key, m);
+  if(plannedKeys().has(key)) return `<span class="ptag" data-plan-key="${esc(key)}">${esc(t('pl.planned'))}</span>`;
+  const match = `${m.home?.name || '?'} ${t('fx.v')} ${m.away?.name || '?'}`;
+  return `<button type="button" class="pbtn" data-plan-key="${esc(key)}" aria-label="${esc(t('pl.planAria', {match}))}">${esc(t('pl.planBtn'))}</button>`;
+}
+
+/* The map club a fixture source's team is, from data/clubs/fixture-links.json, for its ground. */
+function planTeamClubs(links){
+  const map = new Map();
+  for(const [qid, e] of Object.entries(links?.clubs || {})) for(const l of e.links || []) map.set(planFxKey(l.source, l.teamId), qid);
+  return map;
+}
+function planGround(src, m, teamClubs){
+  const q = teamClubs && m?.home?.id != null ? teamClubs.get(planFxKey(src, String(m.home.id))) : null;
+  const c = q ? mapClub(q) : null;
+  return c && c.venue ? c.venue : null;
+}
+function planSnapOf(m, ground){
+  return {utcDate: m.utcDate || null, status: m.status || null, comp: m._comp || '', home: m.home?.name || '', away: m.away?.name || '',
+    matchday: Number.isInteger(m.matchday) ? m.matchday : null, round: m.round || null, stage: m.stage || null, ground: ground || null};
+}
+const planNewId = () => 'pl' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+
+async function planAddFixture(key){
+  const m = PLAN_FX.get(key);
+  if(!m) return;
+  planLoad(); PLAN_LOADED = true;
+  if(plannedKeys().has(key)) return planMarkButtons(key);
+  if(PLANS.length >= PLAN_MAX) return planBtnFail(key, t('pl.full', {max: PLAN_MAX}));
+  const links = await jsonFile('data/clubs/fixture-links.json');
+  const ground = planGround(m._src, m, links.ok ? planTeamClubs(links.v) : null);
+  const rec = {id: planNewId(), kind: 'fixture', title: '', created: todayISO(), source: m._src, fixtureId: m.id, file: m._file,
+    snap: planSnapOf(m, ground)};
+  if(!planSave(PLANS.concat([rec]))) return planBtnFail(key, t(PLAN_BLOCKED ? 'pl.blocked' : 'pl.saveFail'));
+  attTouched();
+  planMarkButtons(key);
+}
+function planBtnFail(key, msg){
+  document.querySelectorAll('button.pbtn[data-plan-key]').forEach(b => {
+    if(b.dataset.planKey === key) b.outerHTML = `<span class="ptag pfailmsg" role="status">${esc(msg)}</span>`;
+  });
+}
+function planMarkButtons(key){
+  document.querySelectorAll('button.pbtn[data-plan-key]').forEach(b => {
+    if(b.dataset.planKey === key) b.outerHTML = `<span class="ptag" data-plan-key="${esc(key)}">${esc(t('pl.planned'))}</span>`;
+  });
+}
+
+/* "Sat 5 Dec · 15:30" in German time, as the fixture rows say it; a
+   placeholder midnight says "time not set". */
+function planWhen(utcDate, status){
+  if(!utcDate) return t('fx.dateNotSet');
+  const d = new Date(utcDate);
+  const y = d.getUTCFullYear() !== new Date().getUTCFullYear() ? ' ' + d.getUTCFullYear() : '';
+  if(timeNotSet({status, utcDate})) return `${FX_DATE.format(d)}${y} · ${t('fx.timeNotSet')}`;
+  return `${FX_DATE.format(d)}${y} · ${FX_TIME.format(d)}`;
+}
+function planManualWhen(p){
+  const d = new Date(p.date + 'T12:00:00Z');
+  const y = d.getUTCFullYear() !== new Date().getUTCFullYear() ? ' ' + d.getUTCFullYear() : '';
+  return `${FX_DATE.format(d)}${y} · ` + (p.time || t('fx.timeNotSet'));
+}
+function planRoundText(v){
+  const parts = [];
+  if(v.matchday != null) parts.push(t('pl.matchday', {n: v.matchday}));
+  if(v.stage && v.stage !== 'REGULAR_SEASON') parts.push(v.stage.replace(/_/g, ' ').toLowerCase());
+  if(v.round) parts.push(v.round);
+  return parts.join(' · ');
+}
+/* No school-day mark outside the dates the holidays file covers; public
+   holidays and movable school days are not in the app's data (said once
+   under the list when a mark is shown). */
+function planSchoolDay(date){
+  if(!date || !HOLS.first || date < HOLS.first || date > HOLS.last) return false;
+  const dow = new Date(date + 'T12:00:00Z').getUTCDay();
+  if(dow === 0 || dow === 6) return false;
+  return !holidaysOn(date).some(r => r.kind === 'school-holiday' || r.kind === 'school-holiday-movable');
+}
+
+/* What a plan shows: today's data where the fixture is still there, else its last known details. */
+function planView(p, files, teamClubs){
+  if(p.kind === 'manual'){
+    return {p, title: p.title || `${p.home} ${t('fx.v')} ${p.away}`, comp: p.competition, round: p.round, home: p.home, away: p.away,
+      ground: p.ground || null, date: p.date, sortT: p.time || '99:99', when: planManualWhen(p), ko: null};
+  }
+  const f = files[p.file];
+  let cur = null, state = 'ok';
+  if(!f || !f.ok) state = 'loadFail';
+  else{
+    const m = (f.v.matches || []).find(x => String(x.id) === String(p.fixtureId));
+    if(m) cur = planSnapOf(Object.assign({_comp: p.snap.comp}, m), planGround(p.source, m, teamClubs) || p.snap.ground);
+    else state = 'gone';
+  }
+  const v = cur || p.last || p.snap;
+  return {p, cur, state, v, err: f && !f.ok ? f.err : '',
+    title: p.title || `${v.home || '?'} ${t('fx.v')} ${v.away || '?'}`, comp: v.comp, round: planRoundText(v), home: v.home, away: v.away,
+    ground: v.ground, date: v.utcDate ? berlinDay(v.utcDate) : null, sortT: v.utcDate || '', when: planWhen(v.utcDate, v.status),
+    ko: planKickoff(p.source, v.status), changed: v.utcDate !== p.snap.utcDate ? planWhen(p.snap.utcDate, p.snap.status) : null};
+}
+
+let PLAN_TICKET = 0;
+async function renderPlanned(){
+  const box = document.getElementById('mePlanned');
+  if(!box) return;
+  const form = box.querySelector('form.planf');
+  if(form && PLANUI.form) PLANUI.draft = planFormValues(form);          // a redraw keeps what was typed
+  const ticket = ++PLAN_TICKET;
+  planLoad(); PLAN_LOADED = true;
+  const files = {};
+  for(const f of new Set(PLANS.filter(p => p.kind === 'fixture').map(p => p.file))) files[f] = await jsonFile(f);
+  const links = PLANS.some(p => p.kind === 'fixture') ? await jsonFile('data/clubs/fixture-links.json') : null;
+  await loadHolidays();
+  if(ticket !== PLAN_TICKET) return;
+  const teamClubs = links && links.ok ? planTeamClubs(links.v) : null;
+  const views = PLANS.map(p => planView(p, files, teamClubs));
+  // The newest version of each fixture seen, kept quietly (no backup banner: nothing was edited).
+  let dirty = false;
+  for(const w of views) if(w.cur && JSON.stringify(w.cur) !== JSON.stringify(w.p.last || w.p.snap)){ w.p.last = w.cur; dirty = true; }
+  if(dirty) planSave(PLANS);
+  const today = todayISO(), perDay = {};
+  for(const w of views) if(w.date) perDay[w.date] = (perDay[w.date] || 0) + 1;
+  const ahead = views.filter(w => !w.date || w.date >= today)
+    .sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999') || a.sortT.localeCompare(b.sortT));
+  const past = views.filter(w => w.date && w.date < today)
+    .sort((a, b) => b.date.localeCompare(a.date) || b.sortT.localeCompare(a.sortT));
+  let anySchool = false;
+  const card = (w, isPast) => {
+    const p = w.p, school = planSchoolDay(w.date), same = w.date ? perDay[w.date] : 0;
+    if(school) anySchool = true;
+    const ko = w.ko ? `<div class="pl pko">${esc(t('pl.ko.' + w.ko))}</div>` : '';
+    return `<div class="pcard${isPast ? ' past' : ''}" data-plan="${esc(p.id)}">` +
+      `<h3><span data-content>${esc(w.title)}</span>${isPast ? ` <span class="tag">${esc(t('pl.past'))}</span>` : ''}</h3>` +
+      `<div class="pl pcomp"><span data-content>${esc(w.comp)}</span>${w.round ? ` · <span data-content>${esc(w.round)}</span>` : ''}` +
+        (p.kind === 'manual' ? ` · ${esc(t('pl.byHand'))}` : '') + `</div>` +
+      `<div class="pl who"><span data-content>${esc(w.home)}</span> ${esc(t('fx.v'))} <span data-content>${esc(w.away)}</span></div>` +
+      `<div class="pl pground">${w.ground ? esc(t('pl.ground', {name: w.ground})) : esc(t('pl.groundNone'))}</div>` +
+      `<div class="pl pwhen">${esc(w.when)}</div>` + ko +
+      (w.changed ? `<div class="pnote pchanged" role="status"><span>${esc(t('pl.changed', {when: w.changed}))}</span>` +
+        `<button type="button" class="b" data-pl="ok">${esc(t('pl.ok'))}</button></div>` : '') +
+      (w.state === 'gone' ? `<div class="pnote pgone"><span>${esc(t('pl.gone'))}</span></div>` : '') +
+      (w.state === 'loadFail' ? `<div class="pnote pfail"><span>${esc(t('pl.loadFail', {err: w.err}))}</span></div>` : '') +
+      (school || same > 1 ? `<div class="pmarks">` + (school ? `<span class="tag warn pschool">${esc(t('pl.school'))}</span>` : '') +
+        (same > 1 ? `<span class="tag warn psame">${esc(t('pl.sameDay', {n: same}))}</span>` : '') + `</div>` : '') +
+      (PLANUI.edit === p.id
+        ? `<form class="ptitlef"><label>${esc(t('pl.f.title'))}<input name="title" maxlength="${PLAN_TITLE_MAX}" value="${esc(p.title)}"></label>` +
+          `<div class="acts"><button type="submit" class="b go">${esc(t('pl.save'))}</button><button type="button" class="b" data-pl="cancel">${esc(t('gen.cancel'))}</button></div></form>`
+        : PLANUI.del === p.id
+        ? `<div class="mewarn pdelq" role="alert">${esc(t('pl.delQ', {title: w.title}))}<div class="acts">` +
+          `<button type="button" class="b go" data-pl="del-yes">${esc(t('pl.delete'))}</button><button type="button" class="b" data-pl="cancel">${esc(t('gen.cancel'))}</button></div></div>`
+        : `<div class="acts"><button type="button" class="b" data-pl="edit">${esc(t('pl.editTitle'))}</button>` +
+          `<button type="button" class="b" data-pl="del">${esc(t('pl.delete'))}</button></div>`) +
+      `</div>`;
+  };
+  const list = ahead.map(w => card(w, false)).join('') + past.map(w => card(w, true)).join('');
+  box.innerHTML =
+    `<div class="mesec"><h2 id="plTitle">${esc(t('pl.h', {n: PLANS.length}))}</h2>` +
+      `<button type="button" class="b" data-pl="add" id="plAddBtn"${PLANUI.form ? ' hidden' : ''}>${esc(t('pl.add'))}</button></div>` +
+    `<p class="note" style="margin-top:0">${esc(t('pl.note'))}</p>` +
+    (PLAN_BLOCKED ? `<div class="mewarn" id="plBlocked" role="status">${esc(t('pl.blocked'))}</div>` : '') +
+    (PLAN_SKIPPED ? `<div class="mewarn" id="plSkipped" role="status">${esc(tn('pl.skipped', PLAN_SKIPPED))}</div>` : '') +
+    (PLANUI.msg ? `<div class="memsg ${PLANUI.msgKind}" id="plMsg" role="status">${esc(PLANUI.msg)}</div>` : '') +
+    (PLANUI.form ? planFormHtml() : '') +
+    `<div id="plList">` + (list || (PLANUI.form ? '' : `<p class="note" id="plNone">${esc(t('pl.none'))}</p>`)) + `</div>` +
+    (anySchool ? `<p class="note" id="plSchoolNote">${esc(t('pl.schoolNote'))}</p>` : '');
+}
+
+const PLAN_FORM = ['title', 'home', 'away', 'competition', 'round', 'date', 'time', 'ground'];
+function planFormValues(form){
+  const o = {};
+  for(const n of PLAN_FORM) o[n] = (form.elements[n] ? form.elements[n].value : '').trim();
+  return o;
+}
+function planFormErrors(v){
+  const e = {};
+  for(const n of PLAN_FORM) if(v[n].length > (n === 'title' ? PLAN_TITLE_MAX : PLAN_TEXT_MAX)) e[n] = t('pl.e.long', {max: n === 'title' ? PLAN_TITLE_MAX : PLAN_TEXT_MAX});
+  if(!v.home) e.home = t('pl.e.home');
+  if(!v.away) e.away = t('pl.e.away');
+  if(!v.competition) e.competition = t('pl.e.comp');
+  if(!realDay(v.date)) e.date = t('pl.e.date');
+  if(v.time && !KICKOFF_RE.test(v.time)) e.time = t('pl.e.time');
+  return e;
+}
+function planFormHtml(){
+  const v = PLANUI.draft || {}, e = PLANUI.errs || {};
+  const names = [...new Set(CLUBS.map(c => c.name).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+  const inp = (n, label, attrs = '') => `<label>${esc(label)}<input name="${n}" value="${esc(v[n] || '')}" ${attrs}>` +
+    (e[n] ? `<span class="err" data-err="${n}">${esc(e[n])}</span>` : '') + `</label>`;
+  return `<form class="planf" id="plForm" novalidate>` +
+    inp('title', t('pl.f.title'), `maxlength="${PLAN_TITLE_MAX}"`) +
+    inp('home', t('pl.f.home'), `list="plClubs" autocomplete="off" maxlength="${PLAN_TEXT_MAX}"`) +
+    inp('away', t('pl.f.away'), `list="plClubs" autocomplete="off" maxlength="${PLAN_TEXT_MAX}"`) +
+    `<div class="sub">${esc(t('pl.f.clubs'))}</div>` +
+    `<datalist id="plClubs">${names.map(n => `<option value="${esc(n)}"></option>`).join('')}</datalist>` +
+    inp('competition', t('pl.f.comp'), `maxlength="${PLAN_TEXT_MAX}"`) +
+    inp('round', t('pl.f.round'), `maxlength="${PLAN_TEXT_MAX}"`) +
+    inp('date', t('pl.f.date'), 'type="date"') +
+    inp('time', t('pl.f.time'), 'type="time"') +
+    inp('ground', t('pl.f.ground'), `maxlength="${PLAN_TEXT_MAX}"`) +
+    `<div class="acts"><button type="submit" class="b go">${esc(t('pl.save'))}</button>` +
+    `<button type="button" class="b" data-pl="form-cancel">${esc(t('gen.cancel'))}</button></div></form>`;
+}
+function planSubmitForm(form){
+  const v = planFormValues(form), e = planFormErrors(v);
+  PLANUI.draft = v; PLANUI.errs = Object.keys(e).length ? e : null; PLANUI.msg = null;
+  if(PLANUI.errs) return renderPlanned();
+  planLoad();
+  if(PLANS.length >= PLAN_MAX){ PLANUI.msg = t('pl.full', {max: PLAN_MAX}); PLANUI.msgKind = 'bad'; return renderPlanned(); }
+  const c = planCheck({id: planNewId(), kind: 'manual', title: v.title, created: todayISO(), home: v.home, away: v.away,
+    competition: v.competition, round: v.round, date: v.date, time: v.time, ground: v.ground});
+  if(!c.rec || !planSave(PLANS.concat([c.rec]))){ PLANUI.msg = t(PLAN_BLOCKED ? 'pl.blocked' : 'pl.saveFail'); PLANUI.msgKind = 'bad'; return renderPlanned(); }
+  PLANUI.form = false; PLANUI.draft = null; PLANUI.errs = null;
+  attTouched();
+  renderPlanned();
+}
+function planSetTitle(id, title){
+  planLoad();
+  const p = PLANS.find(x => x.id === id);
+  if(!p) return;
+  p.title = title.trim().slice(0, PLAN_TITLE_MAX);
+  if(!planSave(PLANS)){ PLANUI.msg = t(PLAN_BLOCKED ? 'pl.blocked' : 'pl.saveFail'); PLANUI.msgKind = 'bad'; }
+  else attTouched();
+  PLANUI.edit = null;
+  renderPlanned();
+}
+function planAck(id){                      // "OK" on a change note: the snapshot becomes what the data says now
+  planLoad();
+  const p = PLANS.find(x => x.id === id);
+  if(!p || p.kind !== 'fixture') return;
+  const v = p.last || p.snap;
+  p.snap = Object.assign({}, v);
+  if(planSave(PLANS)) attTouched(); else { PLANUI.msg = t(PLAN_BLOCKED ? 'pl.blocked' : 'pl.saveFail'); PLANUI.msgKind = 'bad'; }
+  renderPlanned();
+}
+function planDelete(id){
+  planLoad();
+  if(planSave(PLANS.filter(p => p.id !== id))) attTouched();
+  else { PLANUI.msg = t(PLAN_BLOCKED ? 'pl.blocked' : 'pl.saveFail'); PLANUI.msgKind = 'bad'; }
+  PLANUI.del = null;
+  renderPlanned();
+}
+
+/* An imported list (the Me backup's or the Matches export's "planned"),
+   checked whole: {add, kept} or {error}. An id already on this device is
+   kept as it is, never overwritten. */
+function planImportPlan(list){
+  if(!Array.isArray(list)) return {error: t('pl.i.noList')};
+  planLoad();
+  const have = new Set(PLANS.map(p => p.id)), seen = new Set(), add = [], errs = [];
+  let kept = 0;
+  list.forEach((r, i) => {
+    const c = planCheck(r);
+    if(!c.rec) errs.push(t('pl.i.bad', {n: i + 1, f: c.f}));
+    else if(seen.has(c.rec.id)) errs.push(t('pl.i.sameId', {n: i + 1}));
+    else{ seen.add(c.rec.id); if(have.has(c.rec.id)) kept++; else add.push(c.rec); }
+  });
+  if(errs.length) return {error: errs.slice(0, 5).join('; ') + (errs.length > 5 ? ` (+${errs.length - 5})` : '')};
+  if(PLANS.length + add.length > PLAN_MAX) return {error: t('pl.i.over', {max: PLAN_MAX})};
+  return {add, kept};
+}
+
+(function wirePlanned(){
+  document.addEventListener('click', e => {
+    const b = e.target.closest('button.pbtn[data-plan-key]');
+    if(!b) return;
+    e.stopPropagation(); e.preventDefault();
+    planAddFixture(b.dataset.planKey);
+  }, true);
+  const box = document.getElementById('mePlanned');
+  box.addEventListener('click', e => {
+    const b = e.target.closest('button[data-pl]');
+    if(!b) return;
+    const id = b.closest('.pcard')?.dataset.plan, act = b.dataset.pl;
+    if(act === 'add'){ PLANUI.form = true; PLANUI.draft = null; PLANUI.errs = null; PLANUI.msg = null; renderPlanned(); }
+    else if(act === 'form-cancel'){ PLANUI.form = false; PLANUI.draft = null; PLANUI.errs = null; renderPlanned(); }
+    else if(act === 'edit'){ PLANUI.edit = id; PLANUI.del = null; renderPlanned(); }
+    else if(act === 'del'){ PLANUI.del = id; PLANUI.edit = null; renderPlanned(); }
+    else if(act === 'del-yes') planDelete(id);
+    else if(act === 'cancel'){ PLANUI.edit = null; PLANUI.del = null; renderPlanned(); }
+    else if(act === 'ok') planAck(id);
+  });
+  box.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target;
+    if(f.matches('form.planf')) planSubmitForm(f);
+    else if(f.matches('form.ptitlef')) planSetTitle(f.closest('.pcard').dataset.plan, f.elements.title.value);
+  });
+})();
 
 /* ---- The Add / Edit a match form (2026-10-13). It builds the same record
    the JSON box takes and sends it through the same validator, attCheckMatch(),

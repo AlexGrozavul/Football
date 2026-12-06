@@ -264,6 +264,12 @@ jobs:
           set -o pipefail
           NODE_PATH=/tmp/pw/node_modules node tools/test_me.js . 2>&1 | tee /tmp/test_me.log
 
+      - name: Me tab Planned section (match planner part 1)
+        if: always()
+        run: |
+          set -o pipefail
+          NODE_PATH=/tmp/pw/node_modules node tools/test_planned.js . 2>&1 | tee /tmp/test_planned.log
+
       - name: Karlsruher SC ticket information (Ticket info, sheet, Südwestderby)
         if: always()
         run: |
@@ -334,12 +340,12 @@ jobs:
 
       # GitHub refuses a summary over 1024 KB and fails the job (PR #167: 1537 KB, almost all of
       # it the check_tickets.py read-back), so each log is capped at its last 40000 bytes here;
-      # 22 logs x 40000 bytes stays under the limit. The full log is in its own step's output.
+      # 23 logs x 40000 bytes stays under the limit. The full log is in its own step's output.
       - name: Write the run summary
         if: always()
         run: |
           {
-            for t in pwa derbies routes zoom search coverage sheet_tickets layout legend nearme tickets_bucket calendar me ksc_tickets vfb_tickets competitions check_tickets check_holidays check_competitions check_club_culture check_bucket_why check_translations; do
+            for t in pwa derbies routes zoom search coverage sheet_tickets layout legend nearme tickets_bucket calendar me planned ksc_tickets vfb_tickets competitions check_tickets check_holidays check_competitions check_club_culture check_bucket_why check_translations; do
               f=/tmp/test_$t.log
               echo "## test_$t.js"
               echo

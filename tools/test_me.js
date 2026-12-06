@@ -575,8 +575,8 @@ function alarmAt(ev, al){
       bad: bs.filter(b => { const r = b.getBoundingClientRect(); return b.scrollWidth > b.clientWidth + 1 || r.right > innerWidth + 1 || r.left < -1 || r.height < 40; }).map(b => b.textContent),
       lines: bs.map(b => { const r = document.createRange(); r.selectNodeContents(b); return new Set([...r.getClientRects()].map(x => Math.round(x.top))).size; })};
   });
-  check('Four sub-tabs in order: Stats, Matches, Events, Tickets/Memberships', JSON.stringify(subs.labels) === '["Stats","Matches","Events","Tickets/Memberships"]', subs.labels.join(' | '));
-  check('The four sub-tabs fit at 390 px: none cut off or off screen, only the long last label wraps (to two lines), each at least 40 px tall', !subs.bad.length && subs.lines.slice(0, 3).every(n => n === 1) && subs.lines[3] <= 2, JSON.stringify(subs));
+  check('Five sub-tabs in order: Stats, Matches, Planned (2026-12-06), Events, Tickets/Memberships', JSON.stringify(subs.labels) === '["Stats","Matches","Planned","Events","Tickets/Memberships"]', subs.labels.join(' | '));
+  check('The five sub-tabs fit at 390 px: none cut off or off screen, only the long last label wraps (to two lines), each at least 40 px tall', !subs.bad.length && subs.lines.slice(0, 4).every(n => n === 1) && subs.lines[4] <= 2, JSON.stringify(subs));
 
   const tiles = await p3.$$eval('#meStats .astat', ts => ts.map(t => [t.querySelector('b').textContent.replace(/[^\d]/g, ''), t.querySelector('span').textContent]));
   const tv = tiles.map(t => +t[0]);
@@ -653,8 +653,9 @@ function alarmAt(ev, al){
   check('The file was requested once for all three sub-tabs', attReqs() === 1, String(attReqs()));
   // Since 2026-10-09 the stats read the supporter choices and the matches imported on this device: exactly these two keys, nothing else.
   const readsSub = await p3.evaluate(() => window.__reads);
-  check('The three sub-tabs read only football-attended-personal and football-attended-imported from browser storage (no mf_ key)',
-    readsSub.length > 0 && readsSub.every(k => ['football-attended-personal', 'football-attended-imported'].includes(k)), JSON.stringify([...new Set(readsSub)]));
+  // Since 2026-12-06 Matches also reads football-planner-planned: its Export carries the planned matches.
+  check('The three sub-tabs read only football-attended-personal, football-attended-imported and (for the Matches export) football-planner-planned from browser storage (no mf_ key)',
+    readsSub.length > 0 && readsSub.every(k => ['football-attended-personal', 'football-attended-imported', 'football-planner-planned'].includes(k)), JSON.stringify([...new Set(readsSub)]));
 
   // Every entry opens the header sheet.
   const sheetBad = [];
@@ -908,7 +909,7 @@ function alarmAt(ev, al){
   await p3.evaluate(() => setLang('ro'));
   const ro = await p3.evaluate(() => ({labels: [...document.querySelectorAll('#meSubs button')].map(b => b.textContent.trim()), stored: localStorage.getItem('football-planner-lang'),
     first: document.querySelector('#meMatches .acard')?.innerText.replace(/\s+/g, ' ')}));
-  check('setLang(\'ro\') switches the labels and the data text, and is stored on the device', JSON.stringify(ro.labels) === '["Statistici","Meciuri","Evenimente","Bilete/Abonamente"]' &&
+  check('setLang(\'ro\') switches the labels and the data text, and is stored on the device', JSON.stringify(ro.labels) === '["Statistici","Meciuri","În plan","Evenimente","Bilete/Abonamente"]' &&
     ro.stored === 'ro' && /Timișoara/.test(ro.first), JSON.stringify(ro));
   const subsRo = await p3.evaluate(() => [...document.querySelectorAll('#meSubs button')].filter(b => { const r = b.getBoundingClientRect(); return b.scrollWidth > b.clientWidth + 1 || r.right > innerWidth + 1 || r.left < -1; }).map(b => b.textContent));
   check('The Romanian sub-tab labels fit at 390 px', !subsRo.length, subsRo.join(', '));
@@ -2543,14 +2544,14 @@ function alarmAt(ev, al){
   const en0 = await pL.evaluate(() => ({labels: [...document.querySelectorAll('#meSubs button')].map(b => b.textContent.trim()), lang: document.documentElement.lang,
     btn: !!document.querySelector('#pane-me .mehead #settingsBtn'), nav: [...document.querySelectorAll('nav button')].map(b => b.textContent.replace(/[^A-Za-z ]/g, '').trim())}));
   check('English: the fourth sub-tab is "Tickets/Memberships", the page language is en, Settings is a small button at the top of the Me tab (no new tab)',
-    JSON.stringify(en0.labels) === '["Stats","Matches","Events","Tickets/Memberships"]' && en0.lang === 'en' && en0.btn && en0.nav.length === 5 && en0.nav.includes('Ticket info'), JSON.stringify(en0));
+    JSON.stringify(en0.labels) === '["Stats","Matches","Planned","Events","Tickets/Memberships"]' && en0.lang === 'en' && en0.btn && en0.nav.length === 5 && en0.nav.includes('Ticket info'), JSON.stringify(en0));
   const subFit = async name => {
     const bad = await pL.evaluate(() => [...document.querySelectorAll('#meSubs button')].filter(b => { const r = b.getBoundingClientRect();
       return b.scrollWidth > b.clientWidth + 1 || r.right > innerWidth + 1 || r.left < -1 || r.width < 40; }).map(b => b.textContent));
     const heights = await pL.evaluate(() => [...document.querySelectorAll('#meSubs button')].map(b => Math.round(b.getBoundingClientRect().height)));
     check(name, !bad.length, JSON.stringify({bad, heights}));
   };
-  await subFit('English: the four Me sub-tabs fit at 390 px (each tab as wide as its label, nothing overflows)');
+  await subFit('English: the five Me sub-tabs fit at 390 px (each tab as wide as its label, nothing overflows)');
   await pL.click('#settingsBtn');
   check('Settings opens as a sheet with English and Română, English chosen', await pL.evaluate(() => { const s = document.getElementById('ssheet');
     return !s.hidden && [...s.querySelectorAll('[data-lang]')].map(b => b.textContent + ':' + b.getAttribute('aria-pressed')).join() === 'English:true,Română:false'; }), '');
@@ -2560,9 +2561,9 @@ function alarmAt(ev, al){
     labels: [...document.querySelectorAll('#meSubs button')].map(b => b.textContent.trim()), pressed: document.querySelector('#ssheet [data-lang=ro]').getAttribute('aria-pressed'),
     nav: [...document.querySelectorAll('nav button')].map(b => b.textContent.replace(/[^A-Za-zĂÂÎȘȚăâîșț ]/g, '').trim())}));
   check('Choosing Română: stored under football-planner-lang, <html lang="ro">, the sub-tab labels and the bottom bar change at once',
-    r1.stored === 'ro' && r1.lang === 'ro' && r1.LANG === 'ro' && r1.pressed === 'true' && JSON.stringify(r1.labels) === '["Statistici","Meciuri","Evenimente","Bilete/Abonamente"]' &&
+    r1.stored === 'ro' && r1.lang === 'ro' && r1.LANG === 'ro' && r1.pressed === 'true' && JSON.stringify(r1.labels) === '["Statistici","Meciuri","În plan","Evenimente","Bilete/Abonamente"]' &&
     r1.nav.join() === 'Hartă,Dorințe,Info bilete,Competiții,Eu', JSON.stringify(r1));
-  await subFit('Romanian: the four Me sub-tabs fit at 390 px');
+  await subFit('Romanian: the five Me sub-tabs fit at 390 px');
   check('Romanian: the five bottom-bar labels each fit their slot and none overlaps another', await pL.evaluate(() => {
     const bs = [...document.querySelectorAll('nav button')];
     const spans = bs.map(b => { const r = document.createRange(); r.selectNodeContents(b.querySelector('span')); return r.getBoundingClientRect(); });
