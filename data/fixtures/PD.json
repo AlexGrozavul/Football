@@ -3559,7 +3559,7 @@
   {
    "id": 564772,
    "utcDate": "2026-12-05T13:00:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3577,14 +3577,14 @@
     "tla": "DEP",
     "crest": "https://crests.football-data.org/560.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564777,
    "utcDate": "2026-12-05T15:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3602,14 +3602,14 @@
     "tla": "LEV",
     "crest": "https://crests.football-data.org/88.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564776,
    "utcDate": "2026-12-05T17:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3627,14 +3627,14 @@
     "tla": "RSO",
     "crest": "https://crests.football-data.org/92.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564773,
    "utcDate": "2026-12-05T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3652,14 +3652,14 @@
     "tla": "CEL",
     "crest": "https://crests.football-data.org/558.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 4,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564768,
    "utcDate": "2026-12-06T13:00:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4307,50 +4307,25 @@
    "winner": null
   },
   {
-   "id": 564798,
-   "utcDate": "2027-01-03T00:00:00Z",
-   "status": "SCHEDULED",
+   "id": 564807,
+   "utcDate": "2027-01-02T13:00:00Z",
+   "status": "TIMED",
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
    "home": {
-    "id": 86,
-    "name": "Real Madrid CF",
-    "shortName": "Real Madrid",
-    "tla": "RMA",
-    "crest": "https://crests.football-data.org/86.png"
+    "id": 87,
+    "name": "Rayo Vallecano de Madrid",
+    "shortName": "Rayo Vallecano",
+    "tla": "RAY",
+    "crest": "https://crests.football-data.org/87.png"
    },
    "away": {
-    "id": 82,
-    "name": "Getafe CF",
-    "shortName": "Getafe",
-    "tla": "GET",
-    "crest": "https://crests.football-data.org/82.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
-   "id": 564799,
-   "utcDate": "2027-01-03T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 18,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 92,
-    "name": "Real Sociedad de Fútbol",
-    "shortName": "Real Sociedad",
-    "tla": "RSO",
-    "crest": "https://crests.football-data.org/92.png"
-   },
-   "away": {
-    "id": 79,
-    "name": "CA Osasuna",
-    "shortName": "Osasuna",
-    "tla": "OSA",
-    "crest": "https://crests.football-data.org/79.png"
+    "id": 78,
+    "name": "Club Atlético de Madrid",
+    "shortName": "Atleti",
+    "tla": "ATL",
+    "crest": "https://crests.football-data.org/78.png"
    },
    "homeGoals": null,
    "awayGoals": null,
@@ -4358,8 +4333,8 @@
   },
   {
    "id": 564800,
-   "utcDate": "2027-01-03T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-02T15:15:00Z",
+   "status": "TIMED",
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4382,100 +4357,25 @@
    "winner": null
   },
   {
-   "id": 564801,
-   "utcDate": "2027-01-03T00:00:00Z",
-   "status": "SCHEDULED",
+   "id": 564799,
+   "utcDate": "2027-01-02T17:30:00Z",
+   "status": "TIMED",
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
    "home": {
-    "id": 5335,
-    "name": "Real Racing Club de Santander",
-    "shortName": "Santander",
-    "tla": "SAN",
-    "crest": "https://crests.football-data.org/5335.png"
+    "id": 92,
+    "name": "Real Sociedad de Fútbol",
+    "shortName": "Real Sociedad",
+    "tla": "RSO",
+    "crest": "https://crests.football-data.org/92.png"
    },
    "away": {
-    "id": 77,
-    "name": "Athletic Club",
-    "shortName": "Athletic",
-    "tla": "ATH",
-    "crest": "https://crests.football-data.org/77.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
-   "id": 564802,
-   "utcDate": "2027-01-03T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 18,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 84,
-    "name": "Málaga CF",
-    "shortName": "Málaga",
-    "tla": "MAL",
-    "crest": "https://crests.football-data.org/84.png"
-   },
-   "away": {
-    "id": 285,
-    "name": "Elche CF",
-    "shortName": "Elche",
-    "tla": "ELC",
-    "crest": "https://crests.football-data.org/285.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
-   "id": 564803,
-   "utcDate": "2027-01-03T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 18,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 90,
-    "name": "Real Betis Balompié",
-    "shortName": "Real Betis",
-    "tla": "BET",
-    "crest": "https://crests.football-data.org/90.png"
-   },
-   "away": {
-    "id": 263,
-    "name": "Deportivo Alavés",
-    "shortName": "Alavés",
-    "tla": "ALA",
-    "crest": "https://crests.football-data.org/263.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
-   "id": 564804,
-   "utcDate": "2027-01-03T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 18,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 558,
-    "name": "RC Celta de Vigo",
-    "shortName": "Celta",
-    "tla": "CEL",
-    "crest": "https://crests.football-data.org/558.png"
-   },
-   "away": {
-    "id": 560,
-    "name": "RC Deportivo La Coruña",
-    "shortName": "Deportivo",
-    "tla": "DEP",
-    "crest": "https://crests.football-data.org/560.png"
+    "id": 79,
+    "name": "CA Osasuna",
+    "shortName": "Osasuna",
+    "tla": "OSA",
+    "crest": "https://crests.football-data.org/79.png"
    },
    "homeGoals": null,
    "awayGoals": null,
@@ -4483,8 +4383,8 @@
   },
   {
    "id": 564805,
-   "utcDate": "2027-01-03T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-02T20:00:00Z",
+   "status": "TIMED",
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4508,8 +4408,8 @@
   },
   {
    "id": 564806,
-   "utcDate": "2027-01-03T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-03T13:00:00Z",
+   "status": "TIMED",
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4532,25 +4432,125 @@
    "winner": null
   },
   {
-   "id": 564807,
-   "utcDate": "2027-01-03T00:00:00Z",
-   "status": "SCHEDULED",
+   "id": 564798,
+   "utcDate": "2027-01-03T15:15:00Z",
+   "status": "TIMED",
    "matchday": 18,
    "stage": "REGULAR_SEASON",
    "group": null,
    "home": {
-    "id": 87,
-    "name": "Rayo Vallecano de Madrid",
-    "shortName": "Rayo Vallecano",
-    "tla": "RAY",
-    "crest": "https://crests.football-data.org/87.png"
+    "id": 86,
+    "name": "Real Madrid CF",
+    "shortName": "Real Madrid",
+    "tla": "RMA",
+    "crest": "https://crests.football-data.org/86.png"
    },
    "away": {
-    "id": 78,
-    "name": "Club Atlético de Madrid",
-    "shortName": "Atleti",
-    "tla": "ATL",
-    "crest": "https://crests.football-data.org/78.png"
+    "id": 82,
+    "name": "Getafe CF",
+    "shortName": "Getafe",
+    "tla": "GET",
+    "crest": "https://crests.football-data.org/82.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 564801,
+   "utcDate": "2027-01-03T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 5335,
+    "name": "Real Racing Club de Santander",
+    "shortName": "Santander",
+    "tla": "SAN",
+    "crest": "https://crests.football-data.org/5335.png"
+   },
+   "away": {
+    "id": 77,
+    "name": "Athletic Club",
+    "shortName": "Athletic",
+    "tla": "ATH",
+    "crest": "https://crests.football-data.org/77.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 564802,
+   "utcDate": "2027-01-03T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 84,
+    "name": "Málaga CF",
+    "shortName": "Málaga",
+    "tla": "MAL",
+    "crest": "https://crests.football-data.org/84.png"
+   },
+   "away": {
+    "id": 285,
+    "name": "Elche CF",
+    "shortName": "Elche",
+    "tla": "ELC",
+    "crest": "https://crests.football-data.org/285.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 564804,
+   "utcDate": "2027-01-03T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 558,
+    "name": "RC Celta de Vigo",
+    "shortName": "Celta",
+    "tla": "CEL",
+    "crest": "https://crests.football-data.org/558.png"
+   },
+   "away": {
+    "id": 560,
+    "name": "RC Deportivo La Coruña",
+    "shortName": "Deportivo",
+    "tla": "DEP",
+    "crest": "https://crests.football-data.org/560.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 564803,
+   "utcDate": "2027-01-04T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 90,
+    "name": "Real Betis Balompié",
+    "shortName": "Real Betis",
+    "tla": "BET",
+    "crest": "https://crests.football-data.org/90.png"
+   },
+   "away": {
+    "id": 263,
+    "name": "Deportivo Alavés",
+    "shortName": "Alavés",
+    "tla": "ALA",
+    "crest": "https://crests.football-data.org/263.png"
    },
    "homeGoals": null,
    "awayGoals": null,

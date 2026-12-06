@@ -2709,7 +2709,7 @@
   {
    "id": 567369,
    "utcDate": "2026-12-05T15:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 13,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2727,14 +2727,14 @@
     "tla": "BEN",
     "crest": "https://crests.football-data.org/1903.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 4,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 567368,
    "utcDate": "2026-12-05T18:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 13,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2752,14 +2752,14 @@
     "tla": "FCP",
     "crest": "https://crests.football-data.org/503.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "winner": "DRAW"
   },
   {
    "id": 567372,
    "utcDate": "2026-12-05T20:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 13,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2777,9 +2777,9 @@
     "tla": "FCA",
     "crest": "https://crests.football-data.org/712.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 2,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 567366,
