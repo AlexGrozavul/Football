@@ -5666,7 +5666,7 @@
   {
    "id": 84898,
    "utcDate": "2026-12-06T12:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -5686,8 +5686,8 @@
    "results": [
     {
      "name": "Halbzeit",
-     "home": 0,
-     "away": 0
+     "home": 1,
+     "away": 1
     },
     {
      "name": "Endergebnis",
@@ -5702,7 +5702,7 @@
   {
    "id": 84900,
    "utcDate": "2026-12-06T15:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -5717,9 +5717,20 @@
     "shortName": "Saarbrücken",
     "crest": "https://upload.wikimedia.org/wikipedia/de/thumb/f/ff/1._FC_Saarbr%C3%BCcken.svg/960px-1._FC_Saarbr%C3%BCcken.svg.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 2,
+     "away": 1
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -5727,7 +5738,7 @@
   {
    "id": 84896,
    "utcDate": "2026-12-06T18:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -5742,9 +5753,20 @@
     "shortName": null,
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/TSV_Havelse_logo.svg/120px-TSV_Havelse_logo.svg.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 5,
+   "awayGoals": 1,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 1,
+     "away": 1
+    },
+    {
+     "name": "Endergebnis",
+     "home": 5,
+     "away": 1
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null

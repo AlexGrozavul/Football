@@ -6269,7 +6269,7 @@
   {
    "id": 87213,
    "utcDate": "2026-12-06T13:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "21. Spieltag",
    "roundOrder": 21,
    "home": {
@@ -6284,9 +6284,20 @@
     "shortName": "Weiche Flensburg 08",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/5/57/SC_Weiche_Flensburg_08.svg"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 5,
+   "awayGoals": 1,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 3,
+     "away": 1
+    },
+    {
+     "name": "Endergebnis",
+     "home": 5,
+     "away": 1
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
