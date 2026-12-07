@@ -3659,7 +3659,7 @@
   {
    "id": 564768,
    "utcDate": "2026-12-06T13:00:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3677,14 +3677,14 @@
     "tla": "ELC",
     "crest": "https://crests.football-data.org/285.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564775,
    "utcDate": "2026-12-06T15:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3702,14 +3702,14 @@
     "tla": "RMA",
     "crest": "https://crests.football-data.org/86.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "DRAW"
   },
   {
    "id": 564774,
    "utcDate": "2026-12-06T17:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3727,14 +3727,14 @@
     "tla": "VAL",
     "crest": "https://crests.football-data.org/95.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564771,
    "utcDate": "2026-12-06T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3752,9 +3752,9 @@
     "tla": "BET",
     "crest": "https://crests.football-data.org/90.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 5,
+   "awayGoals": 6,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564769,
