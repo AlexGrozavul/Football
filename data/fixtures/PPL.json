@@ -2884,7 +2884,7 @@
   {
    "id": 567367,
    "utcDate": "2026-12-07T20:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 13,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2902,9 +2902,9 @@
     "tla": "MOR",
     "crest": "https://crests.football-data.org/583.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 4,
+   "awayGoals": 2,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 567375,

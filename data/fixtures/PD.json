@@ -3759,7 +3759,7 @@
   {
    "id": 564769,
    "utcDate": "2026-12-07T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3777,9 +3777,9 @@
     "tla": "MAL",
     "crest": "https://crests.football-data.org/84.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 6,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564698,

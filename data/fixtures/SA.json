@@ -3459,7 +3459,7 @@
   {
    "id": 558506,
    "utcDate": "2026-12-07T17:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3477,14 +3477,14 @@
     "tla": "SAS",
     "crest": "https://crests.football-data.org/471.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 558503,
    "utcDate": "2026-12-07T19:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3502,9 +3502,9 @@
     "tla": "CAG",
     "crest": "https://crests.football-data.org/104.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 558491,
