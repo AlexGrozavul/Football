@@ -2259,7 +2259,7 @@
   {
    "id": 575413,
    "utcDate": "2026-12-08T17:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
@@ -2277,14 +2277,14 @@
     "tla": "SAB",
     "crest": "https://crests.football-data.org/10233.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 4,
+   "awayGoals": 2,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 575414,
    "utcDate": "2026-12-08T17:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
@@ -2302,14 +2302,14 @@
     "tla": "FEY",
     "crest": "https://crests.football-data.org/675.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 2,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 575415,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
@@ -2327,14 +2327,14 @@
     "tla": "MCI",
     "crest": "https://crests.football-data.org/65.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 575416,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
@@ -2352,14 +2352,14 @@
     "tla": "PSG",
     "crest": "https://crests.football-data.org/524.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "DRAW"
   },
   {
    "id": 575417,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
@@ -2377,14 +2377,14 @@
     "tla": "SLP",
     "crest": "https://crests.football-data.org/930.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 5,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 575418,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
@@ -2402,14 +2402,14 @@
     "tla": "BRU",
     "crest": "https://crests.football-data.org/851.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 575419,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
@@ -2427,14 +2427,14 @@
     "tla": "SPO",
     "crest": "https://crests.football-data.org/498.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "winner": "DRAW"
   },
   {
    "id": 575420,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
@@ -2452,14 +2452,14 @@
     "tla": "RBL",
     "crest": "https://crests.football-data.org/721.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "DRAW"
   },
   {
    "id": 575421,
    "utcDate": "2026-12-08T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
@@ -2477,14 +2477,14 @@
     "tla": "GAL",
     "crest": "https://crests.football-data.org/610.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "winner": "DRAW"
   },
   {
    "id": 575422,
    "utcDate": "2026-12-09T17:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
@@ -2509,7 +2509,7 @@
   {
    "id": 575423,
    "utcDate": "2026-12-09T17:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 6,
    "stage": "LEAGUE_STAGE",
    "group": null,
