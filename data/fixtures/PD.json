@@ -3784,7 +3784,7 @@
   {
    "id": 564698,
    "utcDate": "2026-12-09T19:00:00Z",
-   "status": "CANCELLED",
+   "status": "FINISHED",
    "matchday": 8,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3802,9 +3802,9 @@
     "tla": "ATH",
     "crest": "https://crests.football-data.org/77.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564783,
