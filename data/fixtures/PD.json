@@ -3809,7 +3809,7 @@
   {
    "id": 564783,
    "utcDate": "2026-12-11T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3827,9 +3827,9 @@
     "tla": "SEV",
     "crest": "https://crests.football-data.org/559.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "winner": "DRAW"
   },
   {
    "id": 564782,

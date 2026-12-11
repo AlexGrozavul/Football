@@ -2909,7 +2909,7 @@
   {
    "id": 567375,
    "utcDate": "2026-12-11T20:15:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
