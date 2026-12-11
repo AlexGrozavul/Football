@@ -306,7 +306,10 @@
      "teamId": "83",
      "teamName": "DSC Arminia Bielefeld",
      "basis": "name",
-     "venue": null,
+     "venue": {
+      "theirs": "SchücoArena",
+      "agrees": true
+     },
      "competitions": [
       {
        "code": "bl2",
