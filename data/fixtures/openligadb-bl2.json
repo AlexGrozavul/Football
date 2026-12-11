@@ -4545,7 +4545,7 @@
   {
    "id": 83747,
    "utcDate": "2026-12-11T17:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -4560,17 +4560,28 @@
     "shortName": "Kaiserslautern",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_1_FC_Kaiserslautern.svg"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
-   "stadium": null,
-   "city": null,
-   "viewers": null
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 1,
+     "away": 1
+    },
+    {
+     "name": "Endergebnis",
+     "home": 2,
+     "away": 2
+    }
+   ],
+   "stadium": "SchücoArena",
+   "city": "Bielefeld",
+   "viewers": 25000
   },
   {
    "id": 83748,
    "utcDate": "2026-12-11T17:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -4585,9 +4596,20 @@
     "shortName": "Nürnberg",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/f/fa/1._FC_Nürnberg_logo.svg"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 1
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
