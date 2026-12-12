@@ -6165,7 +6165,7 @@
   {
    "id": 86381,
    "utcDate": "2026-12-12T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "20. Spieltag",
    "roundOrder": 20,
    "home": {
@@ -6180,17 +6180,28 @@
     "shortName": "Chemie Leipzig",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/0/0b/BSG_Chemie_Leipzig_1997.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
-   "stadium": "Alfred-Kunze-Sportpark",
-   "city": "Leipzig",
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 0
+    }
+   ],
+   "stadium": "Leuna Chemie Stadion",
+   "city": "Halle",
    "viewers": null
   },
   {
    "id": 86382,
    "utcDate": "2026-12-12T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "20. Spieltag",
    "roundOrder": 20,
    "home": {
@@ -6205,9 +6216,20 @@
     "shortName": "BFC Preussen",
     "crest": "https://storage.fussballdaten.de/source/1/vereinhaupt/5295/originale/bfc-preussen-berlin.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 2,
+     "away": 0
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -6215,7 +6237,7 @@
   {
    "id": 86383,
    "utcDate": "2026-12-12T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "20. Spieltag",
    "roundOrder": 20,
    "home": {
@@ -6230,9 +6252,20 @@
     "shortName": "Chemnitz",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Chemnitzer_FC_Logo.svg/120px-Chemnitzer_FC_Logo.svg.png?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 0,
+     "away": 0
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -6240,7 +6273,7 @@
   {
    "id": 86384,
    "utcDate": "2026-12-12T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "20. Spieltag",
    "roundOrder": 20,
    "home": {
@@ -6255,9 +6288,20 @@
     "shortName": "Hertha II",
     "crest": "https://storage.fussballdaten.de/source/1/vereinhaupt/279/originale/hertha-bsc_2.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 4,
+   "awayGoals": 1,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 4,
+     "away": 1
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -6315,7 +6359,7 @@
   {
    "id": 86387,
    "utcDate": "2026-12-12T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "20. Spieltag",
    "roundOrder": 20,
    "home": {
@@ -6330,9 +6374,20 @@
     "shortName": "Aue",
     "crest": "https://upload.wikimedia.org/wikipedia/de/thumb/1/13/Fc_erzgebirge_aue.svg/960px-Fc_erzgebirge_aue.svg.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 0,
+     "away": 0
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -6365,7 +6420,7 @@
   {
    "id": 86389,
    "utcDate": "2026-12-12T12:00:00Z",
-   "finished": false,
+   "finished": true,
    "round": "20. Spieltag",
    "roundOrder": 20,
    "home": {
@@ -6380,9 +6435,20 @@
     "shortName": "1. FC Magdeburg II",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/8/84/1._FC_Magdeburg.svg"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 5,
+   "awayGoals": 1,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 5,
+     "away": 1
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
