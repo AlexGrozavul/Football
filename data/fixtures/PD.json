@@ -3809,7 +3809,7 @@
   {
    "id": 564783,
    "utcDate": "2026-12-11T20:00:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3827,14 +3827,14 @@
     "tla": "SEV",
     "crest": "https://crests.football-data.org/559.png"
    },
-   "homeGoals": 0,
-   "awayGoals": 0,
-   "winner": "DRAW"
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
   },
   {
    "id": 564782,
    "utcDate": "2026-12-12T13:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3852,14 +3852,14 @@
     "tla": "ALA",
     "crest": "https://crests.football-data.org/263.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "winner": "DRAW"
   },
   {
    "id": 564784,
    "utcDate": "2026-12-12T15:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3877,14 +3877,14 @@
     "tla": "RAY",
     "crest": "https://crests.football-data.org/87.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564779,
    "utcDate": "2026-12-12T17:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3902,14 +3902,14 @@
     "tla": "FCB",
     "crest": "https://crests.football-data.org/81.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 6,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564785,
    "utcDate": "2026-12-12T20:00:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,

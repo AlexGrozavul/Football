@@ -2934,7 +2934,7 @@
   {
    "id": 559602,
    "utcDate": "2026-12-11T19:45:00Z",
-   "status": "FINISHED",
+   "status": "TIMED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2952,14 +2952,14 @@
     "tla": "TOU",
     "crest": "https://crests.football-data.org/511.png"
    },
-   "homeGoals": 1,
-   "awayGoals": 1,
-   "winner": "DRAW"
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
   },
   {
    "id": 559596,
    "utcDate": "2026-12-12T16:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2977,14 +2977,14 @@
     "tla": "PFC",
     "crest": "https://crests.football-data.org/1045.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 559595,
    "utcDate": "2026-12-12T19:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3009,7 +3009,7 @@
   {
    "id": 559597,
    "utcDate": "2026-12-12T19:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3034,7 +3034,7 @@
   {
    "id": 559598,
    "utcDate": "2026-12-12T19:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3059,7 +3059,7 @@
   {
    "id": 559599,
    "utcDate": "2026-12-12T19:45:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,

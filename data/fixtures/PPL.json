@@ -2909,7 +2909,7 @@
   {
    "id": 567375,
    "utcDate": "2026-12-11T20:15:00Z",
-   "status": "IN_PLAY",
+   "status": "TIMED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2934,7 +2934,7 @@
   {
    "id": 567380,
    "utcDate": "2026-12-12T15:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2952,14 +2952,14 @@
     "tla": "CD ",
     "crest": "https://crests.football-data.org/5530.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 567374,
    "utcDate": "2026-12-12T18:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2977,14 +2977,14 @@
     "tla": "RIO",
     "crest": "https://crests.football-data.org/496.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 567376,
    "utcDate": "2026-12-12T20:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
