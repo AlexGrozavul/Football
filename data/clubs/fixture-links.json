@@ -202,7 +202,10 @@
      "teamId": "417",
      "teamName": "1. FC Saarbrücken",
      "basis": "manual",
-     "venue": null,
+     "venue": {
+      "theirs": "Ludwigsparkstadion",
+      "agrees": true
+     },
      "competitions": [
       {
        "code": "bl3",
@@ -544,7 +547,10 @@
      "teamId": "177",
      "teamName": "Dynamo Dresden",
      "basis": "name",
-     "venue": null,
+     "venue": {
+      "theirs": "Rudolf-Harbig-Stadion",
+      "agrees": true
+     },
      "competitions": [
       {
        "code": "bl2",
