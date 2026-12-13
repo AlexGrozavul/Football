@@ -3434,7 +3434,7 @@
   {
    "id": 558802,
    "utcDate": "2026-12-12T20:00:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3452,14 +3452,14 @@
     "tla": "EXC",
     "crest": "https://crests.football-data.org/670.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 558805,
    "utcDate": "2026-12-13T11:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3477,14 +3477,14 @@
     "tla": "TEL",
     "crest": "https://crests.football-data.org/1912.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 4,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 558803,
    "utcDate": "2026-12-13T13:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3502,14 +3502,14 @@
     "tla": "FEY",
     "crest": "https://crests.football-data.org/675.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 6,
+   "awayGoals": 5,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 558806,
    "utcDate": "2026-12-13T13:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3527,14 +3527,14 @@
     "tla": "ADO",
     "crest": "https://crests.football-data.org/680.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "winner": "DRAW"
   },
   {
    "id": 558807,
    "utcDate": "2026-12-13T15:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3552,14 +3552,14 @@
     "tla": "NEC",
     "crest": "https://crests.football-data.org/1915.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 558801,
    "utcDate": "2026-12-13T19:00:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
