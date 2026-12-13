@@ -4725,7 +4725,7 @@
   {
    "id": 83745,
    "utcDate": "2026-12-12T19:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -4740,7 +4740,7 @@
     "shortName": "Cottbus",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/5/55/Logo_Energie_Cottbus.svg"
    },
-   "homeGoals": 2,
+   "homeGoals": 3,
    "awayGoals": 0,
    "results": [
     {
@@ -4750,7 +4750,7 @@
     },
     {
      "name": "Endergebnis",
-     "home": 2,
+     "home": 3,
      "away": 0
     }
    ],
@@ -4761,7 +4761,7 @@
   {
    "id": 83744,
    "utcDate": "2026-12-13T12:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -4776,9 +4776,20 @@
     "shortName": "Heidenheim",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/9/9d/1._FC_Heidenheim_1846.svg"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 4,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 2,
+     "away": 1
+    },
+    {
+     "name": "Endergebnis",
+     "home": 4,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -4786,7 +4797,7 @@
   {
    "id": 83750,
    "utcDate": "2026-12-13T12:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -4801,9 +4812,20 @@
     "shortName": "Wolfsburg",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/960px-VfL_Wolfsburg_logo_2026.svg.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 1
+    },
+    {
+     "name": "Endergebnis",
+     "home": 0,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -4811,7 +4833,7 @@
   {
    "id": 83751,
    "utcDate": "2026-12-13T12:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "15. Spieltag",
    "roundOrder": 15,
    "home": {
@@ -4826,9 +4848,20 @@
     "shortName": "St. Pauli",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Fc_st_pauli_logo.svg"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 0,
+     "away": 0
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
