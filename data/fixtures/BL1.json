@@ -2909,7 +2909,7 @@
   {
    "id": 565885,
    "utcDate": "2026-12-13T18:30:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 13,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2927,9 +2927,9 @@
     "tla": "B04",
     "crest": "https://crests.football-data.org/3.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 565894,

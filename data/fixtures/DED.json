@@ -3559,7 +3559,7 @@
   {
    "id": 558801,
    "utcDate": "2026-12-13T19:00:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3577,9 +3577,9 @@
     "tla": "CAM",
     "crest": "https://crests.football-data.org/1909.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 558794,
