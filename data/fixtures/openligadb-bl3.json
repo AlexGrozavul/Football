@@ -6098,7 +6098,7 @@
   {
    "id": 84907,
    "utcDate": "2026-12-13T18:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "17. Spieltag",
    "roundOrder": 17,
    "home": {

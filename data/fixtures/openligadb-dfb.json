@@ -2086,6 +2086,106 @@
    "stadium": null,
    "city": null,
    "viewers": null
+  },
+  {
+   "id": 89500,
+   "utcDate": "2027-02-02T14:30:00Z",
+   "finished": false,
+   "round": "Viertelfinale",
+   "roundOrder": 4,
+   "home": {
+    "id": 95,
+    "name": "FC Augsburg",
+    "shortName": "Augsburg",
+    "crest": "https://i.imgur.com/sdE62e2.png"
+   },
+   "away": {
+    "id": 40,
+    "name": "FC Bayern München",
+    "shortName": "Bayern",
+    "crest": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Logo_FC_Bayern_M%C3%BCnchen_%282002%E2%80%932017%29.svg"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "results": [],
+   "stadium": null,
+   "city": null,
+   "viewers": null
+  },
+  {
+   "id": 89501,
+   "utcDate": "2027-02-02T14:30:00Z",
+   "finished": false,
+   "round": "Viertelfinale",
+   "roundOrder": 4,
+   "home": {
+    "id": 118,
+    "name": "SV Darmstadt 98",
+    "shortName": "Darmstadt",
+    "crest": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg"
+   },
+   "away": {
+    "id": 1635,
+    "name": "RB Leipzig",
+    "shortName": "Leipzig",
+    "crest": "https://i.imgur.com/Rpwsjz1.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "results": [],
+   "stadium": null,
+   "city": null,
+   "viewers": null
+  },
+  {
+   "id": 89502,
+   "utcDate": "2027-02-02T14:30:00Z",
+   "finished": false,
+   "round": "Viertelfinale",
+   "roundOrder": 4,
+   "home": {
+    "id": 104,
+    "name": "Holstein Kiel",
+    "shortName": "Kiel",
+    "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Holstein_Kiel_Logo.svg/330px-Holstein_Kiel_Logo.svg.png"
+   },
+   "away": {
+    "id": 16,
+    "name": "VfB Stuttgart",
+    "shortName": "Stuttgart",
+    "crest": "https://i.imgur.com/v0tkpNx.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "results": [],
+   "stadium": null,
+   "city": null,
+   "viewers": null
+  },
+  {
+   "id": 89503,
+   "utcDate": "2027-02-02T14:30:00Z",
+   "finished": false,
+   "round": "Viertelfinale",
+   "roundOrder": 4,
+   "home": {
+    "id": 91,
+    "name": "Eintracht Frankfurt",
+    "shortName": "Frankfurt",
+    "crest": "https://i.imgur.com/X8NFkOb.png"
+   },
+   "away": {
+    "id": 112,
+    "name": "SC Freiburg",
+    "shortName": "Freiburg",
+    "crest": "https://i.imgur.com/r3mvi0h.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "results": [],
+   "stadium": null,
+   "city": null,
+   "viewers": null
   }
  ],
  "teams": {
