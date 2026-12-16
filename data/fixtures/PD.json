@@ -4034,7 +4034,7 @@
   {
    "id": 564778,
    "utcDate": "2026-12-14T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4052,9 +4052,9 @@
     "tla": "CEL",
     "crest": "https://crests.football-data.org/558.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "DRAW"
   },
   {
    "id": 564797,

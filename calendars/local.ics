@@ -6,26 +6,4 @@ METHOD:PUBLISH
 X-WR-CALNAME:Local (day trip) - tickets
 X-PUBLISHED-TTL:PT12H
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
-BEGIN:VEVENT
-UID:ksc-fck-sale@football.local
-DTSTAMP:20260908T132236Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-TRANSP:TRANSPARENT
-SUMMARY:[?] Karlsruhe v Kaiserslautern ticket release
-DESCRIPTION:Decide home end or away end FIRST. Away end requires FCK member
- ship arranged before release.\nClub: Karlsruher SC\nDerivation: Sales for 
- a late-January fixture typically open around December.\n\nDate source: inf
- erred.\nThis date was reasoned from a pattern\, not published. Verify befo
- re acting.\nGenerated from football-rules.json. Edit the JSON\, not the ca
- lendar.
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER;RELATED=START:-P30D
-DESCRIPTION:Check whether this window has been announced. The date below is
-  an estimate\, not a published one. [?] Karlsruhe v Kaiserslautern ticket 
- release
-END:VALARM
-END:VEVENT
 END:VCALENDAR

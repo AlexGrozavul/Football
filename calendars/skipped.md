@@ -1,6 +1,6 @@
 # Entries that produced no calendar event
 
-Generated 2026-12-14 by tools/build_calendars.py.
+Generated 2026-12-16 by tools/build_calendars.py.
 Nothing below is an error in the code. Each line is either a
 deliberate exclusion or a field you still need to fill in.
 
@@ -218,6 +218,8 @@ deliberate exclusion or a field you still need to fill in.
   - no date of any kind
 - **knvb-beker-final** - KNVB Beker final
   - no date of any kind
+- **ksc-fck-sale** - Karlsruhe v Kaiserslautern ticket release
+  - occurrence 2026-12-15 is in the past - history stays in the JSON only
 - **la-galaxy-v-lafc-el-trafico** - LA Galaxy v LAFC (El Tráfico)
   - no date of any kind
 - **lask-v-blau-weiss-linz** - LASK v Blau-Weiß Linz
