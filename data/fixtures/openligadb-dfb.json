@@ -2088,8 +2088,33 @@
    "viewers": null
   },
   {
+   "id": 89503,
+   "utcDate": "2027-02-02T19:45:00Z",
+   "finished": false,
+   "round": "Viertelfinale",
+   "roundOrder": 4,
+   "home": {
+    "id": 91,
+    "name": "Eintracht Frankfurt",
+    "shortName": "Frankfurt",
+    "crest": "https://i.imgur.com/X8NFkOb.png"
+   },
+   "away": {
+    "id": 112,
+    "name": "SC Freiburg",
+    "shortName": "Freiburg",
+    "crest": "https://i.imgur.com/r3mvi0h.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "results": [],
+   "stadium": null,
+   "city": null,
+   "viewers": null
+  },
+  {
    "id": 89500,
-   "utcDate": "2027-02-02T14:30:00Z",
+   "utcDate": "2027-02-03T19:45:00Z",
    "finished": false,
    "round": "Viertelfinale",
    "roundOrder": 4,
@@ -2113,33 +2138,8 @@
    "viewers": null
   },
   {
-   "id": 89501,
-   "utcDate": "2027-02-02T14:30:00Z",
-   "finished": false,
-   "round": "Viertelfinale",
-   "roundOrder": 4,
-   "home": {
-    "id": 118,
-    "name": "SV Darmstadt 98",
-    "shortName": "Darmstadt",
-    "crest": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg"
-   },
-   "away": {
-    "id": 1635,
-    "name": "RB Leipzig",
-    "shortName": "Leipzig",
-    "crest": "https://i.imgur.com/Rpwsjz1.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
-   "stadium": null,
-   "city": null,
-   "viewers": null
-  },
-  {
    "id": 89502,
-   "utcDate": "2027-02-02T14:30:00Z",
+   "utcDate": "2027-02-09T19:45:00Z",
    "finished": false,
    "round": "Viertelfinale",
    "roundOrder": 4,
@@ -2163,22 +2163,22 @@
    "viewers": null
   },
   {
-   "id": 89503,
-   "utcDate": "2027-02-02T14:30:00Z",
+   "id": 89501,
+   "utcDate": "2027-02-10T19:45:00Z",
    "finished": false,
    "round": "Viertelfinale",
    "roundOrder": 4,
    "home": {
-    "id": 91,
-    "name": "Eintracht Frankfurt",
-    "shortName": "Frankfurt",
-    "crest": "https://i.imgur.com/X8NFkOb.png"
+    "id": 118,
+    "name": "SV Darmstadt 98",
+    "shortName": "Darmstadt",
+    "crest": "https://upload.wikimedia.org/wikipedia/commons/e/e5/SV_Darmstadt_98_Logo.svg"
    },
    "away": {
-    "id": 112,
-    "name": "SC Freiburg",
-    "shortName": "Freiburg",
-    "crest": "https://i.imgur.com/r3mvi0h.png"
+    "id": 1635,
+    "name": "RB Leipzig",
+    "shortName": "Leipzig",
+    "crest": "https://i.imgur.com/Rpwsjz1.png"
    },
    "homeGoals": null,
    "awayGoals": null,
