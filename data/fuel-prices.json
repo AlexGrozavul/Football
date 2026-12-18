@@ -1,24 +1,24 @@
 {
   "fuel": "diesel",
   "unit": "EUR per litre, pump price incl. taxes",
-  "bulletinWeek": "2026-12-07",
+  "bulletinWeek": "2026-12-14",
   "sourceUrl": "https://energy.ec.europa.eu/document/download/264c2d0f-f161-4ea3-a777-78faae59bea0_en?filename=Weekly%20Oil%20Bulletin%20Weekly%20prices%20with%20Taxes%20-%202026-09-21.xlsx",
   "sourcePage": "https://energy.ec.europa.eu/data-and-analysis/weekly-oil-bulletin_en",
   "prices": {
-    "AT": 1.991,
-    "BE": 2.1214,
-    "DE": 2.101,
-    "ES": 1.695,
-    "FR": 2.0104,
-    "GR": 1.909,
-    "IT": 2.1713,
-    "NL": 2.1502,
-    "RO": 1.9122
+    "AT": 1.91,
+    "BE": 2.0408,
+    "DE": 2.08,
+    "ES": 1.66,
+    "FR": 1.9623,
+    "GR": 1.848,
+    "IT": 2.1566,
+    "NL": 2.0475,
+    "RO": 1.8477
   },
   "missing": {
     "CH": "not listed in the bulletin",
     "GB": "not listed in the bulletin",
     "RS": "not listed in the bulletin"
   },
-  "fetchedOn": "2026-12-12"
+  "fetchedOn": "2026-12-18"
 }
