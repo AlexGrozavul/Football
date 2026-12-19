@@ -4869,7 +4869,7 @@
   {
    "id": 83760,
    "utcDate": "2026-12-18T17:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -4884,9 +4884,20 @@
     "shortName": "Osnabrück",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/VfL_Osnabrueck_Logo_2021%E2%80%93.svg/960px-VfL_Osnabrueck_Logo_2021%E2%80%93.svg.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 1,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 2,
+     "away": 2
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
@@ -4894,7 +4905,7 @@
   {
    "id": 83766,
    "utcDate": "2026-12-18T17:30:00Z",
-   "finished": false,
+   "finished": true,
    "round": "16. Spieltag",
    "roundOrder": 16,
    "home": {
@@ -4909,9 +4920,20 @@
     "shortName": "Kiel",
     "crest": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Holstein_Kiel_Logo.svg/330px-Holstein_Kiel_Logo.svg.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "results": [],
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "results": [
+    {
+     "name": "Halbzeit",
+     "home": 0,
+     "away": 0
+    },
+    {
+     "name": "Endergebnis",
+     "home": 1,
+     "away": 0
+    }
+   ],
    "stadium": null,
    "city": null,
    "viewers": null
