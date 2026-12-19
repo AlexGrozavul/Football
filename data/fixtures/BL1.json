@@ -2934,7 +2934,7 @@
   {
    "id": 565894,
    "utcDate": "2026-12-18T19:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -2952,9 +2952,9 @@
     "tla": "SVW",
     "crest": "https://crests.football-data.org/12.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 565895,
@@ -4057,34 +4057,9 @@
    "winner": null
   },
   {
-   "id": 565938,
-   "utcDate": "2027-01-30T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 719,
-    "name": "SV 07 Elversberg",
-    "shortName": "Elversberg",
-    "tla": "ELV",
-    "crest": "https://crests.football-data.org/719.png"
-   },
-   "away": {
-    "id": 18,
-    "name": "Borussia Mönchengladbach",
-    "shortName": "M'gladbach",
-    "tla": "BMG",
-    "crest": "https://crests.football-data.org/18.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 565939,
-   "utcDate": "2027-01-30T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-29T19:30:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4107,9 +4082,34 @@
    "winner": null
   },
   {
+   "id": 565938,
+   "utcDate": "2027-01-30T14:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 719,
+    "name": "SV 07 Elversberg",
+    "shortName": "Elversberg",
+    "tla": "ELV",
+    "crest": "https://crests.football-data.org/719.png"
+   },
+   "away": {
+    "id": 18,
+    "name": "Borussia Mönchengladbach",
+    "shortName": "M'gladbach",
+    "tla": "BMG",
+    "crest": "https://crests.football-data.org/18.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
    "id": 565940,
-   "utcDate": "2027-01-30T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-30T14:30:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4133,8 +4133,8 @@
   },
   {
    "id": 565941,
-   "utcDate": "2027-01-30T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-30T14:30:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4157,59 +4157,9 @@
    "winner": null
   },
   {
-   "id": 565942,
-   "utcDate": "2027-01-30T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 1,
-    "name": "1. FC Köln",
-    "shortName": "1. FC Köln",
-    "tla": "KOE",
-    "crest": "https://crests.football-data.org/1.png"
-   },
-   "away": {
-    "id": 10,
-    "name": "VfB Stuttgart",
-    "shortName": "Stuttgart",
-    "tla": "VFB",
-    "crest": "https://crests.football-data.org/10.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
-   "id": 565943,
-   "utcDate": "2027-01-30T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 28,
-    "name": "1. FC Union Berlin",
-    "shortName": "Union Berlin",
-    "tla": "UNB",
-    "crest": "https://crests.football-data.org/28.png"
-   },
-   "away": {
-    "id": 3,
-    "name": "Bayer 04 Leverkusen",
-    "shortName": "Leverkusen",
-    "tla": "B04",
-    "crest": "https://crests.football-data.org/3.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 565944,
-   "utcDate": "2027-01-30T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-30T14:30:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4232,34 +4182,9 @@
    "winner": null
   },
   {
-   "id": 565945,
-   "utcDate": "2027-01-30T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 4,
-    "name": "Borussia Dortmund",
-    "shortName": "Dortmund",
-    "tla": "BVB",
-    "crest": "https://crests.football-data.org/4.png"
-   },
-   "away": {
-    "id": 2,
-    "name": "TSG 1899 Hoffenheim",
-    "shortName": "Hoffenheim",
-    "tla": "TSG",
-    "crest": "https://crests.football-data.org/2.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 565946,
-   "utcDate": "2027-01-30T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-30T17:30:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4282,9 +4207,109 @@
    "winner": null
   },
   {
+   "id": 565943,
+   "utcDate": "2027-01-31T14:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 28,
+    "name": "1. FC Union Berlin",
+    "shortName": "Union Berlin",
+    "tla": "UNB",
+    "crest": "https://crests.football-data.org/28.png"
+   },
+   "away": {
+    "id": 3,
+    "name": "Bayer 04 Leverkusen",
+    "shortName": "Leverkusen",
+    "tla": "B04",
+    "crest": "https://crests.football-data.org/3.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 565945,
+   "utcDate": "2027-01-31T16:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 4,
+    "name": "Borussia Dortmund",
+    "shortName": "Dortmund",
+    "tla": "BVB",
+    "crest": "https://crests.football-data.org/4.png"
+   },
+   "away": {
+    "id": 2,
+    "name": "TSG 1899 Hoffenheim",
+    "shortName": "Hoffenheim",
+    "tla": "TSG",
+    "crest": "https://crests.football-data.org/2.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 565942,
+   "utcDate": "2027-01-31T18:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 1,
+    "name": "1. FC Köln",
+    "shortName": "1. FC Köln",
+    "tla": "KOE",
+    "crest": "https://crests.football-data.org/1.png"
+   },
+   "away": {
+    "id": 10,
+    "name": "VfB Stuttgart",
+    "shortName": "Stuttgart",
+    "tla": "VFB",
+    "crest": "https://crests.football-data.org/10.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 565952,
+   "utcDate": "2027-02-05T19:30:00Z",
+   "status": "TIMED",
+   "matchday": 20,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 12,
+    "name": "SV Werder Bremen",
+    "shortName": "Bremen",
+    "tla": "SVW",
+    "crest": "https://crests.football-data.org/12.png"
+   },
+   "away": {
+    "id": 1,
+    "name": "1. FC Köln",
+    "shortName": "1. FC Köln",
+    "tla": "KOE",
+    "crest": "https://crests.football-data.org/1.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
    "id": 565947,
-   "utcDate": "2027-02-06T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-06T14:30:00Z",
+   "status": "TIMED",
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4308,8 +4333,8 @@
   },
   {
    "id": 565948,
-   "utcDate": "2027-02-06T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-06T14:30:00Z",
+   "status": "TIMED",
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4333,8 +4358,8 @@
   },
   {
    "id": 565949,
-   "utcDate": "2027-02-06T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-06T14:30:00Z",
+   "status": "TIMED",
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4357,34 +4382,9 @@
    "winner": null
   },
   {
-   "id": 565950,
-   "utcDate": "2027-02-06T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 20,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 7,
-    "name": "Hamburger SV",
-    "shortName": "HSV",
-    "tla": "HSV",
-    "crest": "https://crests.football-data.org/7.png"
-   },
-   "away": {
-    "id": 721,
-    "name": "RB Leipzig",
-    "shortName": "RB Leipzig",
-    "tla": "RBL",
-    "crest": "https://crests.football-data.org/721.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 565951,
-   "utcDate": "2027-02-06T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-06T14:30:00Z",
+   "status": "TIMED",
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4407,34 +4407,9 @@
    "winner": null
   },
   {
-   "id": 565952,
-   "utcDate": "2027-02-06T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 20,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 12,
-    "name": "SV Werder Bremen",
-    "shortName": "Bremen",
-    "tla": "SVW",
-    "crest": "https://crests.football-data.org/12.png"
-   },
-   "away": {
-    "id": 1,
-    "name": "1. FC Köln",
-    "shortName": "1. FC Köln",
-    "tla": "KOE",
-    "crest": "https://crests.football-data.org/1.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 565953,
-   "utcDate": "2027-02-06T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-06T14:30:00Z",
+   "status": "TIMED",
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4457,9 +4432,34 @@
    "winner": null
   },
   {
+   "id": 565950,
+   "utcDate": "2027-02-06T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 20,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 7,
+    "name": "Hamburger SV",
+    "shortName": "HSV",
+    "tla": "HSV",
+    "crest": "https://crests.football-data.org/7.png"
+   },
+   "away": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "shortName": "RB Leipzig",
+    "tla": "RBL",
+    "crest": "https://crests.football-data.org/721.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
    "id": 565954,
-   "utcDate": "2027-02-06T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-07T14:30:00Z",
+   "status": "TIMED",
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4483,8 +4483,8 @@
   },
   {
    "id": 565955,
-   "utcDate": "2027-02-06T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-07T16:30:00Z",
+   "status": "TIMED",
    "matchday": 20,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4507,25 +4507,25 @@
    "winner": null
   },
   {
-   "id": 565956,
-   "utcDate": "2027-02-13T00:00:00Z",
-   "status": "SCHEDULED",
+   "id": 565959,
+   "utcDate": "2027-02-12T19:30:00Z",
+   "status": "TIMED",
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
    "home": {
-    "id": 1,
-    "name": "1. FC Köln",
-    "shortName": "1. FC Köln",
-    "tla": "KOE",
-    "crest": "https://crests.football-data.org/1.png"
+    "id": 719,
+    "name": "SV 07 Elversberg",
+    "shortName": "Elversberg",
+    "tla": "ELV",
+    "crest": "https://crests.football-data.org/719.png"
    },
    "away": {
-    "id": 7,
-    "name": "Hamburger SV",
-    "shortName": "HSV",
-    "tla": "HSV",
-    "crest": "https://crests.football-data.org/7.png"
+    "id": 6,
+    "name": "FC Schalke 04",
+    "shortName": "Schalke",
+    "tla": "S04",
+    "crest": "https://crests.football-data.org/6.png"
    },
    "homeGoals": null,
    "awayGoals": null,
@@ -4533,8 +4533,8 @@
   },
   {
    "id": 565957,
-   "utcDate": "2027-02-13T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-13T14:30:00Z",
+   "status": "TIMED",
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4558,8 +4558,8 @@
   },
   {
    "id": 565958,
-   "utcDate": "2027-02-13T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-13T14:30:00Z",
+   "status": "TIMED",
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4582,34 +4582,9 @@
    "winner": null
   },
   {
-   "id": 565959,
-   "utcDate": "2027-02-13T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 21,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 719,
-    "name": "SV 07 Elversberg",
-    "shortName": "Elversberg",
-    "tla": "ELV",
-    "crest": "https://crests.football-data.org/719.png"
-   },
-   "away": {
-    "id": 6,
-    "name": "FC Schalke 04",
-    "shortName": "Schalke",
-    "tla": "S04",
-    "crest": "https://crests.football-data.org/6.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 565960,
-   "utcDate": "2027-02-13T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-13T14:30:00Z",
+   "status": "TIMED",
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4633,8 +4608,8 @@
   },
   {
    "id": 565961,
-   "utcDate": "2027-02-13T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-13T14:30:00Z",
+   "status": "TIMED",
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4657,59 +4632,9 @@
    "winner": null
   },
   {
-   "id": 565962,
-   "utcDate": "2027-02-13T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 21,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 17,
-    "name": "SC Freiburg",
-    "shortName": "Freiburg",
-    "tla": "SCF",
-    "crest": "https://crests.football-data.org/17.png"
-   },
-   "away": {
-    "id": 19,
-    "name": "Eintracht Frankfurt",
-    "shortName": "Frankfurt",
-    "tla": "SGE",
-    "crest": "https://crests.football-data.org/19.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
-   "id": 565963,
-   "utcDate": "2027-02-13T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 21,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 16,
-    "name": "FC Augsburg",
-    "shortName": "Augsburg",
-    "tla": "FCA",
-    "crest": "https://crests.football-data.org/16.png"
-   },
-   "away": {
-    "id": 12,
-    "name": "SV Werder Bremen",
-    "shortName": "Bremen",
-    "tla": "SVW",
-    "crest": "https://crests.football-data.org/12.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 565964,
-   "utcDate": "2027-02-13T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-13T14:30:00Z",
+   "status": "TIMED",
    "matchday": 21,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4732,9 +4657,84 @@
    "winner": null
   },
   {
+   "id": 565956,
+   "utcDate": "2027-02-13T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 21,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 1,
+    "name": "1. FC Köln",
+    "shortName": "1. FC Köln",
+    "tla": "KOE",
+    "crest": "https://crests.football-data.org/1.png"
+   },
+   "away": {
+    "id": 7,
+    "name": "Hamburger SV",
+    "shortName": "HSV",
+    "tla": "HSV",
+    "crest": "https://crests.football-data.org/7.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 565963,
+   "utcDate": "2027-02-14T14:30:00Z",
+   "status": "TIMED",
+   "matchday": 21,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 16,
+    "name": "FC Augsburg",
+    "shortName": "Augsburg",
+    "tla": "FCA",
+    "crest": "https://crests.football-data.org/16.png"
+   },
+   "away": {
+    "id": 12,
+    "name": "SV Werder Bremen",
+    "shortName": "Bremen",
+    "tla": "SVW",
+    "crest": "https://crests.football-data.org/12.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 565962,
+   "utcDate": "2027-02-14T16:30:00Z",
+   "status": "TIMED",
+   "matchday": 21,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 17,
+    "name": "SC Freiburg",
+    "shortName": "Freiburg",
+    "tla": "SCF",
+    "crest": "https://crests.football-data.org/17.png"
+   },
+   "away": {
+    "id": 19,
+    "name": "Eintracht Frankfurt",
+    "shortName": "Frankfurt",
+    "tla": "SGE",
+    "crest": "https://crests.football-data.org/19.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
    "id": 565965,
-   "utcDate": "2027-02-20T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-19T19:30:00Z",
+   "status": "TIMED",
    "matchday": 22,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4758,8 +4758,8 @@
   },
   {
    "id": 565966,
-   "utcDate": "2027-02-20T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-20T14:30:00Z",
+   "status": "TIMED",
    "matchday": 22,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4782,34 +4782,9 @@
    "winner": null
   },
   {
-   "id": 565967,
-   "utcDate": "2027-02-20T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 18,
-    "name": "Borussia Mönchengladbach",
-    "shortName": "M'gladbach",
-    "tla": "BMG",
-    "crest": "https://crests.football-data.org/18.png"
-   },
-   "away": {
-    "id": 1,
-    "name": "1. FC Köln",
-    "shortName": "1. FC Köln",
-    "tla": "KOE",
-    "crest": "https://crests.football-data.org/1.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 565968,
-   "utcDate": "2027-02-20T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-20T14:30:00Z",
+   "status": "TIMED",
    "matchday": 22,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4832,84 +4807,9 @@
    "winner": null
   },
   {
-   "id": 565969,
-   "utcDate": "2027-02-20T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 7,
-    "name": "Hamburger SV",
-    "shortName": "HSV",
-    "tla": "HSV",
-    "crest": "https://crests.football-data.org/7.png"
-   },
-   "away": {
-    "id": 2,
-    "name": "TSG 1899 Hoffenheim",
-    "shortName": "Hoffenheim",
-    "tla": "TSG",
-    "crest": "https://crests.football-data.org/2.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
-   "id": 565970,
-   "utcDate": "2027-02-20T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 3,
-    "name": "Bayer 04 Leverkusen",
-    "shortName": "Leverkusen",
-    "tla": "B04",
-    "crest": "https://crests.football-data.org/3.png"
-   },
-   "away": {
-    "id": 15,
-    "name": "1. FSV Mainz 05",
-    "shortName": "Mainz",
-    "tla": "M05",
-    "crest": "https://crests.football-data.org/15.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
-   "id": 565971,
-   "utcDate": "2027-02-20T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 19,
-    "name": "Eintracht Frankfurt",
-    "shortName": "Frankfurt",
-    "tla": "SGE",
-    "crest": "https://crests.football-data.org/19.png"
-   },
-   "away": {
-    "id": 721,
-    "name": "RB Leipzig",
-    "shortName": "RB Leipzig",
-    "tla": "RBL",
-    "crest": "https://crests.football-data.org/721.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 565972,
-   "utcDate": "2027-02-20T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-20T14:30:00Z",
+   "status": "TIMED",
    "matchday": 22,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4933,8 +4833,8 @@
   },
   {
    "id": 565973,
-   "utcDate": "2027-02-20T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-02-20T14:30:00Z",
+   "status": "TIMED",
    "matchday": 22,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4951,6 +4851,106 @@
     "shortName": "Union Berlin",
     "tla": "UNB",
     "crest": "https://crests.football-data.org/28.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 565971,
+   "utcDate": "2027-02-20T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 22,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 19,
+    "name": "Eintracht Frankfurt",
+    "shortName": "Frankfurt",
+    "tla": "SGE",
+    "crest": "https://crests.football-data.org/19.png"
+   },
+   "away": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "shortName": "RB Leipzig",
+    "tla": "RBL",
+    "crest": "https://crests.football-data.org/721.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 565967,
+   "utcDate": "2027-02-21T14:30:00Z",
+   "status": "TIMED",
+   "matchday": 22,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 18,
+    "name": "Borussia Mönchengladbach",
+    "shortName": "M'gladbach",
+    "tla": "BMG",
+    "crest": "https://crests.football-data.org/18.png"
+   },
+   "away": {
+    "id": 1,
+    "name": "1. FC Köln",
+    "shortName": "1. FC Köln",
+    "tla": "KOE",
+    "crest": "https://crests.football-data.org/1.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 565969,
+   "utcDate": "2027-02-21T16:30:00Z",
+   "status": "TIMED",
+   "matchday": 22,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 7,
+    "name": "Hamburger SV",
+    "shortName": "HSV",
+    "tla": "HSV",
+    "crest": "https://crests.football-data.org/7.png"
+   },
+   "away": {
+    "id": 2,
+    "name": "TSG 1899 Hoffenheim",
+    "shortName": "Hoffenheim",
+    "tla": "TSG",
+    "crest": "https://crests.football-data.org/2.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 565970,
+   "utcDate": "2027-02-21T18:30:00Z",
+   "status": "TIMED",
+   "matchday": 22,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 3,
+    "name": "Bayer 04 Leverkusen",
+    "shortName": "Leverkusen",
+    "tla": "B04",
+    "crest": "https://crests.football-data.org/3.png"
+   },
+   "away": {
+    "id": 15,
+    "name": "1. FSV Mainz 05",
+    "shortName": "Mainz",
+    "tla": "M05",
+    "crest": "https://crests.football-data.org/15.png"
    },
    "homeGoals": null,
    "awayGoals": null,

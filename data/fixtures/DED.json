@@ -3282,31 +3282,6 @@
    "winner": "DRAW"
   },
   {
-   "id": 558810,
-   "utcDate": "2026-12-06T00:00:00Z",
-   "status": "POSTPONED",
-   "matchday": 15,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 680,
-    "name": "ADO Den Haag",
-    "shortName": "Den Haag",
-    "tla": "ADO",
-    "crest": "https://crests.football-data.org/680.png"
-   },
-   "away": {
-    "id": 670,
-    "name": "SBV Excelsior",
-    "shortName": "Excelsior",
-    "tla": "EXC",
-    "crest": "https://crests.football-data.org/670.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 558815,
    "utcDate": "2026-12-06T11:15:00Z",
    "status": "FINISHED",
@@ -3584,7 +3559,7 @@
   {
    "id": 558794,
    "utcDate": "2026-12-18T19:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3602,9 +3577,9 @@
     "tla": "WII",
     "crest": "https://crests.football-data.org/672.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 558800,
@@ -4032,31 +4007,6 @@
    "winner": null
   },
   {
-   "id": 558778,
-   "utcDate": "2027-01-15T19:00:00Z",
-   "status": "TIMED",
-   "matchday": 19,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 673,
-    "name": "SC Heerenveen",
-    "shortName": "Heerenveen",
-    "tla": "HEE",
-    "crest": "https://crests.football-data.org/673.png"
-   },
-   "away": {
-    "id": 6806,
-    "name": "Sparta Rotterdam",
-    "shortName": "Sparta",
-    "tla": "SPA",
-    "crest": "https://crests.football-data.org/6806.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 558776,
    "utcDate": "2027-01-16T15:30:00Z",
    "status": "TIMED",
@@ -4101,6 +4051,31 @@
     "shortName": "Feyenoord",
     "tla": "FEY",
     "crest": "https://crests.football-data.org/675.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 558778,
+   "utcDate": "2027-01-16T19:00:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 673,
+    "name": "SC Heerenveen",
+    "shortName": "Heerenveen",
+    "tla": "HEE",
+    "crest": "https://crests.football-data.org/673.png"
+   },
+   "away": {
+    "id": 6806,
+    "name": "Sparta Rotterdam",
+    "shortName": "Sparta",
+    "tla": "SPA",
+    "crest": "https://crests.football-data.org/6806.png"
    },
    "homeGoals": null,
    "awayGoals": null,
@@ -4701,6 +4676,31 @@
     "shortName": "NEC",
     "tla": "NEC",
     "crest": "https://crests.football-data.org/1915.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 558810,
+   "utcDate": "2027-02-05T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 15,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 680,
+    "name": "ADO Den Haag",
+    "shortName": "Den Haag",
+    "tla": "ADO",
+    "crest": "https://crests.football-data.org/680.png"
+   },
+   "away": {
+    "id": 670,
+    "name": "SBV Excelsior",
+    "shortName": "Excelsior",
+    "tla": "EXC",
+    "crest": "https://crests.football-data.org/670.png"
    },
    "homeGoals": null,
    "awayGoals": null,
