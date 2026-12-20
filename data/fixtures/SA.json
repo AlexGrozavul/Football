@@ -3809,7 +3809,7 @@
   {
    "id": 558480,
    "utcDate": "2026-12-19T14:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3827,14 +3827,14 @@
     "tla": "PAR",
     "crest": "https://crests.football-data.org/112.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 4,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 558479,
    "utcDate": "2026-12-19T17:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3852,14 +3852,14 @@
     "tla": "COM",
     "crest": "https://crests.football-data.org/7397.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "DRAW"
   },
   {
    "id": 558481,
    "utcDate": "2026-12-19T19:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3877,9 +3877,9 @@
     "tla": "JUV",
     "crest": "https://crests.football-data.org/109.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 558484,
