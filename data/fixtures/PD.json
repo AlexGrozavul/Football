@@ -4159,7 +4159,7 @@
   {
    "id": 564795,
    "utcDate": "2026-12-20T13:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4177,14 +4177,14 @@
     "tla": "MAL",
     "crest": "https://crests.football-data.org/84.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 2,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564794,
    "utcDate": "2026-12-20T15:15:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4202,14 +4202,14 @@
     "tla": "ATL",
     "crest": "https://crests.football-data.org/78.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564789,
    "utcDate": "2026-12-20T17:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4227,14 +4227,14 @@
     "tla": "LEV",
     "crest": "https://crests.football-data.org/88.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564790,
    "utcDate": "2026-12-20T17:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4252,14 +4252,14 @@
     "tla": "ELC",
     "crest": "https://crests.football-data.org/285.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564796,
    "utcDate": "2026-12-20T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4277,9 +4277,9 @@
     "tla": "RMA",
     "crest": "https://crests.football-data.org/86.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 564788,
