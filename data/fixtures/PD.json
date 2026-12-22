@@ -4284,7 +4284,7 @@
   {
    "id": 564788,
    "utcDate": "2026-12-21T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 17,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4302,9 +4302,9 @@
     "tla": "BET",
     "crest": "https://crests.football-data.org/90.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 564807,
