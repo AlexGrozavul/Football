@@ -3309,7 +3309,7 @@
   {
    "id": 567384,
    "utcDate": "2026-12-22T18:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3327,14 +3327,14 @@
     "tla": "ACV",
     "crest": "https://crests.football-data.org/5527.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 2,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 567385,
    "utcDate": "2026-12-22T20:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -3352,9 +3352,9 @@
     "tla": "EST",
     "crest": "https://crests.football-data.org/582.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 567395,

@@ -4632,31 +4632,6 @@
    "winner": null
   },
   {
-   "id": 564817,
-   "utcDate": "2027-01-09T17:30:00Z",
-   "status": "TIMED",
-   "matchday": 19,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 95,
-    "name": "Valencia CF",
-    "shortName": "Valencia",
-    "tla": "VAL",
-    "crest": "https://crests.football-data.org/95.png"
-   },
-   "away": {
-    "id": 84,
-    "name": "Málaga CF",
-    "shortName": "Málaga",
-    "tla": "MAL",
-    "crest": "https://crests.football-data.org/84.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 564810,
    "utcDate": "2027-01-09T20:00:00Z",
    "status": "TIMED",
@@ -4726,6 +4701,31 @@
     "shortName": "Real Betis",
     "tla": "BET",
     "crest": "https://crests.football-data.org/90.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 564817,
+   "utcDate": "2027-01-10T15:15:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 95,
+    "name": "Valencia CF",
+    "shortName": "Valencia",
+    "tla": "VAL",
+    "crest": "https://crests.football-data.org/95.png"
+   },
+   "away": {
+    "id": 84,
+    "name": "Málaga CF",
+    "shortName": "Málaga",
+    "tla": "MAL",
+    "crest": "https://crests.football-data.org/84.png"
    },
    "homeGoals": null,
    "awayGoals": null,
