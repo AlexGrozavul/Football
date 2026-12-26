@@ -6415,9 +6415,9 @@
      "away": 2
     }
    ],
-   "stadium": null,
-   "city": null,
-   "viewers": null
+   "stadium": "WIRmachenDRUCK Arena",
+   "city": "Aspach-Großaspach",
+   "viewers": 2725
   },
   {
    "id": 84919,
@@ -6442,8 +6442,8 @@
    "results": [
     {
      "name": "Halbzeit",
-     "home": 0,
-     "away": 0
+     "home": 2,
+     "away": 2
     },
     {
      "name": "Endergebnis",
@@ -6451,9 +6451,9 @@
      "away": 3
     }
    ],
-   "stadium": null,
-   "city": null,
-   "viewers": null
+   "stadium": "Sportclub Arena",
+   "city": "Verl",
+   "viewers": 1916
   },
   {
    "id": 84916,
@@ -6487,9 +6487,9 @@
      "away": 1
     }
    ],
-   "stadium": null,
-   "city": null,
-   "viewers": null
+   "stadium": "Merkur Spielarena",
+   "city": "Düsseldorf",
+   "viewers": 49044
   },
   {
    "id": 84926,

@@ -5114,9 +5114,9 @@
      "away": 2
     }
    ],
-   "stadium": null,
-   "city": null,
-   "viewers": null
+   "stadium": "Voith-Arena",
+   "city": "Heidenheim",
+   "viewers": 14500
   },
   {
    "id": 83756,
@@ -5150,9 +5150,9 @@
      "away": 1
     }
    ],
-   "stadium": null,
-   "city": null,
-   "viewers": null
+   "stadium": "Heinz-von-Heiden-Arena",
+   "city": "Hannover",
+   "viewers": 40300
   },
   {
    "id": 83757,
@@ -5186,9 +5186,9 @@
      "away": 0
     }
    ],
-   "stadium": null,
-   "city": null,
-   "viewers": null
+   "stadium": "Merck-Stadion am Böllenfalltor",
+   "city": "Darmstadt",
+   "viewers": 16633
   },
   {
    "id": 83774,
