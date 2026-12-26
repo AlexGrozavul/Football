@@ -4,6 +4,7 @@ ambiguous-club,,,,,,Q535785,Würzburger Kickers,openligadb 398 Würzburger Kicke
 country-unknown,football-data,851,Club Brugge KV,,CL,,,Q190916 Club Brugge K.V. (BE),"the team plays only in competitions that give it no country (or in two countries' leagues), so a name match is not trusted"
 venue-disagrees,openligadb,1979,FSV Zwickau,DE,rlno,Q316896,FSV Zwickau,ours: Stadion Zwickau; theirs: GGZ Arena,"linked on the name; the ground names differ, which is often a sponsor's name against the old one - worth one look"
 venue-disagrees,openligadb,1763,Hertha BSC II,DE,rlno,Q920263,Hertha BSC II,ours: Stadion auf dem Wurfplatz; theirs: Amateur-Stadion Olympia-Gelände,"linked on the name; the ground names differ, which is often a sponsor's name against the old one - worth one look"
+venue-disagrees,openligadb,114,SC Verl,DE,bl3;dfb,Q666010,SC Verl,ours: Stadion an der Poststraße; theirs: Sportclub Arena,"linked on the name; the ground names differ, which is often a sponsor's name against the old one - worth one look"
 unmatched-team,football-data,682,AZ,NL,DED,,,,no club on the map has this name
 unmatched-team,football-data,102,Atalanta BC,IT,SA,,,Q1886 Atalanta Bergamasca Calcio,"no club on the map has this name; candidates share a word and are listed for a look, not proposed"
 unmatched-team,football-data,79,CA Osasuna,ES,PD,,,Q10286 Club Atlético Osasuna,"no club on the map has this name; candidates share a word and are listed for a look, not proposed"

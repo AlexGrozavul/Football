@@ -29,7 +29,10 @@
      "teamId": "199",
      "teamName": "1. FC Heidenheim 1846",
      "basis": "name",
-     "venue": null,
+     "venue": {
+      "theirs": "Voith-Arena",
+      "agrees": true
+     },
      "competitions": [
       {
        "code": "bl2",
@@ -1150,7 +1153,10 @@
      "teamId": "55",
      "teamName": "Hannover 96",
      "basis": "name",
-     "venue": null,
+     "venue": {
+      "theirs": "Heinz-von-Heiden-Arena",
+      "agrees": true
+     },
      "competitions": [
       {
        "code": "bl2",
@@ -1528,7 +1534,10 @@
      "teamId": "114",
      "teamName": "SC Verl",
      "basis": "name",
-     "venue": null,
+     "venue": {
+      "theirs": "Sportclub Arena",
+      "agrees": false
+     },
      "competitions": [
       {
        "code": "bl3",
@@ -1679,7 +1688,10 @@
      "teamId": "118",
      "teamName": "SV Darmstadt 98",
      "basis": "name",
-     "venue": null,
+     "venue": {
+      "theirs": "Merck-Stadion am Böllenfalltor",
+      "agrees": true
+     },
      "competitions": [
       {
        "code": "bl2",
@@ -2053,7 +2065,10 @@
      "teamId": "184",
      "teamName": "VfB Stuttgart II",
      "basis": "name",
-     "venue": null,
+     "venue": {
+      "theirs": "WIRmachenDRUCK Arena",
+      "agrees": true
+     },
      "competitions": [
       {
        "code": "bl3",
