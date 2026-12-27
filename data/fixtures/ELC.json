@@ -6609,7 +6609,7 @@
   {
    "id": 562025,
    "utcDate": "2026-12-26T12:30:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6627,14 +6627,14 @@
     "tla": "BUR",
     "crest": "https://crests.football-data.org/328.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 562026,
    "utcDate": "2026-12-26T12:30:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6652,14 +6652,14 @@
     "tla": "MID",
     "crest": "https://crests.football-data.org/343.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 0,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 562027,
    "utcDate": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6677,14 +6677,14 @@
     "tla": "WAT",
     "crest": "https://crests.football-data.org/346.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 4,
+   "awayGoals": 4,
+   "winner": "DRAW"
   },
   {
    "id": 562028,
    "utcDate": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6702,14 +6702,14 @@
     "tla": "BIR",
     "crest": "https://crests.football-data.org/332.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 2,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 562029,
    "utcDate": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6727,14 +6727,14 @@
     "tla": "NOR",
     "crest": "https://crests.football-data.org/68.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "DRAW"
   },
   {
    "id": 562030,
    "utcDate": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6752,14 +6752,14 @@
     "tla": "SWA",
     "crest": "https://crests.football-data.org/72.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "winner": "DRAW"
   },
   {
    "id": 562031,
    "utcDate": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6777,14 +6777,14 @@
     "tla": "BRI",
     "crest": "https://crests.football-data.org/387.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "DRAW"
   },
   {
    "id": 562032,
    "utcDate": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6802,14 +6802,14 @@
     "tla": "WRE",
     "crest": "https://crests.football-data.org/404.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 2,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 562033,
    "utcDate": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6827,14 +6827,14 @@
     "tla": "MIL",
     "crest": "https://crests.football-data.org/384.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 1,
+   "winner": "AWAY_TEAM"
   },
   {
    "id": 562034,
    "utcDate": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6852,14 +6852,14 @@
     "tla": "WBA",
     "crest": "https://crests.football-data.org/74.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 0,
+   "awayGoals": 0,
+   "winner": "DRAW"
   },
   {
    "id": 562035,
    "utcDate": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6877,14 +6877,14 @@
     "tla": "DER",
     "crest": "https://crests.football-data.org/342.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 1,
+   "awayGoals": 1,
+   "winner": "DRAW"
   },
   {
    "id": 562036,
    "utcDate": "2026-12-26T15:00:00Z",
-   "status": "SCHEDULED",
+   "status": "FINISHED",
    "matchday": 23,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -6902,9 +6902,9 @@
     "tla": "SOU",
     "crest": "https://crests.football-data.org/340.png"
    },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "winner": "HOME_TEAM"
   },
   {
    "id": 562044,
