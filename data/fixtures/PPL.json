@@ -4057,25 +4057,75 @@
    "winner": null
   },
   {
-   "id": 567419,
-   "utcDate": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
+   "id": 567424,
+   "utcDate": "2027-01-23T15:30:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
    "home": {
-    "id": 9136,
-    "name": "CF Estrela da Amadora",
-    "shortName": "Amadora",
-    "tla": "AMA",
-    "crest": "https://crests.football-data.org/9136.png"
+    "id": 5530,
+    "name": "CD Santa Clara",
+    "shortName": "Santa Clara",
+    "tla": "CD ",
+    "crest": "https://crests.football-data.org/5530.png"
    },
    "away": {
-    "id": 7822,
-    "name": "FC Alverca",
-    "shortName": "Alverca",
-    "tla": "ALV",
-    "crest": "https://crests.football-data.org/7822.png"
+    "id": 5527,
+    "name": "Académico de Viseu FC",
+    "shortName": "Acad. Viseu",
+    "tla": "ACV",
+    "crest": "https://crests.football-data.org/5527.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 567426,
+   "utcDate": "2027-01-23T18:00:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 5533,
+    "name": "Gil Vicente FC",
+    "shortName": "Gil Vicente",
+    "tla": "GIL",
+    "crest": "https://crests.football-data.org/5533.png"
+   },
+   "away": {
+    "id": 5613,
+    "name": "Sporting Clube de Braga",
+    "shortName": "Braga",
+    "tla": "SCB",
+    "crest": "https://crests.football-data.org/5613.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 567422,
+   "utcDate": "2027-01-23T20:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 503,
+    "name": "FC Porto",
+    "shortName": "Porto",
+    "tla": "FCP",
+    "crest": "https://crests.football-data.org/503.png"
+   },
+   "away": {
+    "id": 496,
+    "name": "Rio Ave FC",
+    "shortName": "Rio Ave",
+    "tla": "RIO",
+    "crest": "https://crests.football-data.org/496.png"
    },
    "homeGoals": null,
    "awayGoals": null,
@@ -4083,8 +4133,8 @@
   },
   {
    "id": 567420,
-   "utcDate": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T15:30:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4108,8 +4158,8 @@
   },
   {
    "id": 567421,
-   "utcDate": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T15:30:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4132,84 +4182,9 @@
    "winner": null
   },
   {
-   "id": 567422,
-   "utcDate": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 503,
-    "name": "FC Porto",
-    "shortName": "Porto",
-    "tla": "FCP",
-    "crest": "https://crests.football-data.org/503.png"
-   },
-   "away": {
-    "id": 496,
-    "name": "Rio Ave FC",
-    "shortName": "Rio Ave",
-    "tla": "RIO",
-    "crest": "https://crests.football-data.org/496.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
-   "id": 567423,
-   "utcDate": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 1903,
-    "name": "Sport Lisboa e Benfica",
-    "shortName": "SL Benfica",
-    "tla": "BEN",
-    "crest": "https://crests.football-data.org/1903.png"
-   },
-   "away": {
-    "id": 6618,
-    "name": "Casa Pia AC",
-    "shortName": "Casa Pia",
-    "tla": "CAS",
-    "crest": "https://crests.football-data.org/6618.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
-   "id": 567424,
-   "utcDate": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 5530,
-    "name": "CD Santa Clara",
-    "shortName": "Santa Clara",
-    "tla": "CD ",
-    "crest": "https://crests.football-data.org/5530.png"
-   },
-   "away": {
-    "id": 5527,
-    "name": "Académico de Viseu FC",
-    "shortName": "Acad. Viseu",
-    "tla": "ACV",
-    "crest": "https://crests.football-data.org/5527.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 567425,
-   "utcDate": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T15:30:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4232,34 +4207,9 @@
    "winner": null
   },
   {
-   "id": 567426,
-   "utcDate": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 19,
-   "stage": "REGULAR_SEASON",
-   "group": null,
-   "home": {
-    "id": 5533,
-    "name": "Gil Vicente FC",
-    "shortName": "Gil Vicente",
-    "tla": "GIL",
-    "crest": "https://crests.football-data.org/5533.png"
-   },
-   "away": {
-    "id": 5613,
-    "name": "Sporting Clube de Braga",
-    "shortName": "Braga",
-    "tla": "SCB",
-    "crest": "https://crests.football-data.org/5613.png"
-   },
-   "homeGoals": null,
-   "awayGoals": null,
-   "winner": null
-  },
-  {
    "id": 567427,
-   "utcDate": "2027-01-24T00:00:00Z",
-   "status": "SCHEDULED",
+   "utcDate": "2027-01-24T18:00:00Z",
+   "status": "TIMED",
    "matchday": 19,
    "stage": "REGULAR_SEASON",
    "group": null,
@@ -4276,6 +4226,56 @@
     "shortName": "Sporting CP",
     "tla": "SPO",
     "crest": "https://crests.football-data.org/498.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 567419,
+   "utcDate": "2027-01-24T20:30:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 9136,
+    "name": "CF Estrela da Amadora",
+    "shortName": "Amadora",
+    "tla": "AMA",
+    "crest": "https://crests.football-data.org/9136.png"
+   },
+   "away": {
+    "id": 7822,
+    "name": "FC Alverca",
+    "shortName": "Alverca",
+    "tla": "ALV",
+    "crest": "https://crests.football-data.org/7822.png"
+   },
+   "homeGoals": null,
+   "awayGoals": null,
+   "winner": null
+  },
+  {
+   "id": 567423,
+   "utcDate": "2027-01-25T20:15:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "group": null,
+   "home": {
+    "id": 1903,
+    "name": "Sport Lisboa e Benfica",
+    "shortName": "SL Benfica",
+    "tla": "BEN",
+    "crest": "https://crests.football-data.org/1903.png"
+   },
+   "away": {
+    "id": 6618,
+    "name": "Casa Pia AC",
+    "shortName": "Casa Pia",
+    "tla": "CAS",
+    "crest": "https://crests.football-data.org/6618.png"
    },
    "homeGoals": null,
    "awayGoals": null,

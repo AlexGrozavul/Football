@@ -7209,7 +7209,7 @@
   {
    "id": 562059,
    "utcDate": "2027-01-01T12:30:00Z",
-   "status": "SCHEDULED",
+   "status": "IN_PLAY",
    "matchday": 25,
    "stage": "REGULAR_SEASON",
    "group": null,
